@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Networks Final Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ==================== LANDING VIEW ==================== -->
+  <section id="landing-view" class="landing-view">
+    <div class="landing-left">
+      <div class="landing-left-inner">
+        <div class="eyebrow-badge">COMPUTER NETWORKS</div>
+        <h1 class="landing-title">
+          FINAL PRACTICE
+          <span class="landing-subtitle-serif">Instant feedback. Master every layer.</span>
+        </h1>
+        <p class="landing-desc">
+          180 custom multiple-choice questions spanning protocol design, HTTP &amp; DNS, P2P &amp; sockets, TCP/UDP, IPv4/IPv6, routing algorithms, Ethernet LANs, wireless &amp; 4G mobility, and network security.
+        </p>
+
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-value" id="spec-count">180</span>
+            <span class="spec-label">MCQs</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-value">9</span>
+            <span class="spec-label">Sections</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-value">Instant</span>
+            <span class="spec-label">Rationales</span>
+          </div>
+        </div>
+
+        <div class="setup-panel">
+          <div class="setup-group">
+            <label class="setup-label">STUDY MODE</label>
+            <div class="mode-toggle" role="radiogroup" aria-label="Study mode">
+              <button type="button" class="mode-btn active" data-mode="practice">
+                <span class="mode-name">Practice Mode</span>
+                <span class="mode-hint">Instant feedback &amp; explanation per question</span>
+              </button>
+              <button type="button" class="mode-btn" data-mode="exam">
+                <span class="mode-name">Timed Exam</span>
+                <span class="mode-hint">3h 45m simulation, graded on submit</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="setup-row-inline">
+            <div class="setup-group flex-1">
+              <label class="setup-label" for="section-select">TOPIC SCOPE</label>
+              <select id="section-select" class="setup-select">
+                <option value="all">All 9 Sections (180 questions)</option>
+              </select>
+            </div>
+            <div class="setup-group shuffle-wrap">
+              <label class="setup-label">ORDER</label>
+              <label class="checkbox-pill">
+                <input type="checkbox" id="shuffle-toggle" />
+                <span>Shuffle</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="landing-actions">
+          <button id="start-btn" class="btn-primary-mint" type="button">
+            Start practice <span aria-hidden="true">→</span>
+          </button>
+          <button id="resume-btn" class="btn-ghost-light hidden" type="button">
+            Resume saved session
+          </button>
+        </div>
+
+        <p class="landing-footnote">Progress saves automatically in your browser on this device.</p>
+      </div>
+    </div>
+
+    <div class="landing-right">
+      <div class="watermark-num" aria-hidden="true">180</div>
+      <div class="landing-right-inner">
+        <svg class="topo-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line x1="56" y1="86" x2="152" y2="38" stroke="#0d3b3e" stroke-opacity="0.35" stroke-width="1.6" />
+          <line x1="56" y1="86" x2="152" y2="134" stroke="#0d3b3e" stroke-opacity="0.35" stroke-width="1.6" />
+          <line x1="152" y1="38" x2="268" y2="38" stroke="#0d3b3e" stroke-opacity="0.35" stroke-width="1.6" />
+          <line x1="152" y1="38" x2="268" y2="134" stroke="#0d3b3e" stroke-opacity="0.22" stroke-width="1.4" stroke-dasharray="4 4" />
+          <line x1="152" y1="134" x2="268" y2="134" stroke="#0d3b3e" stroke-opacity="0.35" stroke-width="1.6" />
+          <line x1="152" y1="134" x2="268" y2="38" stroke="#0d3b3e" stroke-opacity="0.22" stroke-width="1.4" stroke-dasharray="4 4" />
+          <line x1="268" y1="38" x2="364" y2="86" stroke="#0d3b3e" stroke-opacity="0.35" stroke-width="1.6" />
+          <line x1="268" y1="134" x2="364" y2="86" stroke="#0d3b3e" stroke-opacity="0.35" stroke-width="1.6" />
+
+          <circle cx="56" cy="86" r="14" fill="#0d3b3e" />
+          <circle cx="56" cy="86" r="5" fill="#7be8d8" />
+          <circle cx="152" cy="38" r="11" fill="#ffffff" stroke="#0d3b3e" stroke-width="2" />
+          <circle cx="152" cy="134" r="11" fill="#ffffff" stroke="#0d3b3e" stroke-width="2" />
+          <circle cx="268" cy="38" r="11" fill="#ffffff" stroke="#0d3b3e" stroke-width="2" />
+          <circle cx="268" cy="134" r="11" fill="#ffffff" stroke="#0d3b3e" stroke-width="2" />
+          <circle cx="364" cy="86" r="14" fill="#0d3b3e" />
+          <circle cx="364" cy="86" r="5" fill="#7be8d8" />
+        </svg>
+
+        <div class="syllabus-card">
+          <div class="syllabus-heading">SYLLABUS COVERAGE</div>
+          <ul id="landing-section-list" class="syllabus-list"></ul>
+        </div>
+
+        <div class="topic-ribbon">
+          APPLICATION · TRANSPORT · NETWORK · LINK · WIRELESS · SECURITY
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRACTICE / EXAM VIEW ==================== -->
+  <section id="workspace-view" class="workspace-view hidden">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="home-btn" class="brand-btn" type="button" title="Back to setup">
+          <span class="brand-dot"></span>
+          <span class="brand-name">Networks Final Practice</span>
+        </button>
+        <span id="mode-pill" class="mode-pill">PRACTICE MODE</span>
+      </div>
+
+      <div class="topbar-center">
+        <div class="progress-meta">
+          <span id="progress-text">0 of 180 answered</span>
+          <span id="live-score-text" class="live-score"></span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div id="timer-box" class="timer-box hidden">
+          <span class="timer-label">TIME LEFT</span>
+          <span id="timer-display" class="timer-display">3:45:00</span>
+        </div>
+        <button id="toggle-nav-btn" class="btn-topbar-mobile" type="button">Questions</button>
+        <button id="finish-top-btn" class="btn-topbar-action" type="button">Summary</button>
+      </div>
+    </header>
+
+    <div class="workspace-body">
+      <aside id="navigator-sidebar" class="sidebar">
+        <div class="sidebar-header">
+          <div>
+            <div class="sidebar-title">Question Navigator</div>
+            <div class="sidebar-sub"><span id="flagged-count">0</span> flagged</div>
+          </div>
+          <button id="close-nav-btn" class="close-nav-btn" type="button" aria-label="Close navigator">×</button>
+        </div>
+
+        <div class="nav-filters" role="tablist">
+          <button type="button" class="nav-filter-btn active" data-nav-filter="all">All</button>
+          <button type="button" class="nav-filter-btn" data-nav-filter="unanswered">Left</button>
+          <button type="button" class="nav-filter-btn" data-nav-filter="missed" id="nav-filter-missed">Missed</button>
+          <button type="button" class="nav-filter-btn" data-nav-filter="flagged">Flagged</button>
+        </div>
+
+        <div id="nav-grid" class="nav-grid"></div>
+
+        <div class="nav-legend" id="nav-legend">
+          <span class="legend-item"><i class="dot dot-correct"></i>Correct</span>
+          <span class="legend-item"><i class="dot dot-wrong"></i>Wrong</span>
+          <span class="legend-item"><i class="dot dot-flagged"></i>Flagged</span>
+          <span class="legend-item"><i class="dot dot-current"></i>Current</span>
+        </div>
+
+        <div class="sidebar-footer">
+          <button id="finish-sidebar-btn" class="btn-sidebar-submit" type="button">
+            View score &amp; breakdown
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-stage">
+        <article class="question-card">
+          <div class="q-meta-bar">
+            <div class="q-tags">
+              <span id="q-section-label" class="q-section-label">NETWORK FUNDAMENTALS</span>
+              <span class="q-tag-sep">·</span>
+              <span id="q-topic-label" class="q-topic-label">Protocols</span>
+            </div>
+            <button id="flag-btn" class="flag-btn" type="button">
+              <span id="flag-icon">☆</span>
+              <span id="flag-text">Flag for review</span>
+            </button>
+          </div>
+
+          <div class="q-counter-row">
+            <span id="q-counter" class="q-counter">Question 1 of 180</span>
+            <span id="q-status-pill" class="q-status-pill hidden"></span>
+          </div>
+
+          <h2 id="q-stem" class="q-stem"></h2>
+
+          <div id="options-list" class="options-list" role="radiogroup" aria-label="Answer choices"></div>
+
+          <!-- Instant feedback rationale card (Practice mode) -->
+          <div id="feedback-box" class="feedback-box hidden" aria-live="polite">
+            <div class="feedback-header">
+              <span id="feedback-badge" class="feedback-badge"></span>
+              <button id="retry-q-btn" class="retry-link" type="button">Clear &amp; retry</button>
+            </div>
+            <div id="feedback-correct-line" class="feedback-correct-line"></div>
+            <p id="feedback-explanation" class="feedback-explanation"></p>
+          </div>
+
+          <div class="q-actions">
+            <button id="prev-btn" class="btn-secondary" type="button">← Previous</button>
+            <div class="q-actions-right">
+              <button id="submit-answer-btn" class="btn-submit-answer" type="button" disabled>
+                Submit answer
+              </button>
+              <button id="next-btn" class="btn-next" type="button">Next question →</button>
+            </div>
+          </div>
+
+          <div class="shortcut-bar" id="shortcut-bar">
+            <span><kbd>1</kbd>–<kbd>5</kbd> Select</span>
+            <span><kbd>Enter</kbd> Submit / Next</span>
+            <span><kbd>←</kbd><kbd>→</kbd> Navigate</span>
+            <span><kbd>F</kbd> Flag</span>
+          </div>
+        </article>
+      </main>
+    </div>
+  </section>
+
+  <!-- ==================== RESULTS / SUMMARY VIEW ==================== -->
+  <section id="results-view" class="results-view hidden">
+    <header class="results-banner">
+      <div class="results-banner-inner">
+        <div>
+          <div class="eyebrow-badge" id="results-eyebrow">PRACTICE SUMMARY</div>
+          <h1 class="results-title" id="results-headline">Session diagnostic</h1>
+          <p class="results-sub" id="results-meta">0% correct · 0/180 · Elapsed 0:00:00</p>
+        </div>
+        <div class="results-score-block">
+          <div class="results-big-score" id="results-big-score">0/180</div>
+          <div class="results-banner-actions">
+            <button id="continue-btn" class="btn-primary-mint hidden" type="button">Continue practicing</button>
+            <button id="drill-missed-btn" class="btn-ghost-light hidden" type="button">Practice missed only</button>
+            <button id="new-session-btn" class="btn-ghost-light" type="button">New session</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="results-content">
+      <section class="results-section">
+        <div class="results-section-head">
+          <div>
+            <div class="kicker">DIAGNOSTIC BREAKDOWN</div>
+            <h2 class="section-h2">Performance by section</h2>
+          </div>
+          <div class="section-total-pill" id="breakdown-total">0/180</div>
+        </div>
+        <div id="section-breakdown" class="breakdown-list"></div>
+      </section>
+
+      <section class="results-section">
+        <div class="results-section-head review-head">
+          <div>
+            <div class="kicker">ANSWER REVIEW</div>
+            <h2 class="section-h2">Learn from every miss</h2>
+          </div>
+          <div class="review-tabs" role="tablist">
+            <button type="button" class="review-tab active" data-review-filter="incorrect">Incorrect</button>
+            <button type="button" class="review-tab" data-review-filter="flagged">Flagged</button>
+            <button type="button" class="review-tab" data-review-filter="all">All</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </section>
+    </div>
+  </section>
+
+  <!-- ==================== EXAM SUBMIT CONFIRM MODAL ==================== -->
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="kicker">CONFIRM SUBMISSION</div>
+      <h2 id="modal-title" class="modal-title">Submit timed exam?</h2>
+      <p id="modal-body" class="modal-body"></p>
+      <div class="modal-stats" id="modal-stats"></div>
+      <div class="modal-actions">
+        <button id="modal-cancel-btn" class="btn-secondary" type="button">Return to exam</button>
+        <button id="modal-confirm-btn" class="btn-submit-answer" type="button">Submit and view results</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
