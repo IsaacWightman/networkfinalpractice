@@ -52,2524 +52,1512 @@ window.EXAM_QUESTIONS = [
     "id": 1,
     "section": 1,
     "topic": "Protocols & Standards",
-    "question": "Which statement best defines a computer network protocol?",
+    "question": "What does a computer network protocol primarily specify?",
     "options": [
-      "A routing table stored inside an edge router that maps IP prefixes to physical ports",
-      "A software firewall policy that blocks unencrypted traffic from entering a LAN",
-      "A specification defining the format and order of messages exchanged between entities, along with actions taken on transmission and receipt",
-      "A hardware cable standard specifying copper thickness and connector pinouts"
+      "The physical cable length, voltage tolerance, and pin geometry of a link",
+      "Message format, message order, and actions taken on transmission or receipt",
+      "The routing table entries installed by an ISP on its border gateway routers",
+      "The maximum memory buffer allocated to each browser tab on an end host"
     ],
-    "answer": 2,
-    "explanation": "A network protocol defines the format and ordering of messages sent and received among communicating entities, as well as the actions taken when messages are transmitted or received. Cable geometry belongs to physical media specifications, not the general definition of a protocol."
+    "answer": 1,
+    "explanation": "A protocol defines the format and ordering of exchanged messages plus the actions taken when messages are sent or received. Physical cable specs, ISP routing tables, and browser memory limits are implementation or hardware details."
   },
   {
     "id": 2,
     "section": 1,
     "topic": "Internet Standards",
-    "question": "Which organization develops Internet standards published as Request for Comments (RFC) documents?",
+    "question": "Which body develops core Internet protocol specifications published as RFC documents?",
     "options": [
-      "ITU-T (International Telecommunication Union)",
-      "IETF (Internet Engineering Task Force)",
-      "ICANN (Internet Corporation for Assigned Names and Numbers)",
-      "IEEE (Institute of Electrical and Electronics Engineers)"
+      "ICANN Regional Registry Board",
+      "IETF",
+      "World Wide Web Consortium (W3C)",
+      "IEEE 802 Working Group"
     ],
     "answer": 1,
-    "explanation": "The IETF produces Internet standards such as TCP, IP, HTTP, and SMTP, published as RFC documents. IEEE standardizes LAN/WLAN technologies like 802.3 and 802.11, while ICANN coordinates IP address blocks and the DNS root zone."
+    "explanation": "The Internet Engineering Task Force (IETF) develops Internet standards like TCP, IP, HTTP, and DNS and publishes them as RFCs. IEEE standardizes LAN/WLAN protocols (Ethernet, Wi-Fi), ICANN manages IP/DNS allocation, and W3C develops web markup standards."
   },
   {
     "id": 3,
     "section": 1,
     "topic": "Access Networks",
-    "question": "What is the key architectural difference between DSL and Hybrid Fiber-Coax (cable) residential access networks?",
+    "question": "How does a residential DSL access link differ from a Hybrid Fiber-Coax (cable) access link?",
     "options": [
-      "DSL gives each home a dedicated line to the central office DSLAM, whereas cable homes share a common access link to the cable headend CMTS",
-      "Cable networks cannot carry voice and data simultaneously, whereas DSL multiplexes them on separate fibers",
-      "Cable uses existing twisted-pair telephone wiring to a DSLAM, whereas DSL requires fiber to the curb",
-      "DSL shares a single broadcast coax medium among neighboring homes, whereas cable provides a dedicated line to the central office"
+      "Cable separates voice and data at the home using a DSL access multiplexer",
+      "DSL gives each home a dedicated line to the central office DSLAM",
+      "DSL shares one upstream broadcast channel among all homes in the neighborhood",
+      "Cable provides each home a dedicated twisted-pair copper wire to the headend"
     ],
-    "answer": 0,
-    "explanation": "DSL sends each household's traffic over its dedicated telephone line to a DSLAM at the telephone central office. In contrast, cable (HFC) connects multiple homes to a shared coaxial/fiber broadcast medium terminating at the CMTS in the cable headend."
+    "answer": 1,
+    "explanation": "DSL provides a dedicated telephone line from each home to the central office DSLAM. In contrast, cable (HFC) connects multiple homes to a shared coaxial/fiber medium terminating at the headend CMTS."
   },
   {
     "id": 4,
     "section": 1,
     "topic": "Home Networks",
-    "question": "A wireless laptop at home requests a webpage from an external web server. Which sequence correctly traces the devices its outbound packet traverses to leave the home network?",
+    "question": "A Wi-Fi laptop sends a packet out to an external web server. Which device order does the packet follow leaving the home?",
     "options": [
-      "Laptop -> Router/NAT -> Ethernet Switch -> Wireless Access Point -> ISP",
-      "Laptop -> Wireless Access Point -> Router/NAT -> Cable/DSL Modem -> ISP",
-      "Laptop -> Modem -> Wireless Access Point -> Router -> ISP",
-      "Laptop -> Cable/DSL Modem -> DNS Server -> Router/NAT -> ISP"
+      "Laptop -> Access Point -> Router/NAT -> Modem -> ISP",
+      "Laptop -> Modem -> Router/NAT -> Access Point -> ISP",
+      "Laptop -> Router/NAT -> Access Point -> Switch -> ISP",
+      "Laptop -> Access Point -> Modem -> Router/NAT -> ISP"
     ],
-    "answer": 1,
-    "explanation": "A Wi-Fi device first transmits over 802.11 to the Wireless Access Point, which passes frames to the home router (performing routing, NAT, and firewalling), then through the cable or DSL modem (which modulates signals for the access line) out to the ISP."
+    "answer": 0,
+    "explanation": "A wireless device transmits 802.11 frames to the Wireless Access Point, which passes packets to the home router (routing/NAT/firewall), then through the cable or DSL modem onto the ISP access line."
   },
   {
     "id": 5,
     "section": 1,
     "topic": "Physical Media",
-    "question": "Why is optical fiber preferred over copper twisted-pair for high-speed long-distance backbone links?",
+    "question": "Which advantage most distinguishes fiber-optic cable from copper twisted-pair cable on backbone links?",
     "options": [
-      "Optical fiber offers very high transmission rates, low attenuation/error rates, and immunity to electromagnetic interference",
-      "Optical fiber automatically performs link-layer error retransmission in glass",
-      "Optical fiber propagates light faster than the speed of light in vacuum",
-      "Optical fiber uses unguided electromagnetic waves that bypass physical repeaters"
+      "Elimination of all propagation delay over trans-oceanic distances",
+      "Built-in link-layer retransmission performed automatically inside glass",
+      "Ability to propagate signals faster than the speed of light in vacuum",
+      "Immunity to electromagnetic interference and very low error rates"
     ],
-    "answer": 0,
-    "explanation": "Fiber-optic cables transmit light pulses through glass fiber, achieving tens to hundreds of Gbps with very low bit-error rates, widely spaced repeaters, and complete immunity to electromagnetic noise. Note that light in glass travels at roughly 2 x 10^8 m/s (slower than vacuum)."
+    "answer": 3,
+    "explanation": "Fiber carries light pulses through glass, providing very high bit rates, low attenuation/error rates, and immunity to electromagnetic noise. Light in glass still travels around 2 x 10^8 m/s, so propagation delay still exists."
   },
   {
     "id": 6,
     "section": 1,
-    "topic": "Physical Media",
-    "question": "Which characteristic is specifically associated with a geosynchronous satellite radio link?",
+    "topic": "Store-and-Forward",
+    "question": "A 6 Mbit packet travels from Source to Destination through one store-and-forward router. Both links run at 2 Mbps, with negligible propagation, processing, and queueing delay. What is the end-to-end delay?",
     "options": [
-      "Exclusive operation within 30 meters indoors",
-      "High end-to-end propagation delay of roughly 270 ms",
-      "Guided propagation through coaxial shielding",
-      "Zero propagation delay because signals travel through open space"
+      "9 seconds",
+      "3 seconds",
+      "6 seconds",
+      "12 seconds"
     ],
-    "answer": 1,
-    "explanation": "Geosynchronous satellites orbit at high altitude (~36,000 km), causing round-trip/end-to-end propagation delays around 270 ms despite operating over unguided radio waves."
+    "answer": 2,
+    "explanation": "Each hop has transmission delay L/R = 6 Mbits / 2 Mbps = 3 s. Because the router uses store-and-forward, it must receive the entire packet before starting transmission on the second link: 2 * 3 s = 6 seconds."
   },
   {
     "id": 7,
     "section": 1,
-    "topic": "Store-and-Forward",
-    "question": "A source sends a single 10 Mbit packet to a destination through one store-and-forward router. Both links have transmission rate R = 2 Mbps, and propagation, processing, and queueing delays are negligible. What is the total end-to-end delay?",
+    "topic": "Transmission vs Propagation",
+    "question": "If you double a link's bandwidth R while keeping packet size L and cable length d unchanged, what happens to transmission delay and propagation delay?",
     "options": [
-      "7.5 seconds",
-      "10 seconds",
-      "5 seconds",
-      "20 seconds"
+      "Transmission delay stays unchanged; propagation delay halves",
+      "Transmission delay doubles while propagation delay drops to zero",
+      "Transmission delay halves; propagation delay stays unchanged",
+      "Both transmission delay and propagation delay are cut in half"
     ],
-    "answer": 1,
-    "explanation": "Each hop has transmission delay L/R = 10 Mbits / 2 Mbps = 5 seconds. Because a store-and-forward router must receive the entire packet before starting to transmit it onto the second link, the total end-to-end delay over 2 links is 2 * (L/R) = 2 * 5 = 10 seconds."
+    "answer": 2,
+    "explanation": "Transmission delay is d_trans = L/R, so doubling R cuts it in half. Propagation delay is d_prop = d/s, which depends only on physical distance and signal speed in the medium, not on R."
   },
   {
     "id": 8,
     "section": 1,
-    "topic": "Transmission vs Propagation",
-    "question": "Which statement accurately distinguishes transmission delay from propagation delay?",
+    "topic": "Multi-Hop Delay Calculation",
+    "question": "A 1,000-byte packet travels across 3 identical links separated by 2 switches. Each link is 2,000 km long (speed 2 x 10^8 m/s) with rate 8 Mbps. Each switch adds 2 ms processing delay and queueing delay is 0. What is the total delay?",
     "options": [
-      "Transmission delay (L/R) is the time to push all packet bits onto the link; propagation delay (d/s) is the time for a bit to travel across the physical link",
-      "Transmission delay occurs only inside routers, whereas propagation delay occurs only inside end hosts",
-      "Transmission delay depends on link length d and speed s; propagation delay depends on packet length L and link rate R",
-      "Both delays always decrease when the link bandwidth R is doubled"
+      "41 ms",
+      "33 ms",
+      "15 ms",
+      "37 ms"
     ],
-    "answer": 0,
-    "explanation": "Transmission delay is d_trans = L/R (pushing bits onto the wire), whereas propagation delay is d_prop = d/s (physical travel time of a signal over distance d at speed s). Doubling R halves d_trans but leaves d_prop unchanged."
+    "answer": 3,
+    "explanation": "L = 1,000 bytes = 8,000 bits, so d_trans = 8,000 / 8,000,000 = 1 ms per link. d_prop = 2,000,000 / (2 x 10^8) = 10 ms per link. Across 3 links and 2 switches: 3(1) + 3(10) + 2(2) = 3 + 30 + 4 = 37 ms."
   },
   {
     "id": 9,
     "section": 1,
-    "topic": "Multi-Hop Delay Calculation",
-    "question": "A 1,000-byte packet is sent from Host A to Host B across 3 links connected by 2 packet switches. Each link is 2,000 km long with propagation speed 2 x 10^8 m/s and transmission rate 8 Mbps. Each switch incurs 2 ms of nodal processing delay, and queueing delay is zero. What is the total end-to-end delay?",
+    "topic": "Caravan Analogy",
+    "question": "Six cars pass through a toll booth taking 10 seconds per car, then drive 50 km at 100 km/hr to a second toll booth. How long until all six cars are lined up before the second booth?",
     "options": [
-      "33 ms",
-      "39 ms",
-      "37 ms",
-      "15 ms"
+      "36 minutes",
+      "30 minutes",
+      "61 minutes",
+      "31 minutes"
     ],
-    "answer": 2,
-    "explanation": "Convert L = 1,000 bytes = 8,000 bits. Per-link transmission delay = 8,000 / 8,000,000 = 1 ms. Per-link propagation delay = (2 x 10^6 m) / (2 x 10^8 m/s) = 0.01 s = 10 ms. Across 3 links and 2 switches: total = 3(1 ms) + 3(10 ms) + 2(2 ms) = 3 + 30 + 4 = 37 ms."
+    "answer": 3,
+    "explanation": "Pushing 6 cars through the first booth takes 6 * 10 s = 60 s = 1 minute (transmission delay). Driving 50 km at 100 km/hr takes 0.5 hr = 30 minutes (propagation delay). Total = 1 + 30 = 31 minutes."
   },
   {
     "id": 10,
     "section": 1,
-    "topic": "Caravan Analogy",
-    "question": "In the highway caravan analogy for packet delay, 6 cars pass through a toll booth that takes 10 seconds per car and then travel 50 km at 100 km/hr to the next toll booth. How long until the entire caravan is lined up before the second toll booth?",
+    "topic": "Forwarding vs Routing",
+    "question": "Which statement correctly contrasts forwarding and routing at Internet routers?",
     "options": [
-      "31 minutes",
-      "36 minutes",
-      "61 minutes",
-      "30 minutes"
+      "Forwarding operates once per minute in software; routing operates once per packet in hardware",
+      "Forwarding computes end-to-end paths globally; routing moves a packet across ports",
+      "Forwarding runs only on wireless access points; routing runs only on end-host sockets",
+      "Forwarding moves a packet to a local output link; routing computes end-to-end paths"
     ],
-    "answer": 0,
-    "explanation": "Time to push all 6 cars through the first toll booth (transmission delay) = 6 * 10 s = 60 s = 1 minute. Time for the last car to travel 50 km at 100 km/hr (propagation delay) = 0.5 hours = 30 minutes. Total time = 1 + 30 = 31 minutes."
+    "answer": 3,
+    "explanation": "Forwarding (data plane) is the local per-router action of moving an arriving packet from input port to output port via the forwarding table. Routing (control plane) is the network-wide process that computes those tables."
   },
   {
     "id": 11,
     "section": 1,
-    "topic": "Queueing & Packet Loss",
-    "question": "Under what condition does packet loss occur at a router's output link buffer?",
+    "topic": "Protocol Stack & Encapsulation",
+    "question": "In the 5-layer Internet stack, what are the standard PDU names at the Transport, Network, and Link layers, in that order?",
     "options": [
-      "Whenever nodal processing delay is less than one millisecond",
-      "Whenever two hosts on different subnets use the same source port number",
-      "Whenever a packet arrives at a link whose finite output buffer is already completely full",
-      "Whenever link propagation speed exceeds link transmission rate"
+      "Message, packet, cell",
+      "Datagram, segment, frame",
+      "Segment, datagram, frame",
+      "Frame, datagram, segment"
     ],
     "answer": 2,
-    "explanation": "When the arrival rate of packets exceeds a link's transmission rate, packets queue in the router's finite buffer. If the buffer fills completely, newly arriving packets (or queued packets under a drop policy) must be dropped, resulting in packet loss."
+    "explanation": "Application messages are encapsulated into Transport segments, which go inside Network datagrams, which go inside Link frames."
   },
   {
     "id": 12,
     "section": 1,
-    "topic": "Forwarding vs Routing",
-    "question": "How do the two core router functions—forwarding and routing—differ?",
+    "topic": "Network Threats",
+    "question": "How does a worm differ from a virus?",
     "options": [
-      "Forwarding uses TCP connections, while routing uses UDP broadcast frames",
-      "Forwarding runs only on Layer-2 Ethernet switches, while routing runs only on end hosts",
-      "Forwarding determines end-to-end paths across the entire network, while routing moves a packet from an input port to an output port",
-      "Forwarding is a local per-router action moving an arriving packet to the appropriate output link, while routing is a network-wide process computing end-to-end paths"
+      "A worm self-executes and spreads without user action; a virus needs user execution",
+      "A worm cannot join hosts to a botnet; a virus automatically recruits every host",
+      "A worm only steals passwords via sniffing; a virus only launches DDoS traffic floods",
+      "A worm spreads exclusively through email attachments; a virus spreads via IP spoofing"
     ],
-    "answer": 3,
-    "explanation": "Forwarding (data plane) is the local action of moving a packet from a router's input port to the right output port using its forwarding table. Routing (control plane) is the network-wide process that determines the paths packets follow from source to destination."
+    "answer": 0,
+    "explanation": "Both are self-replicating malware, but a virus requires a user to execute an infected object (e.g., an attachment), whereas a worm passively enters a vulnerable host and executes itself automatically."
   },
   {
     "id": 13,
-    "section": 1,
-    "topic": "Network Core Structure",
-    "question": "What is the role of an Internet Exchange Point (IXP) in the Internet's network-of-networks structure?",
+    "section": 2,
+    "topic": "Process Addressing",
+    "question": "Which pair of values uniquely addresses a receiving application process on an Internet host?",
     "options": [
-      "It assigns private IP addresses to home Wi-Fi clients via DHCP",
-      "It translates human-readable hostnames into 32-bit IPv4 addresses",
-      "It encrypts application payloads between a browser and a web server",
-      "It provides a meeting point where multiple ISPs can peer and exchange traffic directly"
+      "Host MAC address and IP subnet mask",
+      "Host IP address and port number",
+      "IPv4 TTL value and TCP sequence number",
+      "Domain name and router gateway address"
     ],
-    "answer": 3,
-    "explanation": "An IXP (Internet Exchange Point) is a physical meeting point where multiple ISPs interconnect (peer) to exchange traffic directly rather than routing everything through an upstream tier-1 transit provider."
+    "answer": 1,
+    "explanation": "Because many network processes can run on the same host, the IP address identifies the host interface while the port number (e.g., 80 for HTTP, 25 for SMTP) identifies the specific receiving process."
   },
   {
     "id": 14,
-    "section": 1,
-    "topic": "Traceroute",
-    "question": "When running traceroute (or tracert) to a remote host, what does a row displaying '* * *' at hop 14 indicate?",
+    "section": 2,
+    "topic": "Transport Service Models",
+    "question": "Which guarantee is NOT provided by vanilla TCP?",
     "options": [
-      "The link between hop 13 and hop 14 is a trans-oceanic fiber link",
-      "All three probes for hop 14 succeeded in under 1 millisecond",
-      "No reply was received for any of the three probes at hop 14 (e.g., probes were lost or that router does not send replies)",
-      "The destination host has three separate IP addresses"
+      "Network congestion control via cwnd",
+      "Reliable in-order byte-stream delivery",
+      "Receiver-driven flow control via rwnd",
+      "Minimum throughput and delay bounds"
     ],
-    "answer": 2,
-    "explanation": "Traceroute sends three probes per hop to measure RTTs. An asterisk (*) means a probe timed out with no reply—either because the probe or reply was lost, or because the router is configured not to return ICMP error messages."
+    "answer": 3,
+    "explanation": "TCP provides connection setup, reliability, flow control, and congestion control, but it offers no timing/delay guarantees, no minimum bandwidth guarantees, and no built-in encryption."
   },
   {
     "id": 15,
-    "section": 1,
-    "topic": "Protocol Stack",
-    "question": "Which list orders the five layers of the Internet protocol stack from top (closest to the user application) to bottom (closest to the wire)?",
+    "section": 2,
+    "topic": "TLS Placement",
+    "question": "At which layer of the Internet stack is TLS (Transport Layer Security) actually implemented?",
     "options": [
-      "Application, Network, Transport, Link, Physical",
-      "Transport, Application, Network, Physical, Link",
-      "Physical, Link, Network, Transport, Application",
-      "Application, Transport, Network, Link, Physical"
+      "Network layer (inside the IPv4 header options)",
+      "Application layer (libraries running above TCP)",
+      "Link layer (inside the Ethernet adapter firmware)",
+      "Physical layer (during copper signal modulation)"
     ],
-    "answer": 3,
-    "explanation": "From top to bottom, the 5-layer Internet protocol stack is Application -> Transport -> Network -> Link -> Physical. Each layer relies on services provided by the layer directly below it."
+    "answer": 1,
+    "explanation": "Despite its name, TLS is implemented in the application layer: applications use TLS libraries to encrypt/authenticate data and pass protected records down to standard TCP sockets."
   },
   {
     "id": 16,
-    "section": 1,
-    "topic": "Encapsulation",
-    "question": "What is the standard name for the protocol data unit (PDU) at the Transport, Network, and Link layers, respectively?",
+    "section": 2,
+    "topic": "Persistent vs Non-Persistent HTTP",
+    "question": "Why does persistent HTTP outperform non-persistent HTTP when downloading a webpage with 12 embedded images from the same host?",
     "options": [
-      "Frame, Datagram, Segment",
-      "Message, Frame, Datagram",
-      "Datagram, Segment, Frame",
-      "Segment, Datagram, Frame"
+      "It transfers multiple objects over a single TCP connection",
+      "It bypasses DNS lookup by embedding IP addresses inside HTML tags",
+      "It switches from TCP to connectionless UDP for all image objects",
+      "It forces intermediate routers to cache every image permanently"
     ],
-    "answer": 3,
-    "explanation": "An application-layer message is encapsulated into a transport-layer segment, which is encapsulated into a network-layer datagram, which is encapsulated into a link-layer frame."
+    "answer": 0,
+    "explanation": "Non-persistent HTTP opens and closes a separate TCP connection for every object. Persistent HTTP reuses one open TCP connection for multiple objects, saving repeated TCP handshake RTTs and connection overhead."
   },
   {
     "id": 17,
-    "section": 1,
-    "topic": "Layer Devices",
-    "question": "In the standard 5-layer Internet architecture, which layers are implemented by a typical Layer-2 Ethernet switch versus a Layer-3 router?",
+    "section": 2,
+    "topic": "HTTP Methods",
+    "question": "Which HTTP method asks a server to return only the response headers—without the object body—for a given URL?",
     "options": [
-      "Switch: Physical only; Router: Physical, Link, Network, and Transport",
-      "Switch: Physical and Link; Router: Physical, Link, and Network",
-      "Switch: Physical, Link, and Network; Router: all five layers including Application",
-      "Both switches and routers implement all five layers to inspect HTTP URLs"
+      "PUT",
+      "POST",
+      "GET",
+      "HEAD"
     ],
-    "answer": 1,
-    "explanation": "A Layer-2 switch implements the Physical and Link layers (inspecting MAC headers), whereas a router implements Physical, Link, and Network layers (inspecting IP headers). Transport and Application layers run on end systems."
+    "answer": 3,
+    "explanation": "HEAD returns the exact headers a GET request would produce, omitting the entity body (useful for debugging or checking metadata). POST submits form input in the body, PUT uploads/replaces a resource, and GET fetches the resource."
   },
   {
     "id": 18,
-    "section": 1,
-    "topic": "Wireshark Encapsulation",
-    "question": "When inspecting a captured HTTP web request in Wireshark's packet details pane, which protocol layers appear nested from outermost (bottom of stack) to innermost (top of stack)?",
+    "section": 2,
+    "topic": "HTTP Status Codes",
+    "question": "Which HTTP status code informs a browser that a requested page has moved permanently to a URL given in the `Location` header?",
     "options": [
-      "Ethernet II -> IPv4 -> TCP -> HTTP",
-      "Ethernet II -> TCP -> IPv4 -> HTTP",
-      "IPv4 -> Ethernet II -> UDP -> HTTP",
-      "HTTP -> TCP -> IPv4 -> Ethernet II"
+      "301 Moved Permanently",
+      "200 OK",
+      "400 Bad Request",
+      "404 Not Found"
     ],
     "answer": 0,
-    "explanation": "Because encapsulation wraps higher-layer payloads inside lower-layer headers, Wireshark displays the outermost link layer first (Ethernet II), then network (IPv4/IPv6), then transport (TCP), and finally application (HTTP)."
+    "explanation": "301 Moved Permanently redirects the client to the new URL in the Location header. 200 means success, 400 indicates a malformed request, and 404 means the document was not found."
   },
   {
     "id": 19,
-    "section": 1,
-    "topic": "Malware Types",
-    "question": "How does a computer worm differ from a computer virus?",
+    "section": 2,
+    "topic": "HTTP Basic Auth & Wireshark",
+    "question": "A user logs into a plain HTTP (port 80) site protected by HTTP Basic Authentication. What can a passive Wireshark capture reveal?",
     "options": [
-      "A worm cannot enroll hosts into a botnet, whereas a virus always creates a botnet",
-      "A worm requires a user to open an infected email attachment, while a virus spreads only via USB drives",
-      "A virus requires user interaction to execute an infected object, while a worm can enter a host and execute/propagate itself passively without explicit user execution",
-      "A virus only logs keystrokes, whereas a worm only performs IP spoofing"
+      "The username and password exposed in the `Authorization` header",
+      "Only an AES-encrypted ciphertext block that cannot be decoded",
+      "Nothing, because TCP encrypts all HTTP request headers by default",
+      "A SHA-256 salted digest with no recoverable password characters"
     ],
-    "answer": 2,
-    "explanation": "Both viruses and worms are self-replicating malware, but a virus requires receiving and executing an object (such as an attachment), whereas a worm exploits vulnerabilities to passively enter and self-execute on a host."
+    "answer": 0,
+    "explanation": "Plain HTTP has zero encryption, and HTTP Basic Auth merely Base64-encodes `username:password` in the `Authorization` header, which Wireshark displays in cleartext. HTTPS (HTTP over TLS) is needed to protect credentials."
   },
   {
     "id": 20,
-    "section": 1,
-    "topic": "Network Attacks",
-    "question": "An attacker configures a wireless interface in promiscuous mode on a shared Wi-Fi network to record unencrypted credentials passing nearby. What type of attack is this?",
+    "section": 2,
+    "topic": "HTTP Cookies",
+    "question": "Since HTTP itself is stateless, how do cookies allow a website to recognize a returning user across separate visits?",
     "options": [
-      "BGP route hijacking",
-      "Packet sniffing",
-      "Distributed Denial of Service (DDoS)",
-      "IP spoofing"
+      "Local DNS resolver caches the user's shopping cart inside a TXT resource record",
+      "Server sends `Set-Cookie`, browser stores it and attaches `Cookie` on later requests",
+      "Browser writes the user's session ID into the IPv4 header options on every datagram",
+      "Server keeps the original TCP connection open permanently for weeks between visits"
     ],
     "answer": 1,
-    "explanation": "Packet sniffing uses a promiscuous network interface on a broadcast or shared medium (such as shared Ethernet or wireless) to passively capture and inspect all passing frames, including cleartext passwords. IP spoofing injects packets with forged source addresses."
+    "explanation": "Cookies combine four elements: a `Set-Cookie` response header, a browser-managed cookie file, a `Cookie` header sent in subsequent requests, and a server-side backend database mapping the cookie ID to user state."
   },
   {
     "id": 21,
     "section": 2,
-    "topic": "Application Architectures",
-    "question": "Which characteristic is true of the client-server architecture but NOT of a pure peer-to-peer (P2P) architecture?",
+    "topic": "Email Protocols",
+    "question": "Which pair of protocols correctly matches sending mail between mail servers versus retrieving mail from a server to a user agent?",
     "options": [
-      "New participating hosts automatically add upload capacity to serve other hosts",
-      "There is an always-on server with a permanent IP address, and clients do not communicate directly with one another",
-      "Hosts communicate using IP addresses and port numbers",
-      "Application code runs exclusively on end systems rather than network-core routers"
+      "HTTP for server-to-server push; DNS MX for user retrieval",
+      "IMAP for server-to-server push; SMTP for user retrieval",
+      "UDP for server-to-server push; FTP for user retrieval",
+      "SMTP for server-to-server push; IMAP for user retrieval"
     ],
-    "answer": 1,
-    "explanation": "In client-server architecture, an always-on server with a fixed IP handles requests and clients do not talk directly to each other. In pure P2P, arbitrary intermittently connected end systems communicate directly and contribute service capacity (self-scalability)."
+    "answer": 3,
+    "explanation": "SMTP (TCP port 25) is a push protocol used to submit mail and transfer it between mail servers. Because SMTP cannot pull mail from a mailbox, a mail access protocol such as IMAP (or webmail over HTTP) retrieves messages."
   },
   {
     "id": 22,
     "section": 2,
-    "topic": "Process Addressing",
-    "question": "Why is a host's 32-bit IP address alone insufficient to deliver an incoming message to the intended network application?",
+    "topic": "DNS Resource Records",
+    "question": "Which DNS record type maps an alias hostname (like `www.corp.example`) to its canonical hostname?",
     "options": [
-      "IP addresses are only used at the Link layer, not the Network layer",
-      "Multiple network processes may be running simultaneously on the same host, so a port number is also needed to identify the specific receiving process",
-      "Web servers do not have IP addresses and rely solely on DNS hostnames",
-      "IP addresses change on every hop across routers"
+      "MX",
+      "CNAME",
+      "A",
+      "NS"
     ],
     "answer": 1,
-    "explanation": "An IP address identifies a host interface, while a port number identifies a specific process/socket on that host (e.g., port 80 for HTTP, port 25 for SMTP). Together, IP address + port number address the receiving process."
+    "explanation": "CNAME maps an alias to its canonical (real) name. A maps hostname to IPv4 address, NS identifies an authoritative name server, and MX identifies the mail server hostname."
   },
   {
     "id": 23,
     "section": 2,
-    "topic": "App Transport Requirements",
-    "question": "Which application category is typically loss-tolerant and time-sensitive, requiring a minimum throughput rather than 100% data integrity?",
+    "topic": "Iterative vs Recursive DNS",
+    "question": "In standard Internet DNS resolution, why do root and TLD servers usually handle **iterative** queries rather than **recursive** queries?",
     "options": [
-      "Static HTML web document download",
-      "Real-time audio/video telephony",
-      "Electronic mail (SMTP/IMAP)",
-      "File transfer (FTP)"
+      "Recursive queries are forbidden over UDP and require TLS handshakes first",
+      "Iterative referrals avoid overloading upper-tier servers with recursion state",
+      "Iterative queries bypass the local ISP DNS resolver on every web request",
+      "Root servers already hold every organization's IP address in local memory"
     ],
     "answer": 1,
-    "explanation": "Real-time audio/video apps can tolerate small packet losses but require low latency (tens of ms) and minimum bandwidth. File transfer, email, and web documents are elastic and require zero data loss."
+    "explanation": "A recursive query forces the contacted server to resolve the entire name itself. Typically a host sends a recursive query to its local DNS server, which then issues iterative queries to Root -> TLD -> Authoritative servers so upper-tier servers stay lightweight."
   },
   {
     "id": 24,
     "section": 2,
-    "topic": "TCP vs UDP Services",
-    "question": "Which of the following services is NOT provided by vanilla TCP?",
+    "topic": "DNS Wireshark & nslookup",
+    "question": "When a browser performs a typical DNS lookup captured in Wireshark, which transport protocol and ports appear in the query packet?",
     "options": [
-      "Connection setup before data transfer",
-      "Reliable, in-order byte delivery",
-      "Minimum throughput guarantees, timing bounds, and encryption",
-      "Flow control and congestion control"
+      "TCP from source port 53 to destination port 80",
+      "ICMP Echo Request from source port 0 to destination port 53",
+      "UDP from a random ephemeral source port to destination port 53",
+      "UDP from source port 53 to destination port 53"
     ],
     "answer": 2,
-    "explanation": "TCP provides connection setup, reliable delivery, flow control, and congestion control, but it does NOT provide delay/timing guarantees, minimum bandwidth guarantees, or encryption (encryption is added via TLS)."
+    "explanation": "Standard DNS queries travel over UDP to destination port 53 using a randomly selected ephemeral client source port. If answered by a local caching resolver, `nslookup` marks the reply as non-authoritative."
   },
   {
     "id": 25,
-    "section": 2,
-    "topic": "TLS Placement",
-    "question": "Where is Transport Layer Security (TLS) implemented in the Internet protocol stack?",
-    "options": [
-      "At the application layer (using TLS libraries on top of TCP)",
-      "Inside the operating system kernel's IP forwarding engine",
-      "Inside Layer-2 Ethernet switch firmware",
-      "Inside UDP headers as an optional checksum extension"
-    ],
-    "answer": 0,
-    "explanation": "Although named Transport Layer Security, TLS is implemented in the application layer (logically sitting between the application and TCP): apps invoke TLS libraries that encrypt/authenticate data and pass protected records to TCP."
-  },
-  {
-    "id": 26,
-    "section": 2,
-    "topic": "HTTP Properties",
-    "question": "Why is HTTP described as a 'stateless' protocol?",
-    "options": [
-      "HTTP responses never include status codes or header fields",
-      "It runs over connectionless UDP rather than TCP",
-      "Clients cannot request more than one object from the same server",
-      "An HTTP server maintains no built-in memory of past requests from a client"
-    ],
-    "answer": 3,
-    "explanation": "HTTP is stateless because the server does not retain state about previous client requests; each request is treated independently. Stateful features like logins and shopping carts are layered on top using cookies."
-  },
-  {
-    "id": 27,
-    "section": 2,
-    "topic": "Persistent vs Non-Persistent HTTP",
-    "question": "How does persistent HTTP (default in HTTP/1.1) improve over non-persistent HTTP when loading a webpage containing an HTML file and 10 embedded images on the same server?",
-    "options": [
-      "It eliminates the need for DNS resolution of the server's hostname",
-      "It reuses a single TCP connection to transfer multiple objects, avoiding repeated TCP handshake overhead",
-      "It compresses every image into a single Ethernet frame",
-      "It sends all objects over UDP to avoid TCP acknowledgements"
-    ],
-    "answer": 1,
-    "explanation": "Non-persistent HTTP opens and closes a separate TCP connection for each object. Persistent HTTP keeps one TCP connection open to fetch multiple objects sequentially or pipelined, cutting connection-setup latency and overhead."
-  },
-  {
-    "id": 28,
-    "section": 2,
-    "topic": "HTTP Methods",
-    "question": "How does an HTTP POST request typically differ from an HTTP GET request when submitting form input to a web server?",
-    "options": [
-      "GET uses TCP port 443, whereas POST uses UDP port 80",
-      "GET places form data in the message entity body, while POST appends it after '?' in the URL",
-      "POST carries user form input in the HTTP request's entity body, whereas GET embeds parameters in the URL query string after '?'",
-      "POST returns only response headers without a body, whereas GET returns the full object"
-    ],
-    "answer": 2,
-    "explanation": "POST sends user input (such as login forms) in the HTTP entity body, while GET appends parameters to the URL after '?'. HEAD requests only headers without the response body, and PUT uploads/replaces a resource at the specified URL."
-  },
-  {
-    "id": 29,
-    "section": 2,
-    "topic": "HTTP Message Format",
-    "question": "In an ASCII HTTP/1.1 request or response message, what marks the end of the header lines and the start of the optional entity body?",
-    "options": [
-      "A blank line consisting solely of a carriage return and line feed (\\r\\n)",
-      "A TCP FIN flag",
-      "A semicolon followed by a null byte",
-      "The string END_HEADER"
-    ],
-    "answer": 0,
-    "explanation": "Each HTTP header line ends with \\r\\n, and an empty line (\\r\\n by itself) terminates the header section so the receiver knows where the entity body begins."
-  },
-  {
-    "id": 30,
-    "section": 2,
-    "topic": "HTTP Status Codes",
-    "question": "Which HTTP response status code indicates that the requested object has been permanently relocated and its new URL appears in the Location header?",
-    "options": [
-      "301 Moved Permanently",
-      "505 HTTP Version Not Supported",
-      "200 OK",
-      "404 Not Found",
-      "400 Bad Request"
-    ],
-    "answer": 0,
-    "explanation": "301 Moved Permanently tells the client the resource moved permanently and supplies the new URL in the Location: header. 200 means success, 400 is malformed request, 404 is missing resource, and 505 is unsupported HTTP version."
-  },
-  {
-    "id": 31,
-    "section": 2,
-    "topic": "HTTP Headers & Wireshark",
-    "question": "In a Wireshark capture of an HTTP/1.1 response, which header tells the browser how many bytes of payload body follow the headers, and which header indicates when the file was last updated on the server?",
-    "options": [
-      "Accept-Language and User-Agent",
-      "Connection and Host",
-      "ETag and Accept-Encoding",
-      "Content-Length and Last-Modified"
-    ],
-    "answer": 3,
-    "explanation": "Content-Length specifies the byte length of the response entity body, while Last-Modified records the timestamp when the object was last changed at the origin server (used for caching/conditional requests)."
-  },
-  {
-    "id": 32,
-    "section": 2,
-    "topic": "HTTP Basic Auth Security",
-    "question": "A user accesses a password-protected page over plain HTTP (port 80) and enters a username and password. When the traffic is captured in Wireshark, what is observed?",
-    "options": [
-      "The password is sent over UDP port 53 instead of TCP port 80",
-      "The first GET fails with an authentication challenge, and the subsequent HTTP request carries the credentials visibly in the Authorization header",
-      "Wireshark hides the Authorization header unless the server's private key is loaded",
-      "The credentials are automatically encrypted by TCP so Wireshark shows only random bytes"
-    ],
-    "answer": 1,
-    "explanation": "Plain HTTP uses no encryption; HTTP Basic Authentication only Base64-encodes 'username:password' inside the Authorization header (which Wireshark decodes directly in cleartext). Protecting web credentials requires HTTPS (HTTP over TLS)."
-  },
-  {
-    "id": 33,
-    "section": 2,
-    "topic": "HTTP Cookies",
-    "question": "Which set accurately lists the four components that enable HTTP cookies to maintain user state?",
-    "options": [
-      "Set-Cookie header in HTTP response, Cookie header in subsequent HTTP requests, cookie file managed by the user's browser, and a back-end database at the website",
-      "Proxy server, CDN manifest, email mailbox, and SMTP queue",
-      "HTTP POST body, TLS certificate, router NAT table, and ARP cache",
-      "TCP sequence number, IP TTL, browser bookmark file, and DNS cache"
-    ],
-    "answer": 0,
-    "explanation": "Cookies work via four coordinated pieces: (1) a Set-Cookie header from the server, (2) a cookie file stored by the browser, (3) a Cookie header attached to future requests to that site, and (4) a server-side database mapping the cookie ID to user state."
-  },
-  {
-    "id": 34,
-    "section": 2,
-    "topic": "Web Caches",
-    "question": "When a browser is configured to use a local institutional Web cache (proxy server), what happens on a cache miss?",
-    "options": [
-      "The cache opens a connection to the origin server, retrieves the object, stores a local copy, and forwards the object to the client",
-      "The cache returns 404 Not Found and the browser retries later",
-      "The origin server pushes all of its files to the cache ahead of time",
-      "The browser bypasses the cache and queries the root DNS server directly"
-    ],
-    "answer": 0,
-    "explanation": "A Web cache acts as both a server (to the client) and a client (to the origin server). On a cache miss, it fetches the requested object from the origin server, caches a copy locally, and returns it to the requesting browser."
-  },
-  {
-    "id": 35,
-    "section": 2,
-    "topic": "Email Architecture",
-    "question": "Which protocol is used to push email from a sender's mail server to a recipient's mail server, and which protocol is commonly used by a user agent to retrieve and organize messages stored on a mail server?",
-    "options": [
-      "DNS pushes messages between mail servers; FTP retrieves them",
-      "SMTP pushes messages to and between mail servers (over TCP port 25); IMAP retrieves and manages messages/folders on the receiver's mail server",
-      "IMAP pushes between mail servers; SMTP retrieves messages to the user agent",
-      "HTTP pushes between mail servers; UDP retrieves messages to the user agent"
-    ],
-    "answer": 1,
-    "explanation": "SMTP (Simple Mail Transfer Protocol) is a push protocol over TCP (port 25) used to send mail to/between mail servers. Because SMTP cannot pull mail from a server, a mail access protocol such as IMAP (or HTTP for webmail) is used to retrieve messages."
-  },
-  {
-    "id": 36,
-    "section": 2,
-    "topic": "SMTP Commands",
-    "question": "During an SMTP dialogue, after the client issues the DATA command and receives '354 Enter mail', how does the client signal the end of the email message body?",
-    "options": [
-      "By sending Content-Length: 0",
-      "By immediately closing the TCP socket with RST",
-      "By sending a line containing only a single period (.)",
-      "By typing END_DATA followed by two spaces"
-    ],
-    "answer": 2,
-    "explanation": "In SMTP, the client marks the end of the DATA message body with a single period on a line by itself (\\r\\n.\\r\\n), after which the server responds with '250 Message accepted for delivery'."
-  },
-  {
-    "id": 37,
-    "section": 2,
-    "topic": "DNS Design",
-    "question": "Why is the Domain Name System (DNS) implemented as a distributed, hierarchical database rather than a single centralized server?",
-    "options": [
-      "Centralized servers cannot listen on UDP port 53",
-      "Hierarchical DNS completely eliminates the need for caching",
-      "IP addresses are too long to fit in a single relational database",
-      "A single server would create a single point of failure, suffer overwhelming traffic volume, sit far from many clients, and be a maintenance bottleneck"
-    ],
-    "answer": 3,
-    "explanation": "A centralized DNS server does not scale: it introduces a single point of failure, massive query volume, high latency for distant users, and unmanageable global updates. DNS instead uses Root, TLD, and Authoritative servers plus caching."
-  },
-  {
-    "id": 38,
-    "section": 2,
-    "topic": "DNS Hierarchy",
-    "question": "In the DNS server hierarchy, which tier directly knows the authoritative name servers for domains like example.org or univ.edu?",
-    "options": [
-      "DHCP servers co-located on home routers",
-      "Top-Level Domain (TLD) DNS servers (such as .org and .edu servers)",
-      "Root DNS servers directly store every domain's IP address",
-      "Local ISP caching resolvers only"
-    ],
-    "answer": 1,
-    "explanation": "Root servers refer queries to TLD servers (.com, .org, .edu, country TLDs like .ca). TLD servers store NS/A referrals pointing to each organization's authoritative DNS servers."
-  },
-  {
-    "id": 39,
-    "section": 2,
-    "topic": "Iterative vs Recursive DNS",
-    "question": "How does an iterative DNS query differ from a recursive DNS query?",
-    "options": [
-      "In an iterative query, a contacted server that does not know the answer replies with the address of the next server to ask; in a recursive query, the contacted server takes responsibility for resolving the name on the requester's behalf",
-      "In an iterative query, the contacted server resolves the entire name itself before replying; in a recursive query, it returns a referral to the next server",
-      "Iterative queries bypass authoritative servers, while recursive queries bypass local DNS servers",
-      "Iterative queries always use TCP, while recursive queries always use ICMP"
-    ],
-    "answer": 0,
-    "explanation": "In practice, the host sends a recursive query to its local DNS server, which then typically performs iterative queries up the hierarchy (Root -> TLD -> Authoritative) so upper-level servers aren't overloaded with recursion state."
-  },
-  {
-    "id": 40,
-    "section": 2,
-    "topic": "DNS Resource Records",
-    "question": "Which DNS resource record type maps a domain name to the hostname of its mail server, and which type maps an alias hostname to its canonical (real) hostname?",
-    "options": [
-      "MX for mail server; CNAME for canonical alias",
-      "A for mail server; NS for canonical alias",
-      "NS for mail server; A for canonical alias",
-      "SOA for mail server; AAAA for canonical alias",
-      "CNAME for mail server; MX for canonical alias"
-    ],
-    "answer": 0,
-    "explanation": "MX (Mail Exchanger) maps a domain to its SMTP mail server hostname, CNAME maps an alias to its canonical hostname, NS identifies an authoritative name server, A maps a hostname to an IPv4 address, and AAAA maps to an IPv6 address."
-  },
-  {
-    "id": 41,
-    "section": 2,
-    "topic": "DNS Caching & nslookup",
-    "question": "You run `nslookup -type=mx example.edu` without specifying a DNS server, and the output says 'Non-authoritative answer'. Why?",
-    "options": [
-      "The command failed because MX records cannot be queried with nslookup",
-      "The domain example.edu does not have any mail servers configured",
-      "DNSSEC rejected the signature on the MX record",
-      "The reply was returned by your local DNS resolver (often from cache or recursion) rather than directly from example.edu's own authoritative DNS server"
-    ],
-    "answer": 3,
-    "explanation": "When no server is specified, nslookup queries your configured local DNS resolver. Answers returned by a caching/recursive resolver (rather than directly from the zone's authoritative name server) are flagged as non-authoritative."
-  },
-  {
-    "id": 42,
-    "section": 2,
-    "topic": "DNS Transport & Wireshark",
-    "question": "When a browser resolves a website hostname and you filter for `dns` in Wireshark, what transport protocol and port numbers are typically seen in the DNS query packet?",
-    "options": [
-      "ICMP with type 8 and code 0",
-      "UDP with source port 80 and destination port 80",
-      "UDP with a random ephemeral source port and destination port 53",
-      "TCP with source port 53 and destination port 80"
-    ],
-    "answer": 2,
-    "explanation": "Standard DNS queries are carried over UDP to destination port 53, using a randomly chosen ephemeral source port at the client (which also matches the 16-bit DNS transaction ID to pair queries with replies)."
-  },
-  {
-    "id": 43,
-    "section": 2,
-    "topic": "DNS Record Insertion",
-    "question": "A startup registers `newcloud.com` and runs its own authoritative server `ns1.newcloud.com` at IP `198.51.100.10`. Which two records must the registrar insert into the `.com` TLD server?",
-    "options": [
-      "A CNAME record pointing `.com` to `newcloud.com` and an AAAA record for root",
-      "An NS record `(newcloud.com, ns1.newcloud.com, NS)` and a glue A record `(ns1.newcloud.com, 198.51.100.10, A)`",
-      "A Set-Cookie header and an HTTP 301 redirect",
-      "An A record for `www.newcloud.com` and an MX record for `newcloud.com`"
-    ],
-    "answer": 1,
-    "explanation": "The TLD server needs the NS record naming the domain's authoritative server plus the corresponding A (glue) record giving that authoritative server's IP address. The startup then places its own `www` (A) and mail (MX) records on `ns1.newcloud.com`."
-  },
-  {
-    "id": 44,
-    "section": 2,
-    "topic": "DNS Security",
-    "question": "What is DNS cache poisoning, and what protocol extension was designed to provide cryptographic authentication of DNS replies?",
-    "options": [
-      "Deleting expired TTL entries from a local resolver; mitigated by IMAP",
-      "Exhausting ephemeral client ports during TCP handshakes; mitigated by NAT",
-      "Injecting forged hostname-to-IP mappings into a DNS resolver's cache to redirect users; mitigated by DNSSEC",
-      "Flooding port 80 with HTTP GETs; prevented by HTTP/1.1"
-    ],
-    "answer": 2,
-    "explanation": "In DNS cache poisoning (DNS spoofing), an attacker feeds bogus DNS replies into a resolver's cache so future users are sent to malicious IPs. DNSSEC (RFC 4033) adds cryptographic authentication to DNS records."
-  },
-  {
-    "id": 45,
     "section": 3,
     "topic": "File Distribution Math",
-    "question": "A server with upload rate u_s = 10 Mbps distributes a file of size F = 100 Mbits to N = 10 peers. Each peer has download rate d_i = 5 Mbps and upload rate u_i = 1 Mbps. What is the minimum distribution time using Client-Server versus P2P?",
+    "question": "A server (`u_s = 10 Mbps`) distributes a `100 Mbit` file to `N = 10` peers. Each peer has download rate `d_i = 5 Mbps` and upload rate `u_i = 1 Mbps`. What is the minimum distribution time for Client-Server vs P2P?",
     "options": [
       "Client-Server: 100 s; P2P: 20 s",
-      "Client-Server: 50 s; P2P: 25 s",
       "Client-Server: 20 s; P2P: 10 s",
+      "Client-Server: 50 s; P2P: 25 s",
       "Client-Server: 100 s; P2P: 50 s"
     ],
     "answer": 3,
-    "explanation": "Client-Server: D_cs = max(N*F/u_s, F/d_min) = max(10*100/10, 100/5) = max(100, 20) = 100 s. P2P: D_p2p = max(F/u_s, F/d_min, N*F/(u_s + sum(u_i))) = max(10, 20, 1000 / (10 + 10)) = max(10, 20, 50) = 50 s."
+    "explanation": "Client-Server: max(N*F/u_s, F/d_min) = max(10*100/10, 100/5) = max(100, 20) = 100 s. P2P: max(F/u_s, F/d_min, N*F/(u_s + sum(u_i))) = max(10, 20, 1000 / (10 + 10)) = max(10, 20, 50) = 50 s."
+  },
+  {
+    "id": 26,
+    "section": 3,
+    "topic": "P2P Self-Scalability",
+    "question": "What makes P2P file distribution 'self-scaling' as more peers join to download a file?",
+    "options": [
+      "Trackers compress the file proportionally to the number of active peers",
+      "Each new peer adds upload capacity alongside its download demand",
+      "The origin server automatically doubles its link speed for each peer",
+      "Peers stop downloading once half the torrent finishes receiving chunks"
+    ],
+    "answer": 1,
+    "explanation": "Unlike client-server where total time grows linearly as `N*F/u_s`, every P2P peer redistributes chunks it receives, so aggregate upload capacity (`u_s + sum(u_i)`) grows alongside `N`."
+  },
+  {
+    "id": 27,
+    "section": 3,
+    "topic": "BitTorrent Chunk Policy",
+    "question": "In BitTorrent, what does a peer obtain from the tracker, and which missing 256 KB chunks does it request first?",
+    "options": [
+      "A DHCP lease for the swarm; requests most common chunks first",
+      "Only the top four uploaders; requests largest chunks first",
+      "The complete encrypted file; requests sequential chunks first",
+      "A list of participating peers; requests rarest chunks first"
+    ],
+    "answer": 3,
+    "explanation": "The tracker only tracks active peers in the torrent (it does not host file chunks). After querying neighbors' chunk bitmaps, a peer requests the rarest chunks first to equalize chunk availability quickly."
+  },
+  {
+    "id": 28,
+    "section": 3,
+    "topic": "BitTorrent Tit-for-Tat",
+    "question": "Why does a BitTorrent peer 'optimistically unchoke' a random neighbor every 30 seconds in addition to serving its top 4 uploaders?",
+    "options": [
+      "To force choked peers to disconnect permanently from the tracker server",
+      "To bypass TCP congestion control whenever packet loss occurs on the link",
+      "To verify that the tracker still holds an authoritative DNS record",
+      "To let new peers acquire initial chunks and discover better trading partners"
+    ],
+    "answer": 3,
+    "explanation": "A peer uploads to the top 4 peers sending it chunks fastest (recomputed every 10 s). Optimistically unchoking one random peer every 30 s lets newcomers bootstrap chunks and potentially reciprocate into the top 4."
+  },
+  {
+    "id": 29,
+    "section": 3,
+    "topic": "Video Compression",
+    "question": "How does temporal video coding differ from spatial video coding?",
+    "options": [
+      "Temporal applies only to constant-bit-rate streams; spatial applies only to audio",
+      "Temporal removes redundancy inside one image; spatial encodes cross-frame changes",
+      "Temporal buffers packets at the client player; spatial selects the CDN edge node",
+      "Temporal encodes frame-to-frame changes; spatial compresses within one frame"
+    ],
+    "answer": 3,
+    "explanation": "Spatial coding compresses redundancy inside one image (e.g., runs of identical pixels), whereas temporal coding compresses across consecutive frames by sending only what changed from frame `i` to `i+1`."
+  },
+  {
+    "id": 30,
+    "section": 3,
+    "topic": "Playout Buffering",
+    "question": "What primary network impairment does client-side video playout buffering compensate for?",
+    "options": [
+      "Static DNS hostname resolution failures",
+      "Duplicate MAC addresses on the home Ethernet switch",
+      "Variable end-to-end network delay (jitter)",
+      "Expired X.509 certificates on the streaming origin"
+    ],
+    "answer": 2,
+    "explanation": "Continuous video playback must render frames at the original recording rate. Initial playout delay and a client buffer absorb fluctuations in packet arrival times (jitter) so playback doesn't stall."
+  },
+  {
+    "id": 31,
+    "section": 3,
+    "topic": "DASH Streaming",
+    "question": "In DASH (Dynamic, Adaptive Streaming over HTTP), which side chooses the bitrate and timing for each video chunk request?",
+    "options": [
+      "Core ISP routers, rewriting the manifest based on OSPF cost",
+      "The client, using the manifest file and measured bandwidth",
+      "The origin server, pushing chunks over raw UDP sockets",
+      "The local DNS resolver, picking a bitrate per A-record lookup"
+    ],
+    "answer": 1,
+    "explanation": "DASH puts adaptation intelligence at the client: the server provides chunks encoded at multiple bitrates plus a manifest file of URLs, and the client monitors bandwidth to pick when, where, and what bitrate to fetch next."
+  },
+  {
+    "id": 32,
+    "section": 3,
+    "topic": "CDN Placement & DNS",
+    "question": "How does a CDN 'Enter Deep' deployment differ from a 'Bring Home' deployment?",
+    "options": [
+      "'Enter Deep' uses BGP exclusively; 'Bring Home' replaces HTTP with BitTorrent peer swarms",
+      "'Enter Deep' uses one mega-server at the origin; 'Bring Home' caches video on user laptops",
+      "'Enter Deep' disables DNS CNAME redirection; 'Bring Home' assigns static IPs per viewer",
+      "'Enter Deep' puts small clusters inside ISPs; 'Bring Home' puts large clusters at IXPs"
+    ],
+    "answer": 3,
+    "explanation": "'Enter Deep' deploys thousands of small clusters inside access networks close to users, while 'Bring Home' deploys fewer, larger clusters at IXPs near access ISPs to simplify maintenance."
+  },
+  {
+    "id": 33,
+    "section": 3,
+    "topic": "UDP vs TCP Sockets",
+    "question": "In Python socket programming, which argument creates a UDP datagram socket versus a TCP byte-stream socket?",
+    "options": [
+      "UDP: `SOCK_RAW`; TCP: `SOCK_PACKET`",
+      "UDP: `SOCK_STREAM`; TCP: `SOCK_DGRAM`",
+      "UDP: `AF_INET`; TCP: `AF_INET6`",
+      "UDP: `SOCK_DGRAM`; TCP: `SOCK_STREAM`"
+    ],
+    "answer": 3,
+    "explanation": "`AF_INET` selects IPv4 for both; `SOCK_DGRAM` creates a connectionless UDP socket (`sendto`/`recvfrom`), whereas `SOCK_STREAM` creates a connection-oriented TCP socket (`connect`/`send`/`recv`)."
+  },
+  {
+    "id": 34,
+    "section": 3,
+    "topic": "TCP Server Socket Lifecycle",
+    "question": "What is the proper sequence of Python socket calls for a TCP server preparing to handle incoming clients?",
+    "options": [
+      "`socket()` -> `bind()` -> `listen()` -> `accept()`",
+      "`socket()` -> `connect()` -> `bind()` -> `accept()`",
+      "`bind()` -> `socket()` -> `recvfrom()` -> `listen()`",
+      "`socket()` -> `listen()` -> `accept()` -> `bind()`"
+    ],
+    "answer": 0,
+    "explanation": "A TCP server creates its welcoming socket (`socket()`), attaches it to an IP/port (`bind()`), queues incoming connection requests (`listen()`), and blocks until a client completes the handshake (`accept()`)."
+  },
+  {
+    "id": 35,
+    "section": 3,
+    "topic": "Welcoming vs Connection Socket",
+    "question": "After `conn, addr = serverSocket.accept()` returns, why must a TCP server close `conn` rather than `serverSocket` when that client leaves?",
+    "options": [
+      "`serverSocket` must remain open to accept future clients",
+      "Closing `serverSocket` only closes the UDP datagram queue",
+      "`conn` is automatically reused for every future incoming client",
+      "`serverSocket` belongs to the remote client process"
+    ],
+    "answer": 0,
+    "explanation": "`serverSocket` is the welcoming socket listening for new connections, while `conn` is the dedicated socket for that single client's 4-tuple. Closing `conn` ends just that session while keeping the server listening."
+  },
+  {
+    "id": 36,
+    "section": 3,
+    "topic": "Concurrent TCP Chat Server",
+    "question": "Why does a multi-client blocking TCP chat server assign a separate thread to each connected client?",
+    "options": [
+      "Because a single TCP port number cannot be shared by multiple connections otherwise",
+      "So each client can connect peer-to-peer without routing messages through the server",
+      "Because Python forbids calling `send()` more than once from the main thread",
+      "So a blocking `recv()` on one client does not stall other clients or `accept()`"
+    ],
+    "answer": 3,
+    "explanation": "A blocking `recv()` pauses its thread until data arrives. Giving each accepted client socket its own thread allows concurrent message relaying while the main thread continues accepting new clients. When a client disconnects cleanly, `recv()` returns `b''` so the server cleans up and closes `conn`."
+  },
+  {
+    "id": 37,
+    "section": 4,
+    "topic": "Transport vs Network Layer",
+    "question": "What distinguishes the logical communication provided by the Transport layer from that of the Network layer?",
+    "options": [
+      "Transport uses 48-bit MAC labels; Network uses 16-bit port numbers",
+      "Transport connects processes across hosts; Network connects hosts",
+      "Transport operates inside switches; Network operates inside browsers",
+      "Transport connects routers across ISPs; Network connects processes"
+    ],
+    "answer": 1,
+    "explanation": "The Network layer (IP) delivers datagrams between hosts, while the Transport layer (TCP/UDP) extends host-to-host delivery into process-to-process communication on end systems."
+  },
+  {
+    "id": 38,
+    "section": 4,
+    "topic": "UDP vs TCP Demultiplexing",
+    "question": "How does a server's OS demultiplex incoming UDP segments versus incoming TCP segments?",
+    "options": [
+      "Both UDP and TCP use only the source IP and source port number",
+      "UDP uses destination port (and IP); TCP uses the full 4-tuple",
+      "Both UDP and TCP demultiplex strictly by Ethernet destination MAC",
+      "UDP uses the full 4-tuple; TCP uses destination port number only"
+    ],
+    "answer": 1,
+    "explanation": "A UDP socket is identified by `(dest IP, dest port)` so segments from different clients to port 53 hit the same socket. A TCP socket is identified by the 4-tuple `(src IP, src port, dst IP, dst port)`."
+  },
+  {
+    "id": 39,
+    "section": 4,
+    "topic": "UDP Header & Checksum",
+    "question": "Which four fields make up the entire 8-byte UDP header?",
+    "options": [
+      "Source port, destination port, TTL, checksum",
+      "Source IP, destination IP, length, checksum",
+      "Source port, destination port, sequence number, window",
+      "Source port, destination port, length, checksum"
+    ],
+    "answer": 3,
+    "explanation": "UDP has a minimal 8-byte header consisting of four 16-bit fields: source port, destination port, segment length (header + data), and 1's-complement checksum. A matching checksum detects no error, though rare compensating bit flips can still escape detection."
+  },
+  {
+    "id": 40,
+    "section": 4,
+    "topic": "Why UDP Exists",
+    "question": "Which combination explains why real-time voice apps and DNS often prefer UDP over TCP?",
+    "options": [
+      "Zero bit-error probability and dynamic slow-start bandwidth probing",
+      "Strict hardware priority in routers and automatic packet retransmission",
+      "Guaranteed in-order delivery, larger receive windows, and built-in TLS",
+      "Zero handshake RTT, small 8-byte header, and no congestion throttling"
+    ],
+    "answer": 3,
+    "explanation": "UDP is connectionless (no 3-way handshake delay), stateless, uses an 8-byte header instead of 20+ bytes, and applies no congestion control—letting delay-sensitive or single-query apps send immediately."
+  },
+  {
+    "id": 41,
+    "section": 4,
+    "topic": "TCP Sequence Numbers",
+    "question": "Host A sends a TCP segment with `Seq = 1000` carrying `200` bytes of payload. Assuming no other bytes are sent first, what sequence number appears in Host A's next data segment?",
+    "options": [
+      "1201",
+      "1200",
+      "1001",
+      "1400"
+    ],
+    "answer": 1,
+    "explanation": "TCP sequence numbers count bytes in the stream, not segments. Bytes `1000..1199` (200 bytes) are in this segment, so the next segment starts at `1000 + 200 = 1200`."
+  },
+  {
+    "id": 42,
+    "section": 4,
+    "topic": "TCP Sequence & ACK Echo",
+    "question": "Host A sends `Seq = 42, ACK = 80` with 1 byte (`'C'`). Host B immediately echoes `'C'` back in one segment. What `Seq` and `ACK` numbers does Host B send?",
+    "options": [
+      "`Seq = 80, ACK = 42`",
+      "`Seq = 81, ACK = 42`",
+      "`Seq = 80, ACK = 43`",
+      "`Seq = 43, ACK = 81`"
+    ],
+    "answer": 2,
+    "explanation": "A's `ACK = 80` tells B the next expected byte from B is `80` (`Seq = 80`). Having received byte `42` from A, B expects byte `42 + 1 = 43` next (`ACK = 43`)."
+  },
+  {
+    "id": 43,
+    "section": 4,
+    "topic": "TCP Cumulative ACKs",
+    "question": "Host A sends Seg 1 (`Seq=100`, 50 B) and Seg 2 (`Seq=150`, 50 B). Both reach Host B, `ACK=150` is lost, and `ACK=200` arrives at Host A before any timeout. What does Host A do?",
+    "options": [
+      "Immediately retransmits Seg 1 because `ACK=150` never arrived",
+      "Resets the TCP connection with RST due to an out-of-order ACK",
+      "Retransmits both Seg 1 and Seg 2 and halves `ssthresh`",
+      "Treats both segments as acknowledged without retransmitting Seg 1"
+    ],
+    "answer": 3,
+    "explanation": "TCP ACKs are cumulative: receiving `ACK=200` confirms that all bytes strictly below 200 arrived intact, covering for the earlier lost `ACK=150`."
+  },
+  {
+    "id": 44,
+    "section": 4,
+    "topic": "TCP RTT Estimation",
+    "question": "A TCP sender has `EstimatedRTT = 40 ms` and `DevRTT = 4 ms`, then measures `SampleRTT = 72 ms`. With `alpha = 1/8` and `beta = 1/4`, what are the new `EstimatedRTT`, `DevRTT`, and `TimeoutInterval`?",
+    "options": [
+      "`EstimatedRTT = 48 ms`, `DevRTT = 10 ms`, `Timeout = 88 ms`",
+      "`EstimatedRTT = 44 ms`, `DevRTT = 10 ms`, `Timeout = 84 ms`",
+      "`EstimatedRTT = 44 ms`, `DevRTT = 11 ms`, `Timeout = 88 ms`",
+      "`EstimatedRTT = 56 ms`, `DevRTT = 8 ms`, `Timeout = 88 ms`"
+    ],
+    "answer": 1,
+    "explanation": "`EstimatedRTT = 40 + (1/8)(72 - 40) = 40 + 4 = 44 ms`. `DevRTT = (3/4)(4) + (1/4)|72 - 44| = 3 + 28/4 = 10 ms`. `TimeoutInterval = 44 + 4(10) = 84 ms`."
+  },
+  {
+    "id": 45,
+    "section": 4,
+    "topic": "TCP Fast Retransmit",
+    "question": "What receiver behavior enables TCP Fast Retransmit to resend a lost segment before the timeout expires?",
+    "options": [
+      "Holding back all ACKs for 500 ms whenever a sequence gap appears",
+      "Advertising `rwnd = 0` until the missing segment is retransmitted",
+      "Sending an immediate duplicate ACK for each out-of-order segment",
+      "Sending an ICMP Source Quench message back to the sending host"
+    ],
+    "answer": 2,
+    "explanation": "When a gap is detected, the TCP receiver immediately sends a duplicate ACK naming the missing byte. Receiving 3 duplicate ACKs triggers Fast Retransmit of the smallest unACKed segment without waiting for timeout."
   },
   {
     "id": 46,
-    "section": 3,
-    "topic": "P2P Self-Scalability",
-    "question": "Why does P2P file distribution scale dramatically better than client-server as the number of requesting hosts N grows large?",
+    "section": 4,
+    "topic": "Flow vs Congestion Control",
+    "question": "Which pairing correctly distinguishes TCP flow control from TCP congestion control?",
     "options": [
-      "P2P servers always have infinite upload bandwidth",
-      "P2P compresses files by a factor of N before transmitting",
-      "P2P removes the need for any host to upload data",
-      "Every new peer adds both demand and upload capacity, keeping aggregate upload bandwidth growing with N"
+      "Flow control runs inside UDP datagrams; congestion control runs inside IPv4 headers",
+      "Flow control protects core routers (`cwnd`); congestion control protects the receiver (`rwnd`)",
+      "Flow control protects the receiver buffer (`rwnd`); congestion control protects routers (`cwnd`)",
+      "Flow control uses 3 duplicate ACKs; congestion control uses the 3-way SYN handshake"
     ],
-    "answer": 3,
-    "explanation": "In client-server, N*F/u_s grows linearly with N without bound. In P2P, each peer redistributes chunks it receives, so the denominator (u_s + sum of peer upload rates) grows alongside N, giving self-scalability."
+    "answer": 2,
+    "explanation": "Flow control prevents one fast sender from overflowing the receiving host's buffer via the receiver-advertised `rwnd`. Congestion control prevents too many senders from overflowing router buffers via the sender-maintained `cwnd`. In-flight bytes stay `<= min(cwnd, rwnd)`."
   },
   {
     "id": 47,
-    "section": 3,
-    "topic": "BitTorrent Fundamentals",
-    "question": "In BitTorrent, what is the role of the tracker, and what chunk-selection strategy does a peer use when requesting missing 256 KB chunks?",
+    "section": 4,
+    "topic": "TCP 3-Way Handshake",
+    "question": "In a TCP 3-way handshake, the client sends `SYN=1, Seq=200` and the server picks initial sequence number `500`. What values appear in the server's SYN-ACK?",
     "options": [
-      "The tracker stores the entire file; peers request chunks strictly in sequential order",
-      "The tracker maintains the list of peers participating in the torrent; peers request missing chunks using a rarest-first policy",
-      "The tracker encrypts chunks with RSA; peers request the most common chunks first",
-      "The tracker assigns IP addresses via DHCP; peers broadcast requests to all hosts on the Internet"
+      "`SYN=1, ACK=0, Seq=500, ACKnum=201`",
+      "`SYN=1, ACK=1, Seq=500, ACKnum=201`",
+      "`SYN=1, ACK=1, Seq=501, ACKnum=200`",
+      "`SYN=0, ACK=1, Seq=201, ACKnum=501`"
     ],
     "answer": 1,
-    "explanation": "A BitTorrent tracker helps joining peers discover active peers in the torrent (it does not serve the file chunks). Peers query neighbors' chunk lists and request the rarest chunks first so rare pieces replicate quickly across the swarm."
+    "explanation": "A SYN consumes 1 sequence number logically. The server replies with `SYN=1, ACK=1`, its own initial `Seq=500`, and `ACKnum = 200 + 1 = 201`. The client then sends `SYN=0, ACK=1, Seq=201, ACKnum=501`."
   },
   {
     "id": 48,
-    "section": 3,
-    "topic": "BitTorrent Tit-for-Tat",
-    "question": "How does BitTorrent's tit-for-tat mechanism discourage free-riding while still letting newly joined peers discover trading partners?",
+    "section": 4,
+    "topic": "TCP Slow Start & Reno",
+    "question": "A TCP Reno flow reaches `cwnd = 32 MSS` when a **timeout** occurs. What are `ssthresh` and `cwnd` right after the timeout, and what is `cwnd` 5 RTTs later (with no more loss)?",
     "options": [
-      "It requires every peer to pay the tracker before downloading",
-      "It permanently blocks any peer with zero chunks",
-      "It restricts all uploads to TCP port 80",
-      "A peer uploads to the top 4 peers sending it chunks at the highest rate (re-evaluated every 10 s), and optimistically unchokes a random peer every 30 s"
+      "`ssthresh = 16, cwnd = 1`; 5 RTTs later `cwnd = 32 MSS`",
+      "`ssthresh = 16, cwnd = 16`; 5 RTTs later `cwnd = 21 MSS`",
+      "`ssthresh = 16, cwnd = 1`; 5 RTTs later `cwnd = 17 MSS`",
+      "`ssthresh = 32, cwnd = 1`; 5 RTTs later `cwnd = 16 MSS`"
     ],
-    "answer": 3,
-    "explanation": "BitTorrent rewards reciprocity by unchoking the top 4 highest-rate uploaders (recomputed every 10 seconds) and choking others. Every 30 seconds, optimistic unchoking picks a random peer so newcomers can get chunks and potentially enter the top 4."
+    "answer": 2,
+    "explanation": "On timeout, `ssthresh = cwnd/2 = 16` and `cwnd = 1`. Slow Start doubles `cwnd` each RTT: RTT1 -> 2, RTT2 -> 4, RTT3 -> 8, RTT4 -> 16 (`== ssthresh`), switching to Congestion Avoidance (+1 MSS/RTT), so RTT5 -> `17 MSS`. (By contrast, 3 duplicate ACKs in Reno halve `cwnd` to 16 instead of resetting to 1.)"
   },
   {
     "id": 49,
-    "section": 3,
-    "topic": "Video Coding",
-    "question": "What is the difference between spatial coding and temporal coding in video compression?",
+    "section": 5,
+    "topic": "Data Plane vs Control Plane",
+    "question": "How do a router's data plane and control plane differ in timescale and implementation?",
     "options": [
-      "Spatial coding compresses audio tracks; temporal coding compresses subtitles",
-      "Spatial coding removes packets during congestion; temporal coding reorders them",
-      "Spatial coding exploits redundancy within a single image frame; temporal coding exploits redundancy across consecutive frames by encoding differences",
-      "Spatial coding uses constant bit rate (CBR); temporal coding can only use UDP"
+      "Both planes execute strictly on end hosts rather than inside network routers",
+      "Both planes execute strictly in hardware on a nanosecond per-packet timescale",
+      "Data plane forwards packets in hardware (ns); control plane computes routes in software (ms)",
+      "Data plane computes routes in software (ms); control plane forwards packets in hardware (ns)"
     ],
     "answer": 2,
-    "explanation": "Spatial coding reduces bits within one frame (e.g., encoding a run of identical pixel colors once), while temporal coding sends only differences between consecutive frames (e.g., frame i+1 relative to frame i)."
+    "explanation": "The data plane performs per-packet lookup and switching in specialized hardware (nanoseconds), while the control plane runs routing/management protocols in software (milliseconds) to populate forwarding tables."
   },
   {
     "id": 50,
-    "section": 3,
-    "topic": "Video Streaming & Jitter",
-    "question": "Why does a streaming video player buffer several seconds of received video before beginning playback (client playout delay)?",
+    "section": 5,
+    "topic": "Router Switching Fabrics",
+    "question": "Which router switching fabric allows multiple packets to transfer simultaneously between non-conflicting input and output ports?",
     "options": [
-      "To convert VBR video into static JPEG files",
-      "To absorb variable network delays (delay jitter) so the continuous playout constraint can be maintained without stalling",
-      "Because TCP forbids sending data until the entire movie has finished downloading",
-      "To let the DNS server re-resolve the video URL every second"
+      "Single-queue FIFO input buffer",
+      "Crossbar interconnection network",
+      "CPU-controlled main memory copy",
+      "Single shared system bus"
     ],
     "answer": 1,
-    "explanation": "Once playback starts, video frames must be rendered at their original constant rate (continuous playout constraint). Client-side buffering and initial playout delay smooth out network delay jitter so brief slowdowns don't cause playback stalls."
+    "explanation": "Memory switching bottlenecks on CPU/memory bandwidth, and a shared bus moves only one packet at a time. A crossbar provides parallel paths so non-conflicting input-output pairs switch concurrently."
   },
   {
     "id": 51,
-    "section": 3,
-    "topic": "DASH Streaming",
-    "question": "In DASH (Dynamic, Adaptive Streaming over HTTP), which component decides when to fetch the next chunk and which bitrate version to request?",
+    "section": 5,
+    "topic": "Longest-Prefix Matching",
+    "question": "A router has prefix rules:\n- `11001000 00010111 00010*** ********` -> If 0\n- `11001000 00010111 00011000 ********` -> If 1\n- `11001000 00010111 00011*** ********` -> If 2\n- otherwise -> If 3\nWhere does `11001000 00010111 00011000 10110001` go?",
     "options": [
-      "The origin server's TCP congestion window alone",
-      "Core Internet routers using OSPF link metrics",
-      "The local DNS resolver",
-      "The streaming client, after consulting the server's manifest file and measuring its available bandwidth"
+      "Interface 3",
+      "Interface 2",
+      "Interface 1",
+      "Interface 0"
     ],
-    "answer": 3,
-    "explanation": "DASH stores each video chunk encoded at multiple bitrates along with a manifest file listing chunk URLs. Intelligence resides at the client, which measures bandwidth and chooses when, what bitrate, and which server URL to request next."
+    "answer": 2,
+    "explanation": "The destination matches both Interface 2 (21-bit prefix) and Interface 1 (24-bit prefix). Longest-prefix matching always selects the most specific match: Interface 1."
   },
   {
     "id": 52,
-    "section": 3,
-    "topic": "CDN Deployment Strategies",
-    "question": "How do the 'Enter Deep' and 'Bring Home' CDN placement philosophies differ?",
+    "section": 5,
+    "topic": "Binary LPM Address Counts",
+    "question": "An 8-bit address router uses longest-prefix matching:\n- `00` -> If 0\n- `010` -> If 1\n- `01` -> If 2\n- `101` -> If 1\n- `1` -> If 3\nHow many addresses go to Interface 1 and Interface 2?",
     "options": [
-      "'Enter Deep' places one mega-server at the origin, whereas 'Bring Home' stores video on user smartphones",
-      "'Enter Deep' caches DNS only, whereas 'Bring Home' caches only HTML text",
-      "'Enter Deep' deploys many small server clusters inside access ISPs close to users, whereas 'Bring Home' places fewer, larger clusters at IXPs near access networks",
-      "'Enter Deep' uses UDP exclusively, whereas 'Bring Home' uses SMTP"
+      "If 1: 64; If 2: 32",
+      "If 1: 96; If 2: 32",
+      "If 1: 32; If 2: 64",
+      "If 1: 64; If 2: 64"
     ],
-    "answer": 2,
-    "explanation": "'Enter Deep' (e.g., Akamai) pushes servers deep into hundreds/thousands of access networks to minimize delay and hops to end users. 'Bring Home' (e.g., Limelight) installs fewer, larger clusters in IXPs close to access ISPs for easier management."
+    "answer": 0,
+    "explanation": "`010` (`2^5 = 32`) plus `101` (`2^5 = 32`) gives Interface 1 `64` addresses. Prefix `01` spans 64 addresses (`010xxxxx` and `011xxxxx`), but `010xxxxx` matches the longer `010` rule, leaving `32` addresses (`011xxxxx`) for Interface 2."
   },
   {
     "id": 53,
-    "section": 3,
-    "topic": "CDN Redirection via DNS",
-    "question": "When a video provider hosts its content on a third-party CDN, how is a viewer's browser typically directed to a nearby CDN server?",
+    "section": 5,
+    "topic": "IPv4 Header Fields",
+    "question": "In Wireshark, an IPv4 `ping` request shows `Header Length = 20 bytes` and `Total Length = 84 bytes`. What are the payload length and IPv4 upper-layer protocol?",
     "options": [
-      "The content provider's authoritative DNS returns a CNAME pointing to the CDN's domain, and the CDN's authoritative DNS returns the IP address of a nearby CDN node",
-      "The viewer's ISP intercepts the TCP handshake and rewrites the HTML page",
-      "The video is broadcast to every host via Ethernet ARP",
-      "The viewer manually edits their router's BGP table"
+      "64 bytes; ICMP",
+      "44 bytes; ARP",
+      "84 bytes; UDP",
+      "104 bytes; TCP"
     ],
     "answer": 0,
-    "explanation": "When resolving the video URL hostname, the content provider's authoritative DNS responds with a CNAME record pointing into the CDN's domain. The CDN's authoritative DNS then resolves that name to the IP of an optimal nearby edge server."
+    "explanation": "`Payload Length = Total Length - Header Length = 84 - 20 = 64 bytes`. Because `ping` uses ICMP Echo Requests inside IPv4 datagrams, the IPv4 Protocol field is ICMP (and the Version field is 4)."
   },
   {
     "id": 54,
-    "section": 3,
-    "topic": "Socket Abstraction",
-    "question": "In network programming, what best describes a socket?",
+    "section": 5,
+    "topic": "IPv4 TTL Field",
+    "question": "What happens to the IPv4 Time-to-Live (TTL) field as a datagram crosses each intermediate router?",
     "options": [
-      "The software interface ('door') between an application process and the OS-controlled transport layer",
-      "A routing protocol that computes shortest paths between autonomous systems",
-      "A 48-bit hardware address burned into a Wi-Fi chipset",
-      "A physical RJ-45 jack on a network interface card"
+      "Decremented by 1; dropped if it reaches 0",
+      "Incremented by 1; dropped if it reaches 255",
+      "Reset to 64 whenever NAT rewrites the IP",
+      "Unchanged until it reaches the final host"
     ],
     "answer": 0,
-    "explanation": "A socket is the programming interface between an application process (controlled by the app developer) and the end-to-end transport protocol stack (controlled by the OS)."
+    "explanation": "Each router decrements TTL by 1 and discards the datagram (typically returning ICMP TTL Expired) if TTL hits 0, preventing packets from circulating forever in routing loops."
   },
   {
     "id": 55,
-    "section": 3,
-    "topic": "UDP vs TCP Sockets",
-    "question": "In Python's `socket` module, how do you create a UDP socket versus a TCP socket over IPv4?",
+    "section": 5,
+    "topic": "IPv4 Fragmentation Math",
+    "question": "A 1,000-byte IPv4 datagram (20 B header + 980 B payload) crosses a link with MTU = 500 bytes (480 B max payload per fragment). What are Total Length, Offset (in 8-byte units), and MF flag of the **third (final)** fragment?",
     "options": [
-      "UDP: `socket(AF_UNIX, SOCK_RAW)`; TCP: `socket(AF_INET, SOCK_DGRAM)`",
-      "UDP: `socket(AF_INET, SOCK_DGRAM)`; TCP: `socket(AF_INET, SOCK_STREAM)`",
-      "UDP: `socket(AF_INET, SOCK_STREAM)`; TCP: `socket(AF_INET, SOCK_DGRAM)`",
-      "Both UDP and TCP use `socket(AF_INET, SOCK_STREAM)` and differ only in port number"
+      "Length = 40 B, Offset = 120, MF = 0",
+      "Length = 60 B, Offset = 60, MF = 0",
+      "Length = 20 B, Offset = 120, MF = 0",
+      "Length = 40 B, Offset = 960, MF = 1"
     ],
-    "answer": 1,
-    "explanation": "`AF_INET` specifies IPv4. `SOCK_DGRAM` creates a connectionless UDP datagram socket, while `SOCK_STREAM` creates a connection-oriented reliable TCP byte-stream socket."
+    "answer": 0,
+    "explanation": "Fragments 1 and 2 carry `480 + 480 = 960` payload bytes. Fragment 3 carries `980 - 960 = 20` payload bytes + 20 B header = `40 bytes` Total Length, offset `960 / 8 = 120`, and `MF = 0` (last fragment). Reassembly happens only at the final destination."
   },
   {
     "id": 56,
-    "section": 3,
-    "topic": "UDP Socket Calls",
-    "question": "Why does a UDP client pass the server's `(IP, port)` tuple in every `sendto()` call, whereas a connected TCP client simply calls `send()`?",
+    "section": 5,
+    "topic": "CIDR Subnet Capacity",
+    "question": "How many total IPv4 addresses are in a `/27` block, and what is its subnet mask?",
     "options": [
-      "UDP sockets cannot bind to port numbers above 1024",
-      "Python's TCP `send()` automatically broadcasts to all hosts on the subnet",
-      "UDP is connectionless, so no handshake establishes a fixed peer endpoint and each datagram must carry its destination address explicitly",
-      "TCP sockets do not use IP addresses at all"
+      "32 addresses; `255.255.255.224`",
+      "64 addresses; `255.255.255.192`",
+      "16 addresses; `255.255.255.240`",
+      "128 addresses; `255.255.255.128`"
     ],
-    "answer": 2,
-    "explanation": "Because UDP has no connection setup, each datagram is handled independently and the sender must attach the destination `(IP, port)` on every `sendto()`. Similarly, the receiver calls `recvfrom()` to learn the sender's address."
+    "answer": 0,
+    "explanation": "A `/27` prefix leaves `32 - 27 = 5` host bits -> `2^5 = 32` addresses. The first 3 bits of the last octet are `11100000` = `128 + 64 + 32 = 224`, giving mask `255.255.255.224`."
   },
   {
     "id": 57,
-    "section": 3,
-    "topic": "TCP Server Call Order",
-    "question": "What is the correct sequence of Python socket method calls to start a TCP server and accept an incoming client connection?",
+    "section": 5,
+    "topic": "VLSM Subnet Allocation",
+    "question": "From `198.51.100.0/24`, allocate non-overlapping subnets for A (>=100 addresses), B (>=50), and C (>=20):",
     "options": [
-      "`socket()` -> `connect()` -> `listen()` -> `bind()`",
-      "`socket()` -> `bind()` -> `listen()` -> `accept()`",
-      "`bind()` -> `socket()` -> `sendto()` -> `accept()`",
-      "`socket()` -> `accept()` -> `bind()` -> `listen()`"
+      "A: `.0/24`, B: `.128/25`, C: `.192/26`",
+      "A: `.0/25`, B: `.128/26`, C: `.192/27`",
+      "A: `.0/26`, B: `.64/26`, C: `.128/28`",
+      "A: `.0/25`, B: `.64/26`, C: `.192/27`"
     ],
     "answer": 1,
-    "explanation": "A TCP server creates a welcoming socket with `socket()`, binds it to a local interface/port with `bind()`, marks it ready to accept incoming connections with `listen()`, and waits for a client handshake with `accept()`."
+    "explanation": "A needs >=100 -> `/25` (128 addrs, `0..127`). B needs >=50 -> `/26` (64 addrs, `128..191`). C needs >=20 -> `/27` (32 addrs, `192..223`). All three are aligned and non-overlapping."
   },
   {
     "id": 58,
-    "section": 3,
-    "topic": "TCP Welcoming vs Connection Socket",
-    "question": "When a TCP server calls `connectionSocket, addr = serverSocket.accept()`, why should the server close `connectionSocket`—and NOT `serverSocket`—when that client disconnects?",
+    "section": 5,
+    "topic": "DHCP Sequence & Parameters",
+    "question": "What is the 4-step DHCP message sequence, and what does DHCP provide besides the host's IP address?",
     "options": [
-      "`serverSocket` is the welcoming socket listening for future clients, whereas `connectionSocket` is the dedicated socket created for that single client's session",
-      "Closing `connectionSocket` automatically shuts down the server OS",
-      "`serverSocket` only handles UDP traffic",
-      "`serverSocket` belongs to the client process and cannot be closed by the server"
+      "ARP -> Offer -> Request -> ACK; public WAN IP, NAT table, and OSPF area",
+      "Discover -> Request -> Offer -> ACK; TCP port 80, HTTP cookie, and MTU",
+      "Discover -> Offer -> Request -> ACK; subnet mask, gateway IP, and DNS IP",
+      "Request -> Offer -> Discover -> ACK; MAC address, root CA, and BGP table"
     ],
-    "answer": 0,
-    "explanation": "`serverSocket` stays open to listen for and accept new incoming TCP connections. Each call to `accept()` returns a separate `connectionSocket` tied to one client's 4-tuple, which is closed once that client finishes."
+    "answer": 2,
+    "explanation": "DHCP follows DORA (Discover, Offer, Request, ACK over UDP ports 68/67) and gives plug-and-play host configuration: leased IP, subnet mask, first-hop router (gateway) IP, and local DNS server IP."
   },
   {
     "id": 59,
-    "section": 3,
-    "topic": "Multi-Client TCP Server",
-    "question": "Why does a multi-client TCP chat server spawn a separate worker thread per connected client (e.g., via Python's `threading` module)?",
+    "section": 5,
+    "topic": "NAT Translation",
+    "question": "A NAT router maps LAN host `10.0.0.2:4100` to WAN `198.51.100.7:5501` when contacting a web server. When the server's reply reaches the NAT router, how is its destination rewritten?",
     "options": [
-      "Because each thread creates a separate physical Ethernet adapter",
-      "Because Python forbids calling `send()` from the main thread",
-      "Because a single TCP port can only ever serve one client unless separate threads change the server's IP address",
-      "Because blocking `recv()` calls for one client would otherwise freeze the server and prevent it from simultaneously receiving messages from or accepting other clients"
+      "Left unchanged as `198.51.100.7:5501` for the LAN switch",
+      "From `198.51.100.7:80` to broadcast `10.0.0.255:4100`",
+      "From `198.51.100.7:5501` back to `10.0.0.2:4100`",
+      "From `10.0.0.2:4100` out to `198.51.100.7:5501`"
     ],
-    "answer": 3,
-    "explanation": "In a straightforward blocking-socket server, calling `recv()` on one client blocks until data arrives. Giving each accepted `connectionSocket` its own thread lets the server concurrently handle many active clients while the main thread continues accepting new connections."
+    "answer": 2,
+    "explanation": "NAT replaces `(LAN IP, LAN port)` with `(WAN IP, translated WAN port)` outbound and records the pair in its translation table. Inbound replies to `198.51.100.7:5501` are rewritten back to `10.0.0.2:4100`."
   },
   {
     "id": 60,
-    "section": 3,
-    "topic": "Chat Server Architecture",
-    "question": "In a centralized client-server multi-user TCP chat room, when Client A sends a chat message, how do Clients B and C receive it?",
+    "section": 5,
+    "topic": "IPv6 Header Changes",
+    "question": "Which fields/capabilities from IPv4 were removed from the fixed 40-byte IPv6 base header to speed router processing?",
     "options": [
-      "Client A opens direct TCP connections to Clients B and C and sends the message peer-to-peer",
-      "Client A sends an ARP broadcast frame containing the chat text",
-      "The server writes the message into the local DNS cache for Clients B and C to query",
-      "Client A sends the message over its TCP socket to the server, and the server forwards it over the respective connection sockets of all other connected clients"
+      "Header checksum, router fragmentation, and base header options",
+      "Source address, destination address, and upper-layer next-header",
+      "Hop limit, version number, and payload length indicator",
+      "Flow label, priority class, and 128-bit interface identifiers"
     ],
-    "answer": 3,
-    "explanation": "In a centralized client-server chat architecture, clients never connect directly to each other; all messages go to the server, which relays (broadcasts) each message to every other active client socket."
+    "answer": 0,
+    "explanation": "IPv6 uses a fixed 40-byte header with 128-bit addresses and drops the IP header checksum, in-network router fragmentation, and variable base-header options. TTL becomes Hop Limit and Protocol becomes Next Header."
   },
   {
     "id": 61,
-    "section": 3,
-    "topic": "Client Concurrency",
-    "question": "In a terminal-based TCP chat client that must continuously listen for incoming messages from other users while also waiting for local keyboard input, what design avoids blocking incoming chat messages while the user is typing?",
+    "section": 6,
+    "topic": "Link-State vs Distance-Vector",
+    "question": "What is the key informational difference between Link-State (LS) and Distance-Vector (DV) routing?",
     "options": [
-      "Close and reopen the TCP connection after every character typed",
-      "Use UDP port 53 for keyboard input",
-      "Call `listen()` and `accept()` inside the client before reading input",
-      "Run a dedicated receiver thread calling `recv()` while the main thread reads keyboard input and calls `send()`"
+      "LS nodes flood global topology and run Dijkstra; DV nodes exchange vectors only with neighbors",
+      "LS requires a remote SDN controller; DV requires semi-permanent TCP sessions",
+      "LS nodes exchange vectors only with neighbors; DV nodes flood the entire global topology",
+      "LS operates only between competing ISPs; DV operates only inside Layer-2 switches"
     ],
-    "answer": 3,
-    "explanation": "Since `input()` blocks waiting for the user and `recv()` blocks waiting for the network, separating them into concurrent threads (or non-blocking I/O) allows real-time display of incoming messages while the user types."
+    "answer": 0,
+    "explanation": "Link-State protocols (like OSPF) broadcast link states so every router knows the full graph and runs Dijkstra's algorithm. Distance-Vector protocols (like RIP) are decentralized, exchanging distance vectors only with immediate neighbors via Bellman-Ford."
   },
   {
     "id": 62,
-    "section": 3,
-    "topic": "Graceful Disconnect Handling",
-    "question": "In a multi-client TCP chat server, what happens on the server's `connectionSocket.recv(1024)` call when a remote client gracefully closes its TCP socket, and how should the server respond?",
+    "section": 6,
+    "topic": "Dijkstra Execution",
+    "question": "In an undirected graph with edges `a-b: 4`, `a-c: 2`, `b-c: 1`, `b-d: 5`, `c-d: 8`, `c-e: 10`, `d-e: 2`, `d-f: 6`, `e-f: 3`, running Dijkstra from `a` yields what shortest cost to `f` and addition order to `N'`?",
     "options": [
-      "`recv()` automatically deletes the user's username from every other client's screen",
-      "`recv()` returns an empty byte string `b''`; the server should remove the client from its active list, notify remaining users, and close `connectionSocket`",
-      "`recv()` returns the string `'FIN'`; the server must restart its welcoming socket",
-      "`recv()` returns `None` forever and leaves the thread alive permanently"
+      "Cost = 14; order `a, c, b, d, f, e`",
+      "Cost = 12; order `a, c, b, e, d, f`",
+      "Cost = 13; order `a, c, b, d, e, f`",
+      "Cost = 15; order `a, b, c, d, e, f`"
     ],
-    "answer": 1,
-    "explanation": "In Python TCP sockets, `recv()` returns `b''` (0 bytes) when the peer cleanly closes the connection. The server must remove that client's socket/username from its shared structures, broadcast a leave notification, close the socket, and exit that client's thread cleanly."
+    "answer": 2,
+    "explanation": "`a(0)` -> `c(2)` (relaxes `b` to `2+1=3`) -> `b(3)` (relaxes `d` to `3+5=8`) -> `d(8)` (relaxes `e` to `10`, `f` to `14`) -> `e(10)` (relaxes `f` to `10+3=13`) -> `f(13)`."
   },
   {
     "id": 63,
-    "section": 4,
-    "topic": "Transport Layer Role",
-    "question": "How does the logical communication provided by the Transport layer differ from that provided by the Network layer?",
+    "section": 6,
+    "topic": "Dijkstra Forwarding Table",
+    "question": "In that same graph (`a-b: 4`, `a-c: 2`, `b-c: 1`, `b-d: 5`, `c-d: 8`, `c-e: 10`, `d-e: 2`, `d-f: 6`, `e-f: 3`), which outgoing links from `a` appear in `a`'s forwarding table for destinations `b` and `e`?",
     "options": [
-      "The Transport layer routes packets between intermediate routers, while the Network layer runs only inside web browsers",
-      "The Transport layer handles MAC addressing on a LAN, while the Network layer handles TCP ports",
-      "The Transport layer encodes bits into voltage levels, while the Network layer encrypts application messages",
-      "The Transport layer provides logical communication between application processes running on different hosts, while the Network layer provides logical communication between hosts"
+      "For `b`: `(a, c)`; for `e`: `(a, b)`",
+      "For `b`: `(a, b)`; for `e`: `(a, c)`",
+      "For `b`: `(a, c)`; for `e`: `(a, c)`",
+      "For `b`: `(a, b)`; for `e`: `(a, b)`"
     ],
-    "answer": 3,
-    "explanation": "The Network layer (IP) delivers datagrams between hosts, whereas the Transport layer (TCP/UDP) extends that service to deliver segments between specific application processes running on those hosts (and executes only in end systems)."
+    "answer": 2,
+    "explanation": "Since `a->c->b` costs `2 + 1 = 3` (less than direct `a->b` of 4), `b`'s shortest path starts on `(a, c)`. Similarly, `e`'s shortest path `a->c->b->d->e` (cost 10) also starts on `(a, c)`."
   },
   {
     "id": 64,
-    "section": 4,
-    "topic": "UDP Demultiplexing",
-    "question": "Two clients at different IP addresses (`192.0.2.10` port `51000` and `198.51.100.25` port `62000`) both send UDP datagrams to a server at `203.0.113.5` port `53`. How does the server demultiplex these segments?",
+    "section": 6,
+    "topic": "Bellman-Ford Calculation",
+    "question": "Router `x` has neighbors `u` (`c(x,u)=3, D_u(z)=6`), `v` (`c(x,v)=5, D_v(z)=3`), and `w` (`c(x,w)=2, D_w(z)=9`). Using Bellman-Ford, what are `D_x(z)` and the next hop?",
     "options": [
-      "It directs both segments to the same UDP socket bound to destination port 53, because UDP demultiplexing uses only the destination port (and destination IP)",
-      "It creates two separate UDP sockets, one for each client 4-tuple",
-      "It drops the second datagram because UDP supports only one client per port",
-      "It initiates a 3-way handshake with each client before choosing a socket"
+      "`D_x(z) = 11`, next hop `w`",
+      "`D_x(z) = 8`, next hop `v`",
+      "`D_x(z) = 5`, next hop `v`",
+      "`D_x(z) = 9`, next hop `u`"
     ],
-    "answer": 0,
-    "explanation": "UDP sockets are identified by a 2-tuple (destination IP, destination port). Segments arriving with the same destination port—even from different source IPs or source ports—are delivered to the exact same UDP socket."
+    "answer": 1,
+    "explanation": "Bellman-Ford takes `min{ c(x,u)+D_u(z), c(x,v)+D_v(z), c(x,w)+D_w(z) } = min{ 3+6, 5+3, 2+9 } = min{ 9, 8, 11 } = 8`, via neighbor `v`."
   },
   {
     "id": 65,
-    "section": 4,
-    "topic": "TCP Demultiplexing",
-    "question": "A web server at `203.0.113.8` port `80` simultaneously handles two separate browser tabs from the SAME client host `198.51.100.4` (using client source ports `49152` and `49153`). Which fields allow the server's TCP layer to deliver each segment to its distinct connection socket?",
+    "section": 6,
+    "topic": "Autonomous Systems",
+    "question": "What two core problems does grouping routers into Autonomous Systems (ASes) solve?",
     "options": [
-      "The full 4-tuple: source IP, source port, destination IP, and destination port",
-      "Source IP address and destination IP address only",
-      "The Ethernet source MAC address and IP TTL field",
-      "Destination port number only"
+      "Routing-table scalability and administrative autonomy",
+      "Wireless hidden terminals and Ethernet frame collisions",
+      "Packet-level encryption and NAT port translation",
+      "IPv4 address exhaustion and TCP slow-start recovery"
     ],
     "answer": 0,
-    "explanation": "TCP demultiplexes incoming segments using the 4-tuple `(source IP, source port, destination IP, destination port)`. Even when two connections come from the same client IP to port 80, their distinct source ports (`49152` vs `49153`) map them to separate sockets."
+    "explanation": "Flat global routing wouldn't scale to billions of destinations, and each ISP/organization needs administrative autonomy to pick its own internal routing protocol and traffic policies."
   },
   {
     "id": 66,
-    "section": 4,
-    "topic": "Why UDP Exists",
-    "question": "Why do applications such as DNS, SNMP, real-time voice, and HTTP/3 often choose UDP instead of TCP?",
+    "section": 6,
+    "topic": "Intra-AS Routing Protocols",
+    "question": "Which classification correctly groups common intra-AS routing protocols?",
     "options": [
-      "UDP automatically encrypts payloads using AES-128",
-      "UDP packets are given strict hardware priority over TCP packets in all Internet routers",
-      "UDP avoids connection-establishment RTT delay, keeps no connection state, uses a small 8-byte header, and imposes no congestion-control throttling",
-      "UDP guarantees zero packet loss and in-order delivery"
+      "RIP and IS-IS are inter-AS; OSPF and BGP are intra-AS only",
+      "OSPF and IS-IS are link-state; RIP and EIGRP are distance-vector",
+      "OSPF and RIP are distance-vector; IS-IS and BGP are link-state",
+      "EIGRP and OSPF are path-vector; RIP is an inter-AS protocol"
     ],
-    "answer": 2,
-    "explanation": "UDP is a lightweight 'no-frills' transport protocol with an 8-byte header, zero handshake latency, no per-connection state, and no congestion control—ideal for quick request-reply (DNS), rate-sensitive media, or custom app-layer reliability/congestion control (HTTP/3)."
+    "answer": 1,
+    "explanation": "OSPF and IS-IS are link-state intra-AS protocols, while RIP and EIGRP are distance-vector intra-AS protocols. BGP is the inter-AS path-vector protocol."
   },
   {
     "id": 67,
-    "section": 4,
-    "topic": "UDP Header Structure",
-    "question": "Which four fields make up the entire 8-byte UDP header?",
+    "section": 6,
+    "topic": "OSPF & Hierarchy",
+    "question": "In Hierarchical OSPF, what is the primary job of an Area Border Router (ABR)?",
     "options": [
-      "Source port, destination port, sequence number, and receive window",
-      "Source IP, destination IP, TTL, and protocol",
-      "Source port, destination port, length, and checksum",
-      "Source port, destination port, SYN flag, and ACK number"
+      "Replace Dijkstra's algorithm with Bellman-Ford inside the backbone",
+      "Summarize local area distances and advertise them to the backbone",
+      "Run eBGP sessions directly with competing external ISPs",
+      "Flood every local link-state packet unmodified into all other areas"
     ],
-    "answer": 2,
-    "explanation": "The UDP header contains exactly four 16-bit (2-byte) fields—8 bytes total: source port, destination port, length (in bytes of header + payload), and checksum."
+    "answer": 1,
+    "explanation": "Hierarchical OSPF limits LSA flooding within each local area. Area Border Routers summarize local area reachability into the backbone, while boundary routers connect the AS to external ASes."
   },
   {
     "id": 68,
-    "section": 4,
-    "topic": "UDP Checksum",
-    "question": "If a receiver computes the 1's-complement UDP checksum over a received segment and it matches the checksum field in the header, what can the receiver conclude?",
+    "section": 6,
+    "topic": "eBGP vs iBGP",
+    "question": "How do eBGP and iBGP divide responsibilities in inter-domain routing?",
     "options": [
-      "The sender's identity has been cryptographically authenticated",
-      "The segment is guaranteed to have arrived in order without any prior lost segments",
-      "No error was detected, though rare compensating bit flips could still go undetected",
-      "It is mathematically impossible for any bit errors to have occurred in transit"
+      "eBGP learns routes from neighboring ASes; iBGP distributes them inside the AS",
+      "eBGP runs over UDP broadcasts; iBGP runs over raw Ethernet frames",
+      "iBGP learns routes from neighboring ASes; eBGP distributes them inside the AS",
+      "eBGP computes intra-AS shortest paths; iBGP replaces OSPF link weights"
     ],
-    "answer": 2,
-    "explanation": "A checksum mismatch guarantees an error occurred, but a match only means no error was detected—two bit errors that cancel out in the 1's-complement sum can still produce the same checksum."
+    "answer": 0,
+    "explanation": "Border gateways run eBGP over TCP with neighboring ASes to obtain external prefix reachability and run iBGP to propagate those external routes to all routers inside their own AS."
   },
   {
     "id": 69,
-    "section": 4,
-    "topic": "TCP Properties",
-    "question": "Which combination accurately characterizes TCP?",
+    "section": 6,
+    "topic": "BGP Attributes & OSPF",
+    "question": "In a BGP advertisement, what do `AS-PATH` and `NEXT-HOP` tell an internal router?",
     "options": [
-      "Point-to-multipoint broadcast with fixed-rate bandwidth reservation",
-      "Unidirectional, stateless, best-effort packet delivery without handshaking",
-      "Connectionless, multicast, unreliable message-boundary datagrams",
-      "Point-to-point, full-duplex, connection-oriented, reliable in-order byte stream with flow and congestion control"
+      "`AS-PATH` lists local subnets; `NEXT-HOP` sets the datagram's IPv4 TTL limit",
+      "`AS-PATH` lists traversed ASes; `NEXT-HOP` names the gateway IP toward the next AS",
+      "`AS-PATH` gives intra-AS OSPF cost; `NEXT-HOP` gives the destination host's MAC",
+      "`AS-PATH` identifies the DNS TLD; `NEXT-HOP` identifies the NAT WAN port"
     ],
-    "answer": 3,
-    "explanation": "TCP connects exactly one sender and one receiver (point-to-point) in full-duplex mode, providing a reliable, in-order byte stream (no message boundaries) with connection setup, flow control, and congestion control."
+    "answer": 1,
+    "explanation": "`AS-PATH` records the sequence of ASes the advertisement passed through (for loop prevention and path length), while `NEXT-HOP` gives the router interface IP leading to the next AS (which internal routers reach via OSPF)."
   },
   {
     "id": 70,
-    "section": 4,
-    "topic": "TCP Sequence Numbers",
-    "question": "Host A sends a TCP segment to Host B with `Seq = 1200` carrying `350` bytes of application payload. Assuming no other bytes are sent in between, what sequence number will Host A place in its next data segment?",
+    "section": 6,
+    "topic": "Hot Potato & BGP Selection",
+    "question": "What is the standard top-three priority order for BGP route selection when multiple routes reach the same prefix?",
     "options": [
-      "1201",
-      "1350",
-      "1550",
-      "1551"
+      "Closest NEXT-HOP (hot potato) -> shortest AS-PATH -> Local Preference",
+      "Shortest AS-PATH -> lowest router IP -> highest Local Preference",
+      "Lowest OSPF weight -> largest MTU -> shortest AS-PATH",
+      "Local Preference -> shortest AS-PATH -> closest NEXT-HOP (hot potato)"
     ],
-    "answer": 2,
-    "explanation": "TCP sequence numbers count bytes in the byte stream, not segments. The current segment carries bytes 1200 through 1549 (350 bytes total), so the next segment starts at byte `1200 + 350 = 1550`."
+    "answer": 3,
+    "explanation": "BGP first applies policy via highest Local Preference, then chooses the shortest AS-PATH, and then uses hot-potato routing (closest NEXT-HOP by lowest intra-AS OSPF cost) to exit the local AS cheaply."
   },
   {
     "id": 71,
-    "section": 4,
-    "topic": "TCP Sequence & ACK Echo",
-    "question": "In an interactive Telnet-like TCP session, Host A sends `Seq = 210, ACK = 500` with 1 byte of data (`'X'`). Host B receives it and immediately echoes `'X'` back in a single segment. What `Seq` and `ACK` numbers does Host B put in its reply?",
+    "section": 6,
+    "topic": "SDN Control Plane",
+    "question": "How does a logically centralized SDN control plane populate router forwarding tables?",
     "options": [
-      "Seq = 501, ACK = 210",
-      "Seq = 211, ACK = 501",
-      "Seq = 500, ACK = 211",
-      "Seq = 500, ACK = 210"
+      "Every router floods link-state advertisements and runs Dijkstra independently",
+      "A remote controller computes tables and pushes them to local Control Agents",
+      "Routers learn destination IPs automatically by flooding unknown packets",
+      "End hosts send BGP updates directly to every switch on the path"
     ],
-    "answer": 2,
-    "explanation": "Host A's `ACK = 500` tells Host B that the next byte expected from B is 500, so B sets `Seq = 500`. Since B received byte 210 from A, the next byte B expects from A is `210 + 1 = 211`, so B sets `ACK = 211`."
+    "answer": 1,
+    "explanation": "In SDN, a logically centralized remote controller computes forwarding/flow tables and communicates with local Control Agents (CAs) on routers, rather than running independent per-router routing engines."
   },
   {
     "id": 72,
-    "section": 4,
-    "topic": "TCP Cumulative ACKs",
-    "question": "Host A sends two back-to-back TCP segments: Segment 1 (`Seq = 500`, 100 bytes) and Segment 2 (`Seq = 600`, 150 bytes). Both arrive intact at Host B, and Host B sends `ACK = 600` (which is lost in the network) followed by `ACK = 750` (which reaches Host A before any timeout). What does Host A do?",
+    "section": 6,
+    "topic": "ICMP & Traceroute",
+    "question": "Which ICMP messages allow `traceroute` to discover intermediate routers and recognize when probes reach the final destination?",
     "options": [
-      "Retransmits Segment 1 immediately because `ACK = 600` was lost",
-      "Closes the TCP connection due to an unexpected ACK jump",
-      "Does not retransmit Segment 1, because TCP ACKs are cumulative and `ACK = 750` confirms receipt of all bytes up through 749",
-      "Retransmits both Segment 1 and Segment 2"
+      "Type 8 Code 0 (Echo Request) from routers; Type 0 Code 0 (Echo Reply) from switches",
+      "Type 11 Code 0 (TTL Expired) from routers; Type 3 Code 3 (Port Unreachable) from destination",
+      "Type 4 Code 0 (Source Quench) from routers; Type 12 Code 0 (Bad Header) from destination",
+      "Type 3 Code 3 (Port Unreachable) from routers; Type 11 Code 0 (TTL Expired) from destination"
     ],
-    "answer": 2,
-    "explanation": "Because TCP uses cumulative acknowledgements, `ACK = 750` informs Host A that every byte strictly before 750 (both Segment 1 and Segment 2) arrived safely, covering for the earlier lost `ACK = 600`."
+    "answer": 1,
+    "explanation": "Traceroute sends probes with TTL = 1, 2, 3, ...; each nth router discards the expired packet and sends ICMP Type 11 Code 0 (TTL Expired). Reaching the destination host triggers ICMP Type 3 Code 3 (Port Unreachable), telling traceroute to stop."
   },
   {
     "id": 73,
-    "section": 4,
-    "topic": "TCP RTT Estimation",
-    "question": "A TCP connection currently has `EstimatedRTT = 40 ms` and `DevRTT = 4 ms`. A new measurement gives `SampleRTT = 72 ms`. Using standard parameters `alpha = 0.125` (1/8) and `beta = 0.25` (1/4), what are the updated `EstimatedRTT`, `DevRTT`, and `TimeoutInterval`?",
+    "section": 7,
+    "topic": "Link Layer Implementation",
+    "question": "Where are the Link and Physical layers primarily implemented inside an end host?",
     "options": [
-      "EstimatedRTT = 44 ms, DevRTT = 10 ms, TimeoutInterval = 84 ms",
-      "EstimatedRTT = 56 ms, DevRTT = 8 ms, TimeoutInterval = 88 ms",
-      "EstimatedRTT = 44 ms, DevRTT = 11 ms, TimeoutInterval = 88 ms",
-      "EstimatedRTT = 48 ms, DevRTT = 10 ms, TimeoutInterval = 88 ms"
+      "Inside the DNS resolver cache stored in host RAM",
+      "Exclusively inside core ISP border gateway routers",
+      "In the network adapter (NIC) or integrated chipset",
+      "Inside the user-space web browser JavaScript runtime"
     ],
-    "answer": 0,
-    "explanation": "`EstimatedRTT = 40 + (1/8)(72 - 40) = 40 + 32/8 = 44 ms`. Next, `|SampleRTT - EstimatedRTT| = |72 - 44| = 28 ms`, so `DevRTT = (3/4)(4) + (1/4)(28) = 3 + 7 = 10 ms`. Finally, `TimeoutInterval = EstimatedRTT + 4 * DevRTT = 44 + 4(10) = 84 ms`."
+    "answer": 2,
+    "explanation": "Link and physical layer functions (framing, medium access, CRC, signaling) are implemented in each node's NIC/chipset using hardware controllers, firmware, and OS driver software."
   },
   {
     "id": 74,
-    "section": 4,
-    "topic": "Timeout Tradeoff",
-    "question": "What happens if a TCP sender's `TimeoutInterval` is set too short versus too long?",
+    "section": 7,
+    "topic": "Multiple Access Protocols",
+    "question": "In a 6-node LAN using TDMA or FDMA, only 3 nodes have data to send. What happens to the time slots or frequency bands owned by the 3 idle nodes?",
     "options": [
-      "Too short shrinks the MSS; too long converts TCP into UDP",
-      "Too short prevents the 3-way handshake; too long overflows the receiver's `rwnd`",
-      "Too short causes premature timeouts and unnecessary retransmissions; too long causes sluggish reaction to actual segment loss",
-      "Too short disables flow control; too long disables checksum verification"
+      "They trigger Ethernet collisions across the remaining active nodes",
+      "They cause the central switch to flood every frame out all ports",
+      "They go unused, capping active nodes to their fixed share",
+      "They automatically merge into one high-speed random-access slot"
     ],
     "answer": 2,
-    "explanation": "If the timeout is shorter than normal RTT variations, packets still in flight trigger premature retransmissions (wasting bandwidth). If the timeout is much longer than RTT, the sender waits unnecessarily long before recovering from genuine loss."
+    "explanation": "Channel partitioning protocols (TDMA time slots, FDMA frequency bands) grant each node an exclusive slice; whenever a station is idle, its assigned slice sits wasted."
   },
   {
     "id": 75,
-    "section": 4,
-    "topic": "TCP Receiver ACK Rules",
-    "question": "According to RFC 5681 TCP ACK generation rules, what action does a TCP receiver take when an out-of-order segment arrives with a sequence number higher than expected (creating a gap)?",
+    "section": 7,
+    "topic": "MAC vs IP Addresses",
+    "question": "Why is a 48-bit MAC address considered portable (flat), whereas a 32-bit IP address is non-portable (hierarchical)?",
     "options": [
-      "Immediately sends a duplicate ACK indicating the sequence number of the next expected byte",
-      "Sends a TCP RST segment to tear down the connection",
-      "Sends an ACK acknowledging the newly arrived higher sequence number",
-      "Waits up to 500 ms (delayed ACK) to see if the missing segment arrives"
+      "A MAC is 32 bits assigned by ICANN; an IP is 48 bits assigned by IEEE",
+      "A MAC stays with the NIC across LANs; an IP depends on the attached subnet",
+      "A MAC changes on every DHCP lease; an IP is burned permanently into hardware",
+      "A MAC routes datagrams globally; an IP works only inside one Ethernet cable"
     ],
-    "answer": 0,
-    "explanation": "When a gap is detected, the receiver immediately transmits a duplicate ACK naming the next expected (missing) byte. Three such duplicate ACKs let the sender detect loss early via Fast Retransmit without waiting for a timeout."
+    "answer": 1,
+    "explanation": "IEEE-allocated 48-bit MAC addresses stay fixed to the adapter wherever it moves (like an SSN), while 32-bit IP addresses encode subnet hierarchy (like a postal address) and change when moving to another subnet."
   },
   {
     "id": 76,
-    "section": 4,
-    "topic": "TCP Fast Retransmit",
-    "question": "Why does TCP Fast Retransmit trigger a retransmission upon receiving 3 duplicate ACKs (4 total ACKs for the same sequence number)?",
+    "section": 7,
+    "topic": "ARP Operation",
+    "question": "Host A knows Host B's IP on the same LAN but not B's MAC address. How are the ARP query and ARP reply addressed at Layer 2?",
     "options": [
-      "Three duplicate ACKs mean the receiver closed its socket",
-      "Three duplicate ACKs indicate that at least three subsequent segments arrived after a gap, strongly implying the missing segment was lost rather than merely reordered",
-      "The receiver's buffer can only store three segments before crashing",
-      "Each duplicate ACK represents one router hop that dropped the packet"
+      "Both query and reply are broadcast to `FF-FF-FF-FF-FF-FF` over UDP",
+      "Query unicast directly to B's IP; reply broadcast to all LAN nodes",
+      "Query sent to root DNS server; reply returned inside a TCP SYN-ACK",
+      "Query broadcast to `FF-FF-FF-FF-FF-FF`; reply unicast back to A"
     ],
-    "answer": 1,
-    "explanation": "Seeing 3 duplicate ACKs for the same next-expected byte implies 3 later segments made it through while the earlier unACKed segment did not—making loss very likely and letting TCP resend the smallest unACKed segment before the timeout expires."
+    "answer": 3,
+    "explanation": "A broadcasts an ARP query (`FF-FF-FF-FF-FF-FF`) across the LAN asking who owns B's IP. Only B responds with a unicast ARP reply containing its MAC address, which A caches in its ARP table with a TTL (~20 min)."
   },
   {
     "id": 77,
-    "section": 4,
-    "topic": "TCP Flow Control",
-    "question": "How does TCP prevent a fast sender from overflowing the receiving application's socket receive buffer?",
+    "section": 7,
+    "topic": "Cross-LAN IP & MAC Addressing",
+    "question": "Host A (`10.1.1.10`, `AA-AA`) sends a packet to Host B (`10.2.2.20`, `BB-BB`) through Router R (LAN-A `R1-11`, LAN-B `R2-22`). What IP and MAC headers appear on hop **A -> R** and hop **R -> B**?",
     "options": [
-      "By having the receiver advertise its remaining free buffer space (`rwnd`) in the TCP header of receiver-to-sender segments",
-      "By dropping every second segment at the sending host before transmission",
-      "By halving `cwnd` whenever the receiver's CPU usage exceeds 50%",
-      "By requiring routers along the path to pause the sender with ICMP packets"
+      "A->R: IP `A->R`, MAC `AA-AA->BB-BB`; R->B: IP `R->B`, MAC `R1-11->BB-BB`",
+      "A->R: IP `A->B`, MAC `R1-11->AA-AA`; R->B: IP `B->A`, MAC `BB-BB->R2-22`",
+      "A->R: IP `A->B`, MAC `AA-AA->R1-11`; R->B: IP `A->B`, MAC `R2-22->BB-BB`",
+      "A->R: IP `A->B`, MAC `AA-AA->BB-BB`; R->B: IP `A->B`, MAC `AA-AA->BB-BB`"
     ],
-    "answer": 0,
-    "explanation": "In TCP flow control, the receiver places its current free buffer space (`rwnd`) into the Receive Window header field. The sender keeps unacknowledged in-flight data below `rwnd`, guaranteeing the receiver's buffer will not overflow."
+    "answer": 2,
+    "explanation": "End-to-end IP addresses (`src=A, dst=B`) remain unchanged across routers (absent NAT), while Link-layer MAC addresses change on every hop (`AA-AA -> R1-11`, then `R2-22 -> BB-BB`)."
   },
   {
     "id": 78,
-    "section": 4,
-    "topic": "Flow Control vs Congestion Control",
-    "question": "What is the fundamental distinction between TCP flow control and TCP congestion control?",
+    "section": 7,
+    "topic": "Ethernet Frame Structure",
+    "question": "In an Ethernet frame, what are the roles of the 8-byte Preamble, the Type field, and the CRC?",
     "options": [
-      "Flow control operates in UDP; congestion control operates in IP",
-      "Flow control handles packet corruption; congestion control handles port demultiplexing",
-      "Flow control uses `cwnd`; congestion control uses `rwnd`",
-      "Flow control protects the receiver's buffer from being overwhelmed by one sender; congestion control protects intermediate network links/routers from too many sources sending too fast"
+      "MAC learning, congestion signaling, and link-layer ACKs",
+      "Clock synchronization, upper-layer demux, and error detection",
+      "DHCP discovery, IP fragmentation, and router authentication",
+      "Payload encryption, TCP port routing, and hop-count limiting"
     ],
-    "answer": 3,
-    "explanation": "Flow control (`rwnd`) matches a single sender's rate to the receiving host's buffer consumption rate. Congestion control (`cwnd`) throttles senders to avoid overwhelming shared router buffers across the network."
+    "answer": 1,
+    "explanation": "The preamble (`10101010` x7 + `10101011`) synchronizes receiver clocks, Type identifies the upper-layer protocol (e.g., IP/ARP) for demultiplexing, and CRC detects corrupted frames so the NIC drops them."
   },
   {
     "id": 79,
-    "section": 4,
-    "topic": "TCP 3-Way Handshake",
-    "question": "In a TCP 3-way handshake, the client sends `SYN=1, Seq=500` and the server chooses initial sequence number `y=900`. What header values appear in the server's SYN-ACK (step 2) and the client's final ACK (step 3)?",
+    "section": 7,
+    "topic": "Ethernet Service Model",
+    "question": "What does a receiving Ethernet NIC do when an arriving frame fails its CRC check?",
     "options": [
-      "Step 2: `SYN=0, ACK=1, Seq=901, ACKnum=501`; Step 3: `SYN=0, ACK=1, Seq=901, ACKnum=501`",
-      "Step 2: `SYN=1, ACK=1, Seq=900, ACKnum=501`; Step 3: `SYN=0, ACK=1, Seq=501, ACKnum=901`",
-      "Step 2: `SYN=1, ACK=1, Seq=500, ACKnum=900`; Step 3: `SYN=1, ACK=1, Seq=901, ACKnum=501`",
-      "Step 2: `SYN=1, ACK=0, Seq=900, ACKnum=500`; Step 3: `SYN=0, ACK=1, Seq=500, ACKnum=900`"
+      "Repairs flipped bits using the IPv4 header checksum field",
+      "Floods the corrupted frame back out to all switch ports",
+      "Silently drops the frame without sending any ACK or NACK",
+      "Sends a link-layer NACK requesting immediate NIC retransmission"
     ],
-    "answer": 1,
-    "explanation": "Both SYN segments consume 1 sequence number logically. Thus the server replies with `SYN=1, ACK=1, Seq=y (900), ACKnum=x+1 (501)`, and the client completes the handshake with `SYN=0, ACK=1, Seq=501, ACKnum=y+1 (901)` (which may also carry initial client data)."
+    "answer": 2,
+    "explanation": "Standard Ethernet is connectionless and unreliable: no handshake occurs between NICs, and frames failing CRC (or addressed to another non-broadcast MAC) are simply discarded, leaving reliability to upper layers like TCP."
   },
   {
     "id": 80,
-    "section": 4,
-    "topic": "TCP Connection Teardown",
-    "question": "When closing a TCP connection, why does the client enter a `TIMED_WAIT` state after sending the final ACK in response to the server's FIN?",
+    "section": 7,
+    "topic": "Switched vs Bus Ethernet",
+    "question": "Why does modern switched star-topology Ethernet allow simultaneous collision-free transfers like `A -> A'` and `B -> B'`?",
     "options": [
-      "To keep sending additional HTTP GET requests after closing the socket",
-      "To wait for DHCP to renew the client's IP address",
-      "To allow time to retransmit the final ACK in case it is lost and the server retransmits its FIN",
-      "To let intermediate routers flush their ARP tables"
+      "Switched Ethernet replaces MAC headers with IPv6 flow labels",
+      "Switched Ethernet assigns each host a separate wireless channel",
+      "Switches broadcast every frame simultaneously on a shared coax bus",
+      "Each host has a dedicated buffered link to the switch"
     ],
-    "answer": 2,
-    "explanation": "If the client's final ACK to the server's FIN is lost, the server will retransmit FIN. Staying in `TIMED_WAIT` temporarily ensures the client can re-ACK that FIN rather than responding with an error or misrouting delayed packets to a new connection."
+    "answer": 3,
+    "explanation": "Unlike legacy shared coax bus Ethernet (one collision domain), a Layer-2 switch gives each host a dedicated spoke and buffers frames, letting non-overlapping pairs transmit concurrently without collisions."
   },
   {
     "id": 81,
-    "section": 4,
-    "topic": "Congestion Control Approaches",
-    "question": "How does classic end-to-end TCP congestion control differ from network-assisted congestion control (such as TCP ECN)?",
+    "section": 7,
+    "topic": "Switch Self-Learning",
+    "question": "When a frame from `Source = Host A` addressed to `Dest = Host B` arrives on Port 1 of a switch with an empty switch table, what does the switch do?",
     "options": [
-      "End-to-end TCP runs only over Wi-Fi; network-assisted control runs only over Ethernet",
-      "End-to-end TCP receives explicit router rate assignments in every packet; network-assisted control ignores packet loss",
-      "End-to-end TCP uses UDP headers; network-assisted control uses ICMP echo replies",
-      "End-to-end TCP infers congestion indirectly from observed timeouts and duplicate ACKs without explicit router feedback, whereas network-assisted control lets routers explicitly mark/signal congestion"
+      "Floods all ports including Port 1 without updating its table",
+      "Sends an ARP query to learn Host B's switch port first",
+      "Learns `(B, Port 1)` and drops the frame immediately",
+      "Learns `(A, Port 1)` and floods all ports except Port 1"
     ],
     "answer": 3,
-    "explanation": "In classic end-to-end congestion control, routers provide no explicit feedback—TCP infers congestion from packet loss (timeouts or triple duplicate ACKs). In network-assisted schemes like ECN, routers explicitly set congestion flags to warn endpoints before dropping packets."
+    "explanation": "Switches self-learn from the **source** MAC (`(A, Port 1, TTL)`). Because `B` is not yet in the switch table, the switch floods the frame out every interface except the arriving Port 1."
   },
   {
     "id": 82,
-    "section": 4,
-    "topic": "TCP Slow Start",
-    "question": "A new TCP connection starts in Slow Start with `cwnd = 1 MSS` and a very large `ssthresh` and `rwnd`. Assuming no packet loss occurs and every segment is acknowledged promptly, what is `cwnd` after 4 RTTs?",
+    "section": 7,
+    "topic": "Switch Same-Port Filtering",
+    "question": "A frame from Host X to Host Y arrives on Port 2 of a switch whose table already maps Host Y to Port 2. What action does the switch take?",
     "options": [
-      "32 MSS",
-      "5 MSS",
-      "16 MSS",
-      "4 MSS",
-      "8 MSS"
+      "Drops (filters) the frame",
+      "Rewrites the destination MAC to broadcast",
+      "Forwards the frame back out Port 2",
+      "Floods the frame out all other ports"
     ],
-    "answer": 2,
-    "explanation": "During Slow Start, `cwnd` increases by 1 MSS for each ACK received, effectively doubling every RTT: RTT 0 -> 1 MSS, RTT 1 -> 2 MSS, RTT 2 -> 4 MSS, RTT 3 -> 8 MSS, RTT 4 -> 16 MSS (`2^4 = 16`)."
+    "answer": 0,
+    "explanation": "When the destination MAC lives on the same interface from which the frame arrived, the switch filters (drops) it rather than echoing it back or flooding other segments."
   },
   {
     "id": 83,
-    "section": 4,
-    "topic": "TCP AIMD",
-    "question": "During TCP's Congestion Avoidance (AIMD) phase, how does the sender adjust `cwnd` in the absence of loss versus upon detecting loss via triple duplicate ACKs (TCP Reno)?",
+    "section": 7,
+    "topic": "Switches vs Routers",
+    "question": "Which statement accurately compares Layer-2 Ethernet switches and Layer-3 routers?",
     "options": [
-      "Doubles `cwnd` every RTT without loss; resets `cwnd` to 1 MSS on triple duplicate ACKs",
-      "Increases `cwnd` by 1 byte per second; reduces `cwnd` by 1 MSS on loss",
-      "Increases `cwnd` linearly by approximately 1 MSS per RTT without loss; cuts `cwnd` in half on triple duplicate ACKs",
-      "Keeps `cwnd` constant regardless of ACKs or loss"
+      "Switches forward on IPs via OSPF/BGP; routers forward on MACs via flooding",
+      "Switches divide a LAN into multiple IP subnets; routers create one broadcast domain",
+      "Switches forward on MACs via self-learning; routers forward on IPs via routing protocols",
+      "Switches never store-and-forward frames; routers never buffer outgoing datagrams"
     ],
     "answer": 2,
-    "explanation": "Additive Increase, Multiplicative Decrease (AIMD) probes bandwidth conservatively by adding ~1 MSS to `cwnd` per RTT and responds to congestion (3 duplicate ACKs in Reno) by multiplicatively halving `cwnd`."
+    "explanation": "Both are store-and-forward devices with forwarding tables, but switches operate at Layer 2 using MAC addresses and self-learning, while routers operate at Layer 3 using IP addresses and routing algorithms."
   },
   {
     "id": 84,
-    "section": 4,
-    "topic": "TCP Reno vs Timeout",
-    "question": "A TCP Reno connection reaches `cwnd = 32 MSS` when a **timeout** occurs. What are `ssthresh` and `cwnd` immediately after the timeout, and what will `cwnd` be 5 RTTs later (assuming no further loss)?",
+    "section": 7,
+    "topic": "Day in the Life of a Web Request",
+    "question": "A newly booted laptop plugs into an Ethernet LAN with empty caches and opens `http://www.example.com`. In what order do the protocols run?",
     "options": [
-      "Immediately: `ssthresh = 16, cwnd = 1`; 5 RTTs later: `cwnd = 17 MSS`",
-      "Immediately: `ssthresh = 16, cwnd = 1`; 5 RTTs later: `cwnd = 32 MSS`",
-      "Immediately: `ssthresh = 16, cwnd = 16`; 5 RTTs later: `cwnd = 21 MSS`",
-      "Immediately: `ssthresh = 32, cwnd = 1`; 5 RTTs later: `cwnd = 16 MSS`"
+      "DNS -> DHCP -> ARP -> HTTP -> TCP handshake",
+      "DHCP -> ARP -> DNS -> TCP handshake -> HTTP",
+      "DHCP -> DNS -> ARP -> HTTP -> TCP handshake",
+      "ARP -> TCP handshake -> DHCP -> DNS -> HTTP"
     ],
-    "answer": 0,
-    "explanation": "On a timeout, `ssthresh` becomes `cwnd/2 = 16 MSS` and `cwnd` resets to `1 MSS`. In Slow Start: RTT1 -> 2, RTT2 -> 4, RTT3 -> 8, RTT4 -> 16 (reaches `ssthresh`, switching to Congestion Avoidance). In RTT5, linear growth adds 1 MSS -> `17 MSS`."
+    "answer": 1,
+    "explanation": "First DHCP leases an IP + gateway IP + DNS IP; second ARP resolves the gateway router's MAC; third DNS resolves the web hostname to an IP; fourth TCP runs the 3-way handshake; fifth HTTP fetches the page."
   },
   {
     "id": 85,
-    "section": 4,
-    "topic": "TCP Reno Triple Dup ACK",
-    "question": "Why does TCP Reno cut `cwnd` in half on 3 duplicate ACKs rather than resetting `cwnd` all the way down to 1 MSS as it does on a timeout?",
+    "section": 8,
+    "topic": "Infrastructure vs Ad Hoc Mode",
+    "question": "How does wireless infrastructure mode differ from wireless ad hoc mode?",
     "options": [
-      "Because resetting to 1 MSS is impossible once `cwnd` exceeds 10 MSS",
-      "Because 3 duplicate ACKs only occur on wired Ethernet links",
-      "Because duplicate ACKs mean no packet was actually lost",
-      "Because receiving 3 duplicate ACKs proves the network is still successfully delivering segments, indicating milder congestion than a complete timeout"
+      "Ad hoc requires cellular base stations; infrastructure forbids wired links",
+      "Infrastructure uses base stations; ad hoc routes directly among peers",
+      "Ad hoc places Ethernet switches in the center; infrastructure omits handoff",
+      "Infrastructure supports only stationary hosts; ad hoc supports only 4G LTE"
     ],
-    "answer": 3,
-    "explanation": "A timeout implies no ACKs arrived in time (severe congestion), warranting a reset to `1 MSS`. Triple duplicate ACKs show that subsequent segments are still getting through to the receiver, so halving `cwnd` and growing linearly suffices."
+    "answer": 1,
+    "explanation": "In infrastructure mode, base stations connect wireless hosts to the wired network and support handoff. In ad hoc mode, there are no base stations—nodes organize and forward directly among themselves."
   },
   {
     "id": 86,
-    "section": 4,
-    "topic": "TCP In-Flight Constraint",
-    "question": "For a TCP sender tracking `LastByteSent` and `LastByteAcked`, what inequality enforces the combined flow-control and congestion-control sending limit?",
+    "section": 8,
+    "topic": "Wireless Link Impairments",
+    "question": "Which trio of physical phenomena specifically degrades wireless radio links compared to wired links?",
     "options": [
-      "`LastByteSent + LastByteAcked <= cwnd + rwnd`",
-      "`LastByteSent / LastByteAcked <= MSS`",
-      "`LastByteSent - LastByteAcked <= max(cwnd, rwnd)`",
-      "`LastByteSent - LastByteAcked <= min(cwnd, rwnd)`"
+      "TCP slow start, BGP loops, and DNS TTL expiry",
+      "Clock drift, Ethernet preamble loss, and CRC padding",
+      "Path loss, RF interference, and multipath propagation",
+      "ARP flooding, NAT translation, and IPv4 fragmentation"
     ],
-    "answer": 3,
-    "explanation": "The number of unacknowledged bytes in flight (`LastByteSent - LastByteAcked`) must respect BOTH the receiver's free buffer (`rwnd`) and the network congestion window (`cwnd`), so it is bounded by `min(cwnd, rwnd)`."
+    "answer": 2,
+    "explanation": "Radio links experience path loss (attenuation through distance/matter), interference in shared spectrum (e.g., 2.4 GHz), and multipath propagation where reflected signal copies arrive slightly offset in time."
   },
   {
     "id": 87,
-    "section": 5,
-    "topic": "Data Plane vs Control Plane",
-    "question": "Compare a router's data plane and control plane in terms of function, implementation, and typical operating timescale.",
+    "section": 8,
+    "topic": "SNR, BER & Rate Adaptation",
+    "question": "When a mobile Wi-Fi laptop moves farther from its AP so SNR drops and BER climbs too high, how does 802.11 rate adaptation respond?",
     "options": [
-      "Data plane handles DNS queries; control plane handles HTTP cookies",
-      "Data plane computes global routes in software (milliseconds); control plane forwards packets in hardware (nanoseconds)",
-      "Data plane forwards individual packets from input to output ports in hardware (nanoseconds); control plane runs routing/management protocols in software (milliseconds)",
-      "Both planes execute exclusively inside end-host web browsers"
+      "Increases TCP `cwnd` to offset the higher wireless bit-error rate",
+      "Steps down to a lower-rate modulation with better noise tolerance",
+      "Disables frame CRC checks so bit errors are ignored at Layer 2",
+      "Steps up to QAM256 to finish sending packets before disconnecting"
     ],
-    "answer": 2,
-    "explanation": "The forwarding data plane runs per-packet lookups and switching in specialized hardware on a nanosecond timescale, whereas the routing/management control plane runs in software on a millisecond timescale to build forwarding tables."
+    "answer": 1,
+    "explanation": "High-throughput modulations (like QAM256) need high SNR. When SNR falls and BER exceeds thresholds, 802.11 adapts by shifting to a lower-rate modulation (e.g., QAM16 -> BPSK) that achieves an acceptable BER at lower SNR."
   },
   {
     "id": 88,
-    "section": 5,
-    "topic": "SDN Control Plane",
-    "question": "How does a logically centralized (SDN) control plane differ from the traditional per-router control plane?",
+    "section": 8,
+    "topic": "Hidden Terminal Problem",
+    "question": "Nodes A and B hear each other, and nodes B and C hear each other, but A and C cannot hear each other. What failure can result?",
     "options": [
-      "In SDN, routers have no data plane and send every data packet to the remote controller",
-      "In SDN, routers cannot forward packets unless the user runs Wireshark",
-      "In SDN, a distinct remote controller computes forwarding tables and installs them into local control agents (CAs) on routers, rather than every router running distributed routing algorithms independently",
-      "In SDN, IP addresses are replaced by 48-bit MAC addresses across the entire Internet"
+      "A and C refuse to transmit even when the channel is idle",
+      "B permanently drops frames because A and C share one IP",
+      "A and C both sense an idle channel and collide at B",
+      "B's antenna stops receiving beacons from its own AP"
     ],
     "answer": 2,
-    "explanation": "In a traditional network, each router runs its own routing algorithm instance and exchanges routing messages with peers. In SDN, a logically centralized remote controller computes and distributes flow/forwarding tables to local control agents (CAs)."
+    "explanation": "In the Hidden Terminal Problem, attenuation or obstacles prevent A and C from hearing each other's transmissions, so both transmit to B simultaneously and interfere at B's receiver."
   },
   {
     "id": 89,
-    "section": 5,
-    "topic": "Router Switching Fabrics",
-    "question": "Among the three classic router switching fabric architectures—switching via memory, via a shared bus, and via an interconnection network (crossbar)—which allows multiple packets to be switched simultaneously across non-conflicting input/output ports?",
+    "section": 8,
+    "topic": "CDMA Encoding & Decoding",
+    "question": "Two CDMA senders use orthogonal codes `c1 = (1, 1, 1, 1)` and `c2 = (1, -1, 1, -1)`. Sender 1 sends `d1 = -1` and Sender 2 sends `d2 = +1`. What is the channel sum `z`, and what does `(z · c1) / 4` decode?",
     "options": [
-      "Switching via system memory under direct CPU control",
-      "Switching via a crossbar interconnection network",
-      "Switching via a single shared bus",
-      "None of them; all routers switch strictly one packet at a time"
+      "`z = (-2, 0, -2, 0)`; `d1 = -1`",
+      "`z = (0, -2, 0, -2)`; `d1 = -1`",
+      "`z = (2, 0, 2, 0)`; `d1 = +1`",
+      "`z = (0, 2, 0, 2)`; `d1 = +1`"
     ],
     "answer": 1,
-    "explanation": "Memory switching is bottlenecked by CPU/memory bus bandwidth, and a shared bus allows only one packet to cross at a time. A crossbar switch connects N inputs to N outputs via parallel paths, letting non-conflicting packets transfer simultaneously."
+    "explanation": "`d1*c1 = (-1,-1,-1,-1)` and `d2*c2 = (1,-1,1,-1)`. Their sum is `z = (0, -2, 0, -2)`. Receiver 1 computes `(0*1 + (-2)*1 + 0*1 + (-2)*1) / 4 = -4 / 4 = -1`, cleanly recovering `d1`."
   },
   {
     "id": 90,
-    "section": 5,
-    "topic": "Router Input & Output Queueing",
-    "question": "Why is buffering (queueing) needed at a router's output port even if the switching fabric is much faster than the input links?",
+    "section": 8,
+    "topic": "802.11 Scanning & CSMA/CA",
+    "question": "Why does IEEE 802.11 use CSMA/CA (Collision Avoidance) instead of Ethernet's CSMA/CD (Collision Detection)?",
     "options": [
-      "Because multiple packets arriving from different input ports can be switched to the same output port faster than that single outgoing link's transmission rate",
-      "Because Ethernet cables cannot carry IPv4 headers without a 1-second delay",
-      "Because output ports must wait for DNS resolution before sending each packet",
-      "Because IPv4 requires routers to reassemble all fragments before transmitting"
+      "CSMA/CD requires fiber-optic cables and cannot run on copper or radio",
+      "Strong self-transmission drowns weak received signals, plus hidden terminals",
+      "Wireless spectrum uses FDMA exclusively so collisions never happen",
+      "802.11 frames omit MAC addresses and cannot identify colliding senders"
     ],
-    "answer": 0,
-    "explanation": "When packets from several input ports are switched concurrently toward the same output port, their combined arrival rate exceeds the outgoing link's transmission rate R, requiring an output buffer (and causing drops if full)."
+    "answer": 1,
+    "explanation": "A wireless transceiver's outgoing signal is far stronger than incoming faded signals, preventing reliable transmit-while-listening collision detection, and hidden terminals cause collisions only visible at the receiver—so 802.11 uses CSMA/CA."
   },
   {
     "id": 91,
-    "section": 5,
-    "topic": "Generalized Forwarding",
-    "question": "How does generalized ('match-plus-action') forwarding in SDN/OpenFlow extend traditional destination-based forwarding?",
+    "section": 8,
+    "topic": "802.11 Passive vs Active Scanning",
+    "question": "How does 802.11 passive scanning differ from active scanning when discovering nearby Access Points?",
     "options": [
-      "It matches only on the first 8 bits of the destination IP address",
-      "It restricts routers to forwarding only HTTP port 80 traffic",
-      "It removes all headers from packets before switching them",
-      "It can match on arbitrary combinations of Link, Network, and Transport header fields and perform actions such as forward, drop, or header rewrite"
+      "Passive listens for AP beacons; active broadcasts Probe Requests",
+      "Passive broadcasts Probe Requests; active waits silently for beacons",
+      "Passive runs DHCP first; active skips AP association entirely",
+      "Passive works only in ad hoc mode; active works only on 5 GHz"
     ],
-    "answer": 3,
-    "explanation": "Traditional forwarding looks up only the destination IP address to choose an output port. Generalized match-plus-action forwarding matches any set of header fields (MAC, IP, ports, protocol) and supports forwarding, dropping, or modifying fields."
+    "answer": 0,
+    "explanation": "In passive scanning, the host listens across channels for periodic AP beacon frames (containing SSID and AP MAC). In active scanning, the host broadcasts Probe Request frames and collects Probe Responses before associating."
   },
   {
     "id": 92,
-    "section": 5,
-    "topic": "Longest-Prefix Matching",
-    "question": "A router uses longest-prefix matching with entries:\n- `11001000 00010111 00010*** ********` -> Interface 0\n- `11001000 00010111 00011000 ********` -> Interface 1\n- `11001000 00010111 00011*** ********` -> Interface 2\n- otherwise -> Interface 3\nTo which interface is destination `11001000 00010111 00011000 10110001` forwarded?",
+    "section": 8,
+    "topic": "802.11 Frame Addresses",
+    "question": "In 802.11 infrastructure mode, when wireless host H1 sends a frame via AP to first-hop router R1, what is placed in Address 1, Address 2, and Address 3?",
     "options": [
-      "Interface 1",
-      "Interface 0",
-      "Interface 2",
-      "Interface 3"
+      "Addr 1: AP MAC; Addr 2: H1 MAC; Addr 3: R1 MAC",
+      "Addr 1: R1 MAC; Addr 2: AP MAC; Addr 3: H1 MAC",
+      "Addr 1: H1 MAC; Addr 2: R1 MAC; Addr 3: AP MAC",
+      "Addr 1: AP MAC; Addr 2: R1 MAC; Addr 3: broadcast MAC"
     ],
     "answer": 0,
-    "explanation": "The address matches both Interface 2 (21-bit prefix `...00011`) and Interface 1 (24-bit prefix `...00011000`). Longest-prefix matching chooses the more specific 24-bit match: Interface 1."
+    "explanation": "Address 1 is the immediate wireless destination (AP), Address 2 is the wireless transmitter (H1), and Address 3 carries R1's MAC so the AP can translate the 802.11 frame into a standard wired 802.3 frame (`src=H1, dst=R1`). Address 4 is used only in ad hoc mode."
   },
   {
     "id": 93,
-    "section": 5,
-    "topic": "Binary LPM Address Counts",
-    "question": "A datagram network uses 8-bit host addresses and longest-prefix matching with table:\n- `00` -> Interface 0\n- `010` -> Interface 1\n- `01` -> Interface 2\n- `101` -> Interface 1\n- `1` -> Interface 3\nHow many total 8-bit addresses are forwarded to Interface 1 and Interface 2, respectively?",
+    "section": 8,
+    "topic": "4G LTE Control vs Data Plane",
+    "question": "In the 4G LTE Enhanced Packet Core (EPC), which pair correctly matches the control-plane mobility manager and the Internet-facing data-plane gateway?",
     "options": [
-      "Interface 1: 64 addresses; Interface 2: 32 addresses",
-      "Interface 1: 64 addresses; Interface 2: 64 addresses",
-      "Interface 1: 96 addresses; Interface 2: 32 addresses",
-      "Interface 1: 32 addresses; Interface 2: 64 addresses"
+      "P-GW (control plane) and HSS (data-plane gateway + NAT)",
+      "S-GW (control plane) and eNode-B (Internet gateway + NAT)",
+      "HSS (control plane) and MME (data-plane gateway + NAT)",
+      "MME (control plane) and P-GW (data-plane gateway + NAT)"
     ],
-    "answer": 0,
-    "explanation": "For 8-bit addresses: `010` has 5 host bits (`2^5 = 32`) and `101` has 5 host bits (`2^5 = 32`), giving Interface 1 `32 + 32 = 64` addresses. Prefix `01` covers 64 addresses (`010xxxxx` + `011xxxxx`), but `010xxxxx` matches the longer `010` entry first, leaving only `011xxxxx` (`2^5 = 32`) for Interface 2."
+    "answer": 3,
+    "explanation": "MME manages the control plane (authenticating the UE with the home HSS, handover, paging, and tunnel setup). S-GW and P-GW carry data-plane GTP-U/UDP tunnels, with P-GW serving as the Internet gateway router (providing NAT)."
   },
   {
     "id": 94,
-    "section": 5,
-    "topic": "IPv4 Header Fields",
-    "question": "You inspect an IPv4 ping (ICMP Echo Request) packet in Wireshark and observe `Header Length = 20 bytes` and `Total Length = 84 bytes`. What is the IPv4 payload length, and what upper-layer protocol value is indicated in the IPv4 header?",
+    "section": 8,
+    "topic": "LTE GTP-U Tunneling & Handover",
+    "question": "During a 4G LTE handover to a new base station (target BS), how does the packet core redirect the mobile's data plane?",
     "options": [
-      "Payload = 84 bytes; Upper-layer protocol = UDP",
-      "Payload = 104 bytes; Upper-layer protocol = TCP",
-      "Payload = 64 bytes; Upper-layer protocol = ICMP",
-      "Payload = 44 bytes; Upper-layer protocol = ARP"
+      "Source BS assigns the smartphone a brand-new 64-bit SIM IMSI identifier",
+      "Correspondent host tears down TCP and runs a new DNS lookup for the tower",
+      "Mobile broadcasts a new BGP `/32` route to every Internet router worldwide",
+      "Target BS notifies MME, which instructs S-GW to switch its GTP-U tunnel endpoint"
     ],
-    "answer": 2,
-    "explanation": "IPv4 `Total Length` includes both the IP header and its payload, so `Payload Length = Total Length - Header Length = 84 - 20 = 64 bytes`. Because `ping` sends ICMP Echo Requests inside IP datagrams, the IPv4 upper-layer Protocol field indicates ICMP."
+    "answer": 3,
+    "explanation": "After the target BS allocates radio slots and the mobile switches over, the target BS notifies the MME, which updates the S-GW's GTP-U/UDP tunnel endpoint to point to the target BS—allowing seamless mobility."
   },
   {
     "id": 95,
-    "section": 5,
-    "topic": "IPv4 TTL & Version",
-    "question": "What is the purpose of the Time-to-Live (TTL) field in an IPv4 header, and which IPv4 header field identifies whether a datagram is IPv4 or IPv6?",
+    "section": 8,
+    "topic": "Indirect vs Direct Mobile Routing",
+    "question": "What is the main tradeoff between **indirect routing** and **direct routing** for a roaming mobile node?",
     "options": [
-      "TTL records the source port number; the Flags field distinguishes IPv4 from IPv6",
-      "TTL measures seconds before DNS cache expiry; the Protocol field distinguishes IPv4 from IPv6",
-      "TTL bounds remaining router hops (decremented by 1 at each router so datagrams don't loop forever); the Version field distinguishes IPv4 (4) from IPv6 (6)",
-      "TTL sets the TCP retransmission timeout; the Header Length field distinguishes IPv4 from IPv6"
+      "Indirect needs no home subscriber database; direct adds `/32` mobile entries to every router",
+      "Indirect avoids triangle routing completely; direct tunnels every packet via the home gateway",
+      "Indirect breaks active TCP sessions on moves; direct keeps mobility hidden from correspondents",
+      "Indirect is transparent but has triangle routing; direct avoids it but is non-transparent"
     ],
-    "answer": 2,
-    "explanation": "Each router decrements the IPv4 TTL by 1 and discards the datagram if TTL reaches 0 (preventing infinite routing loops). The 4-bit Version field at the very start of the IP header indicates IPv4 (`4`) vs IPv6 (`6`)."
+    "answer": 3,
+    "explanation": "In indirect routing, correspondents always send to the permanent home address and the home gateway tunnels to the visited network (transparent, preserves TCP, but suffers triangle routing). Direct routing queries the home network for the care-of-address to send directly, avoiding triangle routing at the cost of transparency."
   },
   {
     "id": 96,
-    "section": 5,
-    "topic": "IPv4 Fragmentation Math",
-    "question": "A 1,000-byte IPv4 datagram (20-byte IP header + 980-byte payload) must traverse a link with MTU = 500 bytes (allowing up to 480 bytes of payload per fragment). What are the Total Length, Fragment Offset (in 8-byte units), and More Fragments (MF) flag of the **third and final** fragment?",
+    "section": 8,
+    "topic": "Wireless Impact on TCP",
+    "question": "Why does standard TCP often underperform over wireless and mobile links?",
     "options": [
-      "Total Length = 20 bytes, Offset = 120, MF = 0",
-      "Total Length = 60 bytes, Offset = 60, MF = 0",
-      "Total Length = 40 bytes, Offset = 120, MF = 0",
-      "Total Length = 40 bytes, Offset = 960, MF = 1"
+      "TCP cannot operate over 802.11 or LTE frames without disabling port numbers",
+      "TCP mistakes wireless bit-error or handover losses for congestion and shrinks `cwnd`",
+      "Wireless base stations strip TCP sequence numbers from every forwarded segment",
+      "TCP switches permanently to connectionless UDP whenever SNR drops below 20 dB"
     ],
-    "answer": 2,
-    "explanation": "Fragments 1 and 2 each carry `480` payload bytes (`480 + 480 = 960` bytes total). Fragment 3 carries the remaining `980 - 960 = 20` payload bytes plus its own 20-byte IP header -> `Total Length = 40 bytes`. Its offset in 8-byte units is `960 / 8 = 120`, and because it is the last fragment, `MF = 0`."
+    "answer": 1,
+    "explanation": "Classic TCP assumes packet loss means router buffer congestion. When wireless bit errors or brief handovers drop packets, TCP unnecessarily cuts `cwnd`, lowering throughput even when the core network is uncongested."
   },
   {
     "id": 97,
-    "section": 5,
-    "topic": "IPv4 Reassembly",
-    "question": "When an IPv4 datagram is fragmented by an intermediate router along a multi-hop path, where are the fragments reassembled into the original datagram?",
+    "section": 9,
+    "topic": "One-Way Hash Functions",
+    "question": "Which two security properties define a cryptographic one-way hash function `H`?",
     "options": [
-      "Only at the final destination host",
-      "At the very next router immediately downstream of the small-MTU link",
-      "At the first Layer-2 Ethernet switch along the path",
-      "At the sender after receiving an ICMP Fragmentation Notice"
+      "Linearity under XOR and automatic error correction of flipped bits",
+      "Fixed 32-bit length and reliance on a shared secret AES key",
+      "Reversible decryption with a public key and random salt output",
+      "Preimage resistance (one-way) and collision resistance"
     ],
-    "answer": 0,
-    "explanation": "To keep core routers fast and avoid requiring all fragments to take the same path, IPv4 reassembles fragments exclusively at the final destination end system using the 16-bit ID, Flags, and Fragment Offset fields."
+    "answer": 3,
+    "explanation": "A cryptographic hash must be one-way (infeasible to recover `m` from `H(m)`) and collision resistant (infeasible to find `m1 != m2` with `H(m1) = H(m2)`). Both MD5 and SHA-1 have broken collision resistance, while SHA-2 (SHA-256/512) and SHA-3 remain secure."
   },
   {
     "id": 98,
-    "section": 5,
-    "topic": "Subnets Definition",
-    "question": "In IPv4 networking, how do you identify the subnets in a topology diagram?",
+    "section": 9,
+    "topic": "One-Time Pad",
+    "question": "Encrypting `M = 0110 1001` with One-Time Pad key `K = 1011 0101` (`C = K XOR M`) yields what ciphertext, and what is OTP's main drawback?",
     "options": [
-      "Count every individual laptop and smartphone as its own subnet",
-      "Detach every interface from its host or router; each resulting isolated island of interconnected interfaces is a subnet",
-      "Count the number of DNS servers in the organization",
-      "Group all devices that share the same TCP port number into one subnet"
+      "`1101 1100`; key must be as long as the message and never reused",
+      "`1111 1101`; every block requires a separate Certificate Authority",
+      "`1101 1100`; XOR encryption cannot be inverted without a public key",
+      "`0010 0001`; key is restricted to 56 bits and vulnerable to brute force"
     ],
-    "answer": 1,
-    "explanation": "Device interfaces sharing the same subnet prefix can physically reach each other without an intervening router. Detaching interfaces from hosts and routers leaves isolated network islands—each island (including point-to-point router-to-router links) is a subnet."
+    "answer": 0,
+    "explanation": "Bitwise XOR of `0110 1001` and `1011 0101` produces `1101 1100`. Though information-theoretically secure when used properly, OTP is impractical at scale because the shared key must match the message length and can never be reused."
   },
   {
     "id": 99,
-    "section": 5,
-    "topic": "CIDR Subnet Capacity",
-    "question": "How many total IPv4 addresses are contained in a `/27` CIDR block (e.g., `198.51.100.192/27`), and what is its dotted-decimal subnet mask?",
+    "section": 9,
+    "topic": "DES vs AES",
+    "question": "How do DES and AES compare in block size and key length?",
     "options": [
-      "32 addresses; mask `255.255.255.224`",
-      "16 addresses; mask `255.255.255.240`",
-      "128 addresses; mask `255.255.255.128`",
-      "64 addresses; mask `255.255.255.192`",
-      "27 addresses; mask `255.255.255.227`"
+      "DES: 64-bit block, 256-bit key only; AES: 256-bit block, 64/128-bit key",
+      "DES: 64-bit block, 56-bit key; AES: 128-bit block, 128/192/256-bit key",
+      "DES: 128-bit block, 128/192-bit key; AES: 64-bit block, 56-bit key only",
+      "DES: asymmetric 1024-bit public cipher; AES: one-way 128-bit hash digest"
     ],
-    "answer": 0,
-    "explanation": "A `/27` prefix leaves `32 - 27 = 5` host bits, giving `2^5 = 32` total addresses. The top 3 bits of the last octet are `11100000` = `128 + 64 + 32 = 224`, so the subnet mask is `255.255.255.224`."
+    "answer": 1,
+    "explanation": "DES (1976) uses a 64-bit block and weak 56-bit key (strengthened somewhat by 3DES). AES (2001 NIST standard) uses a 128-bit block with 128-, 192-, or 256-bit symmetric keys."
   },
   {
     "id": 100,
-    "section": 5,
-    "topic": "VLSM Subnet Allocation",
-    "question": "A router interconnects three subnets drawn from `198.51.100.0/24`: Subnet A needs at least 100 addresses, Subnet B needs at least 50 addresses, and Subnet C needs at least 20 addresses. Which non-overlapping CIDR allocation satisfies all three requirements?",
+    "section": 9,
+    "topic": "ECB vs CBC & Padding",
+    "question": "Why is CBC mode preferred over ECB mode for encrypting multi-block files?",
     "options": [
-      "A: `198.51.100.0/25`, B: `198.51.100.128/26`, C: `198.51.100.192/27`",
-      "A: `198.51.100.0/26`, B: `198.51.100.64/26`, C: `198.51.100.128/28`",
-      "A: `198.51.100.0/25`, B: `198.51.100.64/26`, C: `198.51.100.192/27`",
-      "A: `198.51.100.0/24`, B: `198.51.100.128/25`, C: `198.51.100.192/26`"
+      "ECB requires a random IV per file, making decryption slower than CBC",
+      "ECB uses asymmetric RSA keys while CBC uses symmetric AES keys",
+      "CBC chains blocks with an IV to hide repeated plaintext blocks",
+      "CBC eliminates the need for plaintext padding on short final blocks"
     ],
-    "answer": 0,
-    "explanation": "Subnet A needs >=100 -> `/25` gives `2^7 = 128` (`0..127`). Subnet B needs >=50 -> `/26` gives `2^6 = 64` (`128..191`). Subnet C needs >=20 -> `/27` gives `2^5 = 32` (`192..223`). All three fit cleanly inside `198.51.100.0/24` with zero overlap."
+    "answer": 2,
+    "explanation": "In ECB mode, identical plaintext blocks always produce identical ciphertext blocks, leaking visual/structural patterns. CBC XORs each plaintext block with the prior ciphertext block (starting from an IV) to hide repetition. Both still need unambiguous padding (not plain zero bits)."
   },
   {
     "id": 101,
-    "section": 5,
-    "topic": "DHCP Protocol Sequence",
-    "question": "What is the standard four-message sequence exchanged when a newly connected host dynamically acquires an IP address via DHCP?",
+    "section": 9,
+    "topic": "RSA Key Generation Math",
+    "question": "In RSA with `p = 3`, `q = 11`, and public exponent `e = 3`, what are `n`, `(p-1)(q-1)`, and the smallest positive private key `d`?",
     "options": [
-      "DHCP Offer -> DHCP ACK -> DHCP Discover -> DHCP Request",
-      "ARP Query -> DHCP Offer -> TCP SYN -> DHCP ACK",
-      "DHCP Request -> DHCP Discover -> DHCP Offer -> DHCP ACK",
-      "DHCP Discover -> DHCP Offer -> DHCP Request -> DHCP ACK"
+      "`n = 33`, `phi = 20`, `d = 7`",
+      "`n = 33`, `phi = 33`, `d = 7`",
+      "`n = 33`, `phi = 20`, `d = 11`",
+      "`n = 20`, `phi = 33`, `d = 13`"
     ],
-    "answer": 3,
-    "explanation": "Remember DORA: (1) client broadcasts `DHCP Discover`, (2) server replies with `DHCP Offer`, (3) client broadcasts `DHCP Request` selecting an offer, and (4) server confirms the lease with `DHCP ACK`."
+    "answer": 0,
+    "explanation": "`n = 3 * 11 = 33` and `(p-1)(q-1) = 2 * 10 = 20`. Since `gcd(3, 20) = 1`, we solve `3 * d ≡ 1 (mod 20)`: `3 * 7 = 21 = 20 + 1`, giving `d = 7`."
   },
   {
     "id": 102,
-    "section": 5,
-    "topic": "DHCP Details & Configuration",
-    "question": "Beyond assigning the host's IP address, what essential network parameters does DHCP normally provide to a joining client?",
+    "section": 9,
+    "topic": "RSA Encryption Math",
+    "question": "Using RSA public key `(n = 33, e = 3)`, what ciphertext `C = M^e mod n` results from encrypting plaintext `M = 4`?",
     "options": [
-      "The subnet mask, the IP address of the first-hop (default gateway) router, and the name/IP address of the local DNS server",
-      "The BGP AS-PATH table for all neighboring ISPs",
-      "The client's permanent 48-bit Ethernet MAC address and TLS root certificates",
-      "The MAC addresses of every web server on the Internet"
+      "16",
+      "31",
+      "21",
+      "12"
     ],
-    "answer": 0,
-    "explanation": "DHCP supplies plug-and-play configuration: the host's leased IP address, subnet mask, default first-hop router IP, and local DNS server IP (using UDP ports 68 on the client and 67 on the server, with `0.0.0.0` -> `255.255.255.255` during discovery)."
+    "answer": 1,
+    "explanation": "`C = 4^3 mod 33 = 64 mod 33 = 64 - 33 = 31`."
   },
   {
     "id": 103,
-    "section": 5,
-    "topic": "ICANN & Address Allocation",
-    "question": "Which global organization allocates blocks of IP addresses through five Regional Internet Registries (such as ARIN and RIPE NCC) and oversees delegation of the DNS root zone?",
+    "section": 9,
+    "topic": "RSA Signatures & Hybrid Email",
+    "question": "How does Alice sign a message `m` with RSA, and how does hybrid secure email combine AES and RSA for confidentiality?",
     "options": [
-      "ICANN",
-      "W3C",
-      "ANSI",
-      "ISO"
+      "Sign `AES_K(m)`; hybrid sends `K` in cleartext and hashes `m` with MD5 for confidentiality",
+      "Sign `H(m)^d mod n`; hybrid encrypts `m` with AES key `K` and encrypts `K` with Bob's public `e`",
+      "Sign `m^e mod n`; hybrid encrypts both `m` and `K` directly with Alice's RSA public key `e`",
+      "Sign `H(m)^e mod n`; hybrid encrypts `m` with Bob's RSA key `d` and encrypts `K` with SHA-256"
     ],
-    "answer": 0,
-    "explanation": "ICANN (Internet Corporation for Assigned Names and Numbers) allocates IP address blocks via the five RIRs (ARIN, RIPE NCC, APNIC, LACNIC, AFRINIC) and manages DNS root-zone and TLD delegation."
+    "answer": 1,
+    "explanation": "Alice signs the hash with her **private** key (`s = H(m)^d mod n`), verified via `s^e ≡ H(m) mod n` (hashing prevents `m` vs `m+n` collision). Hybrid encryption uses fast AES with a random key `K` for `m`, and encrypts only `K` with Bob's RSA **public** key `e`."
   },
   {
     "id": 104,
-    "section": 5,
-    "topic": "NAT Operation",
-    "question": "A home host `10.0.0.2` (source port `4100`) sends an HTTP packet to `93.184.216.34:80` through a NAT router whose public WAN IP is `198.51.100.7`. The NAT router maps this flow to WAN port `5501`. When the web server's reply arrives at the NAT router, what destination address/port does it carry, and what does the NAT router rewrite it to?",
+    "section": 9,
+    "topic": "Diffie-Hellman Math",
+    "question": "In Diffie-Hellman with `p = 7` and `g = 3`, an eavesdropper captures Alice's `A = 3^x mod 7 = 2` and Bob's `B = 3^y mod 7 = 5`. What is their shared secret key `g^(xy) mod 7`?",
     "options": [
-      "Arrives destined to `10.0.0.2:4100`; rewritten to `198.51.100.7:5501`",
-      "Arrives destined to `198.51.100.7:5501`; NAT looks up its translation table and rewrites destination to `10.0.0.2:4100`",
-      "Arrives destined to `198.51.100.7:4100`; NAT leaves the header unchanged",
-      "Arrives destined to `198.51.100.7:80`; NAT broadcasts it to all `10.0.0.0/24` hosts"
+      "4",
+      "6",
+      "2",
+      "5"
     ],
-    "answer": 1,
-    "explanation": "Outbound, NAT replaced `(10.0.0.2, 4100)` with `(198.51.100.7, 5501)` and saved the mapping in its NAT translation table. When the server replies to `198.51.100.7:5501`, NAT looks up port `5501` and rewrites the destination back to `10.0.0.2:4100`."
+    "answer": 0,
+    "explanation": "Since `3^2 = 9 ≡ 2 (mod 7)`, Alice's secret is `x = 2`. Raising Bob's public value `B = 5` to `x = 2` gives `5^2 mod 7 = 25 mod 7 = 25 - 21 = 4`. Large primes make solving `x` infeasible (Discrete Logarithm Assumption)."
   },
   {
     "id": 105,
-    "section": 5,
-    "topic": "NAT Motivation",
-    "question": "How does Network Address Translation (NAT) help mitigate IPv4 address exhaustion in home and enterprise LANs?",
+    "section": 9,
+    "topic": "PKI, Certificates & TLS",
+    "question": "Why does TLS rely on CA-signed X.509 certificates during its handshake before deriving symmetric session keys?",
     "options": [
-      "It allows all devices on a private local network to share a single public IPv4 address on the WAN side, distinguishing individual flows by translated port numbers",
-      "It doubles the IPv4 address field from 32 bits to 64 bits",
-      "It automatically converts all IPv4 hosts to IPv6",
-      "It compresses four IPv4 addresses into a single MAC address"
+      "To bind a server's identity to its public key against MITM",
+      "To compress HTTP/1.1 HTML responses before passing them to TCP",
+      "To assign the client a private IPv4 address via DHCP discovery",
+      "To replace the TCP 3-way handshake with a single UDP datagram"
     ],
     "answer": 0,
-    "explanation": "With NAT, hundreds of internal devices can use private non-routable addresses (like `10.0.0.0/24`) while presenting only one public IPv4 address to the outside Internet, multiplexing flows across different WAN-side port numbers."
+    "explanation": "Without a trusted CA's X.509 signature (verified via pre-installed Root CAs, checking expiry and hostname CN), an attacker could substitute their own public key (MITM). Once authenticated, TLS derives pre-master -> master -> symmetric session keys for fast record encryption."
   },
   {
     "id": 106,
-    "section": 5,
-    "topic": "IPv6 Header Design",
-    "question": "Which set of features was intentionally **removed** from the fixed 40-byte IPv6 base header (compared to IPv4) to accelerate router forwarding?",
+    "section": 9,
+    "topic": "IPsec Modes, AH vs ESP & SAs",
+    "question": "In IPsec, how do Tunnel mode vs Transport mode and ESP vs AH compare?",
     "options": [
-      "Source address, destination address, and hop limit",
-      "Version number and payload length",
-      "Header checksum, in-network router fragmentation/reassembly fields, and variable-length base header options",
-      "Next-header field and flow label"
+      "Both AH and ESP run over TCP port 443 and leave the IP payload plaintext",
+      "Tunnel wraps the full IP datagram; ESP adds confidentiality over AH",
+      "Tunnel mode is stateless and connectionless; Transport uses IKE and SPI",
+      "Transport wraps the full IP datagram; AH adds confidentiality over ESP"
     ],
-    "answer": 2,
-    "explanation": "To speed router processing, IPv6 uses a fixed 40-byte header with 128-bit addresses and omits the IP header checksum (relying on link-layer CRC and transport checksums), forbids fragmentation at routers, and moves options out of the base header."
+    "answer": 1,
+    "explanation": "Transport mode protects only the IP payload; Tunnel mode encapsulates the entire original IP datagram in a new IP header. ESP provides confidentiality, integrity, and auth (unlike AH, which omits confidentiality). IPsec is connection-oriented via directional SAs (SPI, sequence numbers against replay, SPD 'what' vs SAD 'how', keyed via IKE)."
   },
   {
     "id": 107,
-    "section": 5,
-    "topic": "IPv6 Fields",
-    "question": "In an IPv6 header, which field serves the equivalent role of IPv4's TTL (Time-to-Live), and which field identifies the upper-layer protocol (e.g., TCP or UDP)?",
+    "section": 9,
+    "topic": "Stateless vs Stateful Firewalls",
+    "question": "What does a stateless rule dropping incoming TCP segments with `ACK = 0` accomplish, and how does a stateful firewall go further?",
     "options": [
-      "Payload Length and Version",
-      "Flow Label and Priority",
-      "Hop Limit and Next Header",
-      "Fragment Offset and Traffic Class"
+      "Drops every TCP segment after the handshake; stateful replaces IPsec sequence IDs",
+      "Blocks internal web browsing while allowing Telnet; stateful filters only MACs",
+      "Blocks inbound TCP setup while allowing outbound; stateful tracks flow states",
+      "Allows external SYN packets into the LAN; stateful scans ACL rules bottom to top"
     ],
     "answer": 2,
-    "explanation": "IPv6 renames TTL to `Hop Limit` (decremented at each router) and replaces IPv4's Protocol field with `Next Header` (pointing to an extension header or upper-layer transport protocol)."
+    "explanation": "Inbound TCP SYNs have `ACK = 0`, whereas replies to internal clients' outbound connections carry `ACK = 1`, so dropping inbound `ACK = 0` stops unsolicited inbound TCP connections. Stateful firewalls track connection tables (`NEW`, `ESTABLISHED`, `RELATED`, `INVALID`) instead of inspecting packets in isolation."
   },
   {
     "id": 108,
-    "section": 5,
-    "topic": "TCP+IP Overhead",
-    "question": "What is the minimum combined header overhead (excluding Ethernet framing and optional fields) added by standard IPv4 and TCP to an application payload?",
-    "options": [
-      "28 bytes (20 bytes IPv4 + 8 bytes TCP)",
-      "60 bytes (40 bytes IPv4 + 20 bytes TCP)",
-      "40 bytes (20 bytes IPv4 + 20 bytes TCP)",
-      "16 bytes (8 bytes IPv4 + 8 bytes TCP)"
-    ],
-    "answer": 2,
-    "explanation": "Without options, an IPv4 header is 20 bytes and a TCP header is 20 bytes, totaling 40 bytes of TCP+IP overhead per segment (compared to 28 bytes for IPv4 + 8-byte UDP)."
-  },
-  {
-    "id": 109,
-    "section": 6,
-    "topic": "Link-State vs Distance-Vector",
-    "question": "How does a Link-State (LS) routing algorithm differ fundamentally from a Distance-Vector (DV) routing algorithm?",
-    "options": [
-      "LS requires UDP port 53; DV requires TCP port 443",
-      "LS is used only between ISPs (inter-AS); DV is used only within Wi-Fi access points",
-      "LS nodes learn the complete network topology and all link costs via link-state broadcasts and run Dijkstra's algorithm locally; DV nodes maintain and exchange distance vectors only with direct neighbors using Bellman-Ford",
-      "LS nodes exchange distance estimates only with direct neighbors; DV nodes broadcast the entire network topology to all routers"
-    ],
-    "answer": 2,
-    "explanation": "Link-State algorithms (like OSPF) flood link states so every router has global topology knowledge and runs Dijkstra's algorithm. Distance-Vector algorithms (like RIP) are decentralized: each router only knows link costs to immediate neighbors and exchanges distance vectors with them."
-  },
-  {
-    "id": 110,
-    "section": 6,
-    "topic": "Dijkstra Execution",
-    "question": "Consider an undirected weighted network with nodes `{a, b, c, d, e, f}` and edges: `a-b: 4`, `a-c: 2`, `b-c: 1`, `b-d: 5`, `c-d: 8`, `c-e: 10`, `d-e: 2`, `d-f: 6`, `e-f: 3`. Running Dijkstra's algorithm from source `a`, what is the shortest-path cost from `a` to `f`, and in what order are nodes added to `N'`?",
-    "options": [
-      "Cost = 12; order `a, c, b, e, d, f`",
-      "Cost = 14; order `a, c, b, d, f, e`",
-      "Cost = 15; order `a, b, c, d, e, f`",
-      "Cost = 13; order `a, c, b, d, e, f`"
-    ],
-    "answer": 3,
-    "explanation": "Start `a(0)`. Next min is `c(2)`, which relaxes `b` from 4 to `2+1=3`! Next add `b(3)`, relaxing `d` to `3+5=8`. Add `d(8)`, relaxing `e` to `8+2=10` and `f` to `8+6=14`. Add `e(10)`, relaxing `f` from 14 to `10+3=13`. Finally add `f(13)`. Order: `a, c, b, d, e, f` with cost 13 (`a->c->b->d->e->f`)."
-  },
-  {
-    "id": 111,
-    "section": 6,
-    "topic": "Dijkstra Forwarding Table",
-    "question": "Using the same network from source `a` (`a-b: 4`, `a-c: 2`, `b-c: 1`, `b-d: 5`, `c-d: 8`, `c-e: 10`, `d-e: 2`, `d-f: 6`, `e-f: 3`), which outgoing link from `a` appears in `a`'s forwarding table for destinations `b` and `e`?",
-    "options": [
-      "Destination `b`: `(a, c)`; Destination `e`: `(a, b)`",
-      "Destination `b`: `(a, c)`; Destination `e`: `(a, c)`",
-      "Destination `b`: `(a, b)`; Destination `e`: `(a, b)`",
-      "Destination `b`: `(a, b)`; Destination `e`: `(a, c)`"
-    ],
-    "answer": 1,
-    "explanation": "Because `a->c->b` has cost `2 + 1 = 3` (cheaper than direct `a->b` of cost 4), the shortest path from `a` to `b` begins on link `(a, c)`. Since the shortest path to `e` is `a->c->b->d->e` (cost 10), `e` also exits via `(a, c)`."
-  },
-  {
-    "id": 112,
-    "section": 6,
-    "topic": "Bellman-Ford Calculation",
-    "question": "Node `x` has three direct neighbors: `u` with `c(x,u) = 3`, `v` with `c(x,v) = 5`, and `w` with `c(x,w) = 2`. Those neighbors advertise their current distances to destination `z` as `D_u(z) = 6`, `D_v(z) = 3`, and `D_w(z) = 9`. Using the Bellman-Ford equation, what is `D_x(z)` and which neighbor is the next hop?",
-    "options": [
-      "`D_x(z) = 5`, next hop `v`",
-      "`D_x(z) = 11`, next hop `w`",
-      "`D_x(z) = 8`, next hop `v`",
-      "`D_x(z) = 9`, next hop `u`"
-    ],
-    "answer": 2,
-    "explanation": "By Bellman-Ford, `D_x(z) = min{ c(x,u)+D_u(z), c(x,v)+D_v(z), c(x,w)+D_w(z) } = min{ 3+6, 5+3, 2+9 } = min{ 9, 8, 11 } = 8`, achieved through neighbor `v`."
-  },
-  {
-    "id": 113,
-    "section": 6,
-    "topic": "Distance-Vector Updates",
-    "question": "In the asynchronous Distance-Vector routing algorithm, when does router `x` send its updated distance vector `D_x` to its neighbors?",
-    "options": [
-      "Only when every router in the Internet finishes a global broadcast",
-      "Whenever a local link cost changes or a received neighbor vector causes `D_x` itself to change",
-      "Whenever an HTTP client opens a TCP connection",
-      "Only once when the router first boots up, never again"
-    ],
-    "answer": 1,
-    "explanation": "Each DV node recomputes `D_x(y) = min_v { c(x,v) + D_v(y) }` whenever a local link cost changes or a neighbor sends a new DV. If `D_x` changes as a result, `x` notifies its immediate neighbors."
-  },
-  {
-    "id": 114,
-    "section": 6,
-    "topic": "Autonomous Systems",
-    "question": "What are the two main reasons the Internet organizes routers into Autonomous Systems (ASes) with separate intra-AS and inter-AS routing?",
-    "options": [
-      "Eliminating IPv4 headers and replacing Ethernet switches",
-      "Encryption and port translation",
-      "Scalability (avoiding billions of flat destinations in every table) and administrative autonomy (letting each network choose its own internal routing protocol and policies)",
-      "Guaranteeing constant bit rate for streaming video"
-    ],
-    "answer": 2,
-    "explanation": "A flat global routing table with billions of hosts wouldn't scale, and ISPs/organizations want independent administrative control over how traffic is routed inside their own networks."
-  },
-  {
-    "id": 115,
-    "section": 6,
-    "topic": "Intra-AS Protocols",
-    "question": "Which pairing correctly classifies common intra-AS (interior) routing protocols?",
-    "options": [
-      "EIGRP and BGP are link-state; OSPF is distance-vector",
-      "OSPF and IS-IS are link-state; RIP and EIGRP are distance-vector",
-      "OSPF and RIP are path-vector; BGP and EIGRP are link-state",
-      "RIP and OSPF are inter-AS; BGP is intra-AS"
-    ],
-    "answer": 1,
-    "explanation": "OSPF (RFC 2328) and IS-IS are link-state intra-AS protocols. RIP (classic DV exchanging vectors every 30 s) and EIGRP are distance-vector intra-AS protocols. BGP is the inter-AS path-vector protocol."
-  },
-  {
-    "id": 116,
-    "section": 6,
-    "topic": "OSPF Characteristics",
-    "question": "Which statement is TRUE about OSPF (Open Shortest Path First)?",
-    "options": [
-      "OSPF messages are carried inside TCP segments on port 179",
-      "Each OSPF router floods link-state advertisements directly over IP across its AS/area, authenticates OSPF messages, and computes routes with Dijkstra's algorithm",
-      "OSPF uses hop count exclusively and cannot use bandwidth or delay as link metrics",
-      "OSPF is used exclusively between competing ISPs to enforce commercial routing policies"
-    ],
-    "answer": 1,
-    "explanation": "OSPF floods link-state advertisements directly over IP (no TCP/UDP), supports flexible link cost metrics (bandwidth, delay), authenticates messages against malicious injection, and runs Dijkstra's algorithm."
-  },
-  {
-    "id": 117,
-    "section": 6,
-    "topic": "Hierarchical OSPF",
-    "question": "In Hierarchical OSPF, what is the role of an Area Border Router (ABR)?",
-    "options": [
-      "It translates private IPv4 addresses into public IPv6 addresses",
-      "It connects an AS to external peer ASes using eBGP",
-      "It summarizes distances to destinations within its local area and advertises them into the OSPF backbone area",
-      "It floods local link-state packets across every area in the entire AS without summarization"
-    ],
-    "answer": 2,
-    "explanation": "Hierarchical OSPF splits a large AS into a backbone and local areas. Local routers flood LSAs only inside their own area, while Area Border Routers summarize local area reachability into the backbone (and boundary routers connect to other ASes)."
-  },
-  {
-    "id": 118,
-    "section": 6,
-    "topic": "BGP Purpose & Transport",
-    "question": "How is BGP (Border Gateway Protocol) classified, and over what transport mechanism do two BGP peers exchange route advertisements?",
-    "options": [
-      "Link-layer flooding protocol running inside Ethernet switches",
-      "Path-vector inter-domain protocol exchanged over semi-permanent TCP connections",
-      "Link-state protocol carried directly in IP datagrams",
-      "Distance-vector intra-AS protocol broadcast over UDP"
-    ],
-    "answer": 1,
-    "explanation": "BGP is a path-vector inter-AS routing protocol ('the glue that holds the Internet together') whose peers exchange prefix reachability and path attributes over semi-permanent TCP connections."
-  },
-  {
-    "id": 119,
-    "section": 6,
-    "topic": "eBGP vs iBGP",
-    "question": "What are the distinct roles of eBGP and iBGP within an Autonomous System?",
-    "options": [
-      "iBGP exchanges routes between different ISPs; eBGP runs Dijkstra's algorithm inside one ISP",
-      "eBGP encrypts IPsec tunnels; iBGP filters incoming TCP SYN packets",
-      "eBGP obtains external subnet reachability from neighboring ASes; iBGP propagates that external reachability information to all internal routers within the AS",
-      "eBGP routes packets inside a LAN; iBGP assigns IP addresses via DHCP"
-    ],
-    "answer": 2,
-    "explanation": "Gateway routers run eBGP with peers in neighboring ASes to learn external prefix reachability, and run iBGP to distribute those learned external routes to all routers inside their own AS."
-  },
-  {
-    "id": 120,
-    "section": 6,
-    "topic": "BGP Path Attributes",
-    "question": "In a BGP route advertisement (`prefix + attributes`), what information do the two key attributes `AS-PATH` and `NEXT-HOP` provide?",
-    "options": [
-      "`AS-PATH` gives the OSPF link cost in milliseconds; `NEXT-HOP` sets the IPv4 TTL value",
-      "`AS-PATH` lists the IP addresses of all hosts in the destination subnet; `NEXT-HOP` gives the destination MAC address",
-      "`AS-PATH` lists the sequence of ASes through which the advertisement passed; `NEXT-HOP` identifies the specific interface IP of the border router leading toward the next-hop AS",
-      "`AS-PATH` stores the TCP window size; `NEXT-HOP` stores the DNS server IP"
-    ],
-    "answer": 2,
-    "explanation": "`AS-PATH` records the chain of ASes the route traversed (used for loop detection and path-length comparison), while `NEXT-HOP` specifies the IP address of the router interface used to reach the next AS along the path."
-  },
-  {
-    "id": 121,
-    "section": 6,
-    "topic": "Combining BGP & OSPF",
-    "question": "An internal router `1d` in AS1 learns via iBGP that external prefix `X` is reachable via gateway router `1c`. How does `1d` determine which of its own local physical interfaces to forward packets destined for `X`?",
-    "options": [
-      "It consults its intra-AS routing table (computed by OSPF) to find the local outgoing interface that leads to gateway `1c`, and installs that same interface for `X`",
-      "It sends a DNS query for `X` to find the physical interface number",
-      "It randomly selects any connected link",
-      "It broadcasts an ARP query across the Internet for prefix `X`"
-    ],
-    "answer": 0,
-    "explanation": "Inter-AS (BGP) and intra-AS (OSPF) work together: iBGP tells `1d` that `X` exits via gateway `1c`, and OSPF tells `1d` which local link interface reaches `1c`. Thus `1d` maps `X` to that local interface in its forwarding table."
-  },
-  {
-    "id": 122,
-    "section": 6,
-    "topic": "Hot Potato Routing",
-    "question": "Router `2d` in AS2 learns via iBGP two routes to external prefix `X` with equal local preference and equal AS-PATH length: one via gateway `2a` (intra-AS OSPF cost = 112) and one via gateway `2c` (intra-AS OSPF cost = 263). Under hot-potato routing, which gateway does `2d` choose?",
-    "options": [
-      "Gateway `2a`, because hot-potato routing picks the exit gateway with the smallest intra-AS cost to get traffic out of the local AS as quickly as possible",
-      "It splits every single packet in half and sends fragments to both gateways",
-      "Gateway `2c`, to maximize time spent inside AS2",
-      "Neither; `2d` drops packets whenever two BGP routes exist"
-    ],
-    "answer": 0,
-    "explanation": "Hot-potato routing chooses the gateway (`NEXT-HOP`) with the lowest intra-domain (OSPF) cost—getting the packet out of the local AS as cheaply as possible without worrying about external inter-domain costs."
-  },
-  {
-    "id": 123,
-    "section": 6,
-    "topic": "BGP Route Selection Order",
-    "question": "When a BGP router learns multiple routes to the same destination prefix, what is the standard top-three priority order for selecting the best route?",
-    "options": [
-      "1. Lowest OSPF metric -> 2. Largest MTU -> 3. Shortest AS-PATH",
-      "1. Highest Local Preference (policy) -> 2. Shortest AS-PATH -> 3. Closest NEXT-HOP (hot potato)",
-      "1. Shortest AS-PATH -> 2. Lowest router IP -> 3. Highest Local Preference",
-      "1. Closest NEXT-HOP (hot potato) -> 2. Shortest AS-PATH -> 3. Highest Local Preference"
-    ],
-    "answer": 1,
-    "explanation": "BGP evaluates routes strictly in order: first policy via highest Local Preference, then shortest AS-PATH, then closest NEXT-HOP (hot-potato routing), followed by tie-breakers (e.g., BGP identifier)."
-  },
-  {
-    "id": 124,
-    "section": 6,
-    "topic": "ICMP Basics",
-    "question": "How are ICMP (Internet Control Message Protocol) messages transported across the network, and what are their two primary uses?",
-    "options": [
-      "Carried inside TLS records; used for X.509 certificate verification",
-      "Carried inside TCP segments; used for web caching and email delivery",
-      "Carried directly inside IP datagrams; used for network-level error reporting (e.g., unreachable host/port, TTL expired) and echo request/reply diagnostics (`ping`)",
-      "Carried directly inside Ethernet frames with no IP header; used for MAC address resolution"
-    ],
-    "answer": 2,
-    "explanation": "ICMP sits logically at the network layer just above IP: ICMP messages are encapsulated directly in IP datagrams and report errors (unreachable destination, TTL expired) as well as handling `ping` echo requests (Type 8, Code 0) and replies (Type 0, Code 0)."
-  },
-  {
-    "id": 125,
-    "section": 6,
-    "topic": "Traceroute & ICMP",
-    "question": "How does `traceroute` discover each intermediate router along a path and know when to stop probing?",
-    "options": [
-      "It queries the root DNS server for the IP address of each intermediate router",
-      "It sends ARP broadcasts with increasing MAC addresses until the destination replies",
-      "It opens a BGP session with every router on the Internet and downloads their routing tables",
-      "It sends probes with incrementing TTL = 1, 2, 3, ...; each router whose TTL hits 0 returns ICMP Type 11 Code 0 (TTL Expired), and the destination host returns ICMP Type 3 Code 3 (Port Unreachable) or Echo Reply to stop"
-    ],
-    "answer": 3,
-    "explanation": "Traceroute sends sets of 3 probes with TTL = 1, 2, 3, .... The nth router decrements TTL to 0, drops the probe, and sends back ICMP `Type 11, Code 0` (TTL Expired). When probes reach the destination host (often targeting an unused UDP port), the host replies with ICMP `Type 3, Code 3` (Destination Port Unreachable), signaling traceroute to stop."
-  },
-  {
-    "id": 126,
-    "section": 6,
-    "topic": "ICMP Error Payload",
-    "question": "In addition to the Type and Code fields, what diagnostic snippet does an ICMP error message include so the original sender can identify which flow triggered the error?",
-    "options": [
-      "The complete HTML body of the webpage being requested",
-      "The full BGP forwarding table of the router that generated the error",
-      "The Ethernet preamble and CRC of the incoming frame",
-      "The IP header plus the first 8 bytes of the IP datagram payload that caused the error"
-    ],
-    "answer": 3,
-    "explanation": "ICMP error messages carry the Type, Code, and the original IP header plus the first 8 bytes of the offending datagram's payload (which contains the TCP/UDP source and destination ports), enabling the sender to match the error to the right socket/process."
-  },
-  {
-    "id": 127,
-    "section": 7,
-    "topic": "Link Layer Implementation",
-    "question": "Where is the Link layer primarily implemented in a host computer?",
-    "options": [
-      "Inside the network adapter / Network Interface Card (NIC) or chipset, combining hardware, firmware, and driver software",
-      "Exclusively inside core ISP BGP routers",
-      "Exclusively inside user-space Python application libraries",
-      "Inside the browser's cookie storage engine"
-    ],
-    "answer": 0,
-    "explanation": "The link and physical layers are implemented on each node's network adapter (NIC or integrated chipset), using a hardware controller for framing, CRC, and medium access plus software drivers interfacing with the host CPU/memory."
-  },
-  {
-    "id": 128,
-    "section": 7,
-    "topic": "Multiple Access Taxonomy",
-    "question": "Which pairing correctly matches the three major categories of Multiple Access (MAC) protocols to their mechanisms?",
-    "options": [
-      "Channel partitioning: TDMA/FDMA/CDMA; Random access: transmit immediately and back off randomly on collision; Taking turns: polling or token passing",
-      "Channel partitioning: OSPF; Random access: BGP; Taking turns: TCP slow start",
-      "Channel partitioning: CSMA/CA; Random access: FDMA; Taking turns: ARP broadcast",
-      "Channel partitioning: Ethernet switching; Random access: DHCP; Taking turns: DNS recursion"
-    ],
-    "answer": 0,
-    "explanation": "MAC protocols fall into three families: channel partitioning (exclusive time slots in TDMA, frequency bands in FDMA, or orthogonal codes in CDMA), random access (transmit directly, retry after random delay on collision), and taking turns (polling/token passing)."
-  },
-  {
-    "id": 129,
-    "section": 7,
-    "topic": "TDMA & FDMA Drawback",
-    "question": "In a 6-station LAN using TDMA or FDMA, only stations 1, 3, and 4 currently have frames to send while stations 2, 5, and 6 are idle. What happens to the channel slots or frequency bands assigned to stations 2, 5, and 6?",
-    "options": [
-      "They are automatically reassigned in real time to station 1 with zero overhead",
-      "They trigger Ethernet collisions across all six stations",
-      "They cause the switch to flood every frame out all ports",
-      "They remain idle and unused, limiting each active node to its fixed fraction of channel capacity"
-    ],
-    "answer": 3,
-    "explanation": "In fixed channel partitioning (TDMA time slots or FDMA frequency bands), each station owns an exclusive slice; if a station has nothing to send, its allocated slot or frequency band goes unused."
-  },
-  {
-    "id": 130,
-    "section": 7,
-    "topic": "MAC vs IP Addresses",
-    "question": "Why is a 48-bit MAC address considered 'flat and portable' (like a Social Security Number), whereas a 32-bit IP address is 'hierarchical and non-portable' (like a postal address)?",
-    "options": [
-      "A MAC address is used for routing across the global Internet, whereas an IP address works only inside one Ethernet cable",
-      "A MAC address is 32 bits long and assigned by ICANN, whereas an IP address is 48 bits long and assigned by IEEE",
-      "A MAC address is reassigned every time a laptop runs DHCP, whereas an IP address is burned into the NIC at the factory",
-      "A MAC address is permanently tied to a network adapter and stays unchanged when moved to another LAN, whereas an IP address depends on the subnet to which the device is currently attached"
-    ],
-    "answer": 3,
-    "explanation": "IEEE-allocated 48-bit MAC addresses (e.g., `1A-2F-BB-76-09-AD`) travel with the NIC wherever it connects (flat/portable). IP addresses encode subnet hierarchy so routers can aggregate prefixes, meaning a host's IP changes when it moves to a different IP subnet."
-  },
-  {
-    "id": 131,
-    "section": 7,
-    "topic": "ARP Operation",
-    "question": "Host A wants to send an IP datagram to Host B on the same LAN, knows B's IP address, but does not have B's MAC address in its ARP table. How does ARP resolve this?",
-    "options": [
-      "A broadcasts an ARP query frame to destination MAC `FF-FF-FF-FF-FF-FF` containing B's IP; B replies with a unicast ARP response containing B's MAC address, which A caches with a TTL",
-      "A sends a TCP SYN directly to B's IP address without a Layer-2 frame header",
-      "A queries the root DNS server for B's MAC address",
-      "A asks its ISP's BGP router to look up B's MAC address"
-    ],
-    "answer": 0,
-    "explanation": "ARP resolves an IP address to a MAC address within the same LAN by broadcasting an ARP query (`FF-FF-FF-FF-FF-FF`). Only the target node B replies (unicast) with its MAC address, and A stores `<IP, MAC, TTL>` (typically ~20 min) in its ARP table."
-  },
-  {
-    "id": 132,
-    "section": 7,
-    "topic": "Cross-LAN IP & MAC Addressing",
-    "question": "Host A (`IP: 10.1.1.10`, `MAC: AA-AA`) sends an IP datagram to Host B (`IP: 10.2.2.20`, `MAC: BB-BB`) on a different subnet via Router R (LAN-A interface `MAC: R1-11`, LAN-B interface `MAC: R2-22`). What are the IP and MAC headers on the frame traveling from **A to R**, and then from **R to B**?",
-    "options": [
-      "A->R: `IP 10.1.1.10->10.2.2.20`, `MAC AA-AA->BB-BB`; R->B: `IP 10.1.1.10->10.2.2.20`, `MAC AA-AA->BB-BB`",
-      "A->R: `IP 10.1.1.10->10.2.2.20`, `MAC R1-11->AA-AA`; R->B: `IP 10.2.2.20->10.1.1.10`, `MAC BB-BB->R2-22`",
-      "A->R: `IP 10.1.1.10->R`, `MAC AA-AA->BB-BB`; R->B: `IP R->10.2.2.20`, `MAC R1-11->BB-BB`",
-      "A->R: `IP 10.1.1.10->10.2.2.20`, `MAC AA-AA->R1-11`; R->B: `IP 10.1.1.10->10.2.2.20`, `MAC R2-22->BB-BB`"
-    ],
-    "answer": 3,
-    "explanation": "End-to-end IP addresses (`src=A, dst=B`) stay unchanged across routers (absent NAT), whereas link-layer MAC addresses are rewritten at every hop: first `AA-AA -> R1-11` on LAN A, then `R2-22 -> BB-BB` on LAN B."
-  },
-  {
-    "id": 133,
-    "section": 7,
-    "topic": "Ethernet Topologies",
-    "question": "Why have modern switched star-topology Ethernet LANs replaced legacy shared coaxial bus Ethernet?",
-    "options": [
-      "In a switched Ethernet LAN, each host has a dedicated link to the switch so non-overlapping transmissions occur simultaneously with no collisions, whereas bus Ethernet put all nodes in a single collision domain",
-      "Bus Ethernet required every host to run BGP",
-      "Bus Ethernet could not carry IPv4 datagrams",
-      "Switched Ethernet eliminates MAC addresses and CRC checks"
-    ],
-    "answer": 0,
-    "explanation": "On a shared coax bus, all nodes share one collision domain. With a central Layer-2 switch, every spoke is a separate collision-free point-to-point Ethernet link allowing simultaneous transmissions (e.g., A->A' and B->B' concurrently)."
-  },
-  {
-    "id": 134,
-    "section": 7,
-    "topic": "Ethernet Frame Fields",
-    "question": "In an Ethernet frame, what are the roles of the 8-byte Preamble, the Type field, and the CRC field?",
-    "options": [
-      "Preamble encrypts the payload; Type specifies TCP port; CRC stores the router's TTL",
-      "Preamble synchronizes sender/receiver clocks (`10101010` x7 + `10101011`); Type identifies the higher-layer protocol (e.g., IP) for demultiplexing; CRC detects bit errors so corrupted frames are dropped",
-      "Preamble holds the destination MAC; Type holds the source MAC; CRC triggers an automatic Ethernet ACK",
-      "Preamble indicates frame length in seconds; Type sets Wi-Fi channel; CRC replaces IPv4 checksums"
-    ],
-    "answer": 1,
-    "explanation": "Ethernet's 8-byte preamble wakes and synchronizes receiver clocks, the 2-byte Type field demultiplexes the payload up to the right network-layer protocol (usually IPv4/IPv6 or ARP), and the 4-byte CRC lets the receiving NIC detect and discard corrupted frames."
-  },
-  {
-    "id": 135,
-    "section": 7,
-    "topic": "Ethernet Service Model",
-    "question": "How does standard Ethernet handle connection setup and error recovery when a receiving NIC detects a CRC error in an incoming frame?",
-    "options": [
-      "Ethernet is connection-oriented and sends a NACK frame requesting link-layer retransmission",
-      "Ethernet is connectionless and unreliable: the receiving NIC simply drops the corrupted frame without sending ACKs or NACKs, leaving recovery to upper layers like TCP",
-      "Ethernet automatically repairs up to 64 bit flips using RSA",
-      "Ethernet asks the switch to pause all ports for 10 seconds"
-    ],
-    "answer": 1,
-    "explanation": "Ethernet provides connectionless (no NIC handshake) and unreliable delivery (no link-layer ACKs/NACKs). Frames failing CRC or addressed to another non-broadcast MAC are simply discarded; reliable apps rely on TCP above."
-  },
-  {
-    "id": 136,
-    "section": 7,
-    "topic": "Switch Self-Learning",
-    "question": "Why are Ethernet switches described as 'transparent, plug-and-play, and self-learning'?",
-    "options": [
-      "Switches broadcast OSPF link-state advertisements to learn IP subnets",
-      "Switches require every host to send a DHCP Discover message to register its MAC address",
-      "Hosts are unaware of the switch, administrators do not need to configure forwarding entries manually, and the switch automatically populates its switch table `(MAC, interface, TTL)` by observing the **source** MAC address of arriving frames",
-      "Switches learn host locations by inspecting the **destination** MAC address of arriving frames"
-    ],
-    "answer": 2,
-    "explanation": "When a frame arrives on interface `i`, the switch records `(source MAC, i, TTL)` in its switch table automatically—requiring zero admin setup and remaining invisible (transparent) to hosts."
-  },
-  {
-    "id": 137,
-    "section": 7,
-    "topic": "Switch Filtering & Forwarding",
-    "question": "A Layer-2 Ethernet switch with an empty switch table receives a frame on Port 1 from `Source = Host A` addressed to `Dest = Host B`. What two actions does the switch perform?",
-    "options": [
-      "Sends an ARP query to learn Host B's port before forwarding",
-      "Records `(Host B, Port 1)` and drops the frame",
-      "Records `(Host A, Port 1)` in its switch table and floods the frame out all ports **except** Port 1",
-      "Floods the frame out all ports including Port 1 without updating its table"
-    ],
-    "answer": 2,
-    "explanation": "First, the switch learns `(Host A, Port 1)` from the source MAC. Next, because `Host B` is not yet in the switch table, the switch floods the frame out every interface except the arriving interface (Port 1). If `Host B` later replies on Port 4, the switch learns `(Host B, Port 4)` and forwards directly to Port 1."
-  },
-  {
-    "id": 138,
-    "section": 7,
-    "topic": "Switch Filtering Same-Port Rule",
-    "question": "A switch receives a frame on Port 2 from Host X destined for Host Y. Upon checking its switch table, it finds an existing entry mapping Host Y to **Port 2** as well. What does the switch do?",
-    "options": [
-      "Drops (filters) the frame, because the destination is already reachable on the same incoming segment",
-      "Rewrites the destination MAC to broadcast `FF-FF-FF-FF-FF-FF`",
-      "Floods the frame out all other ports",
-      "Forwards the frame back out Port 2"
-    ],
-    "answer": 0,
-    "explanation": "If the switch table shows the destination MAC resides on the exact same interface from which the frame arrived (e.g., via a shared hub/segment attached to Port 2), the switch filters (drops) the frame to avoid unnecessary forwarding."
-  },
-  {
-    "id": 139,
-    "section": 7,
-    "topic": "Switch Simultaneous Transfers",
-    "question": "On a 6-port Ethernet switch connecting hosts A (port 1), B (port 2), C (port 3), A' (port 4), B' (port 5), and C' (port 6), which pair of transmissions can proceed simultaneously without contention at the outgoing link?",
-    "options": [
-      "A -> A' and B -> B'",
-      "B -> A' and C -> A'",
-      "A -> C' and B -> C'",
-      "A -> A' and C -> A'"
-    ],
-    "answer": 0,
-    "explanation": "Non-overlapping paths (`A -> A'` using ports 1 & 4, and `B -> B'` using ports 2 & 5) run simultaneously with zero collision. Two senders targeting the same destination port (`A -> A'` and `C -> A'`) contend for outgoing port 4 and must be buffered/serialized."
-  },
-  {
-    "id": 140,
-    "section": 7,
-    "topic": "Switches vs Routers",
-    "question": "Which comparison accurately contrasts Layer-2 switches and Layer-3 routers?",
-    "options": [
-      "Switches are never store-and-forward; routers never buffer packets",
-      "Switches examine IP headers and compute tables via OSPF/BGP; routers examine MAC headers and learn via flooding",
-      "Switches isolate IP subnets with NAT; routers create a single flat broadcast domain",
-      "Both are store-and-forward devices, but switches operate at Layer 2 using MAC addresses and self-learning tables, whereas routers operate at Layer 3 using IP addresses and routing algorithms"
-    ],
-    "answer": 3,
-    "explanation": "Both switches and routers store-and-forward packets using forwarding tables. Switches operate at Layer 2 on MAC headers via self-learning/flooding; routers operate at Layer 3 on IP headers using routing protocols."
-  },
-  {
-    "id": 141,
-    "section": 7,
-    "topic": "Day in the Life of a Web Request",
-    "question": "A freshly booted laptop plugs into a campus Ethernet switch and the user opens `http://www.example.com` for the first time (all caches empty). What is the correct chronological order of protocols executed to retrieve the webpage?",
-    "options": [
-      "ARP -> TCP 3-way handshake -> DHCP -> DNS -> HTTP GET/Response",
-      "DNS -> DHCP -> ARP -> HTTP -> TCP",
-      "HTTP GET -> DNS -> DHCP -> ARP -> TCP 3-way handshake",
-      "DHCP -> ARP (for first-hop router) -> DNS -> TCP 3-way handshake -> HTTP GET/Response"
-    ],
-    "answer": 3,
-    "explanation": "First, DHCP obtains the laptop's IP, default gateway IP, and local DNS IP. Second, ARP resolves the first-hop router's MAC so the laptop can send frames off-subnet. Third, DNS resolves `www.example.com` to its IP. Fourth, TCP runs the 3-way handshake with the web server. Fifth, HTTP GET/Response transfers the page."
-  },
-  {
-    "id": 142,
-    "section": 7,
-    "topic": "Encapsulation in DHCP & DNS",
-    "question": "During the initial 'Day in the Life' startup when a laptop sends a DHCP Discover message over Ethernet, how is that message encapsulated from innermost to outermost layer?",
-    "options": [
-      "DHCP -> TCP -> IP -> Ethernet",
-      "DHCP -> UDP -> IP -> Ethernet (broadcast destination MAC `FF-FF-FF-FF-FF-FF`)",
-      "DHCP -> ICMP -> IP -> Ethernet",
-      "DHCP -> ARP -> Ethernet"
-    ],
-    "answer": 1,
-    "explanation": "DHCP runs over UDP (client port 68 -> server port 67), encapsulated inside an IP datagram (`0.0.0.0 -> 255.255.255.255`), encapsulated inside a broadcast Ethernet frame (`FF-FF-FF-FF-FF-FF`) so it reaches the LAN's DHCP server."
-  },
-  {
-    "id": 143,
-    "section": 8,
-    "topic": "Wireless Network Elements",
-    "question": "How does infrastructure mode differ from ad hoc mode in wireless networks?",
-    "options": [
-      "Infrastructure mode cannot support mobile laptops; ad hoc mode supports only stationary desktops",
-      "Infrastructure mode connects wireless hosts to a wired network through a base station (AP/cell tower) and supports handoff; ad hoc mode has no base stations so nodes communicate and route directly among themselves",
-      "Ad hoc mode uses Ethernet cables between wireless hosts",
-      "Ad hoc mode requires a cellular eNode-B; infrastructure mode forbids wired connections"
-    ],
-    "answer": 1,
-    "explanation": "In infrastructure mode, base stations (802.11 APs or cellular towers) relay packets between wireless hosts and the wired network, with handoff as hosts move. In ad hoc mode, there are no base stations—nodes self-organize and communicate within direct radio range."
-  },
-  {
-    "id": 144,
-    "section": 8,
-    "topic": "Wireless Link Impairments",
-    "question": "Which three physical phenomena make wireless links significantly more challenging than wired links?",
-    "options": [
-      "TCP slow start, BGP policy conflicts, and DNS TTL expiry",
-      "Fiber chromatic dispersion, twisted-pair crosstalk, and coaxial termination loss",
-      "ARP table overflow, NAT port exhaustion, and IPv4 fragmentation",
-      "Path loss (signal attenuation), interference from other RF sources in shared bands, and multipath propagation (reflections arriving at slightly different times)"
-    ],
-    "answer": 3,
-    "explanation": "Wireless radio links suffer from signal attenuation (path loss through matter/distance), interference from other transmitters sharing bands like 2.4 GHz, and multipath propagation where reflected copies of a signal arrive out of phase at the receiver."
-  },
-  {
-    "id": 145,
-    "section": 8,
-    "topic": "SNR, BER & Rate Adaptation",
-    "question": "As a Wi-Fi laptop walks farther away from its Access Point, its Signal-to-Noise Ratio (SNR) drops and its Bit Error Rate (BER) rises. How does 802.11 dynamic rate adaptation respond?",
-    "options": [
-      "It steps down to a lower-rate, more noise-tolerant physical modulation (e.g., QAM256 -> QAM16 -> BPSK) to bring the BER back below acceptable limits",
-      "It switches from 802.11 to wired Ethernet automatically",
-      "It switches to a higher-order modulation (e.g., QAM256) to send bits faster before losing contact",
-      "It disables CRC checking so corrupted frames are accepted"
-    ],
-    "answer": 0,
-    "explanation": "Higher-rate modulations (like QAM256) require a high SNR to keep BER low. When mobility lowers SNR and pushes BER too high, rate adaptation shifts to a lower transmission rate modulation (such as QAM16 or BPSK) that maintains a low BER at lower SNR."
-  },
-  {
-    "id": 146,
-    "section": 8,
-    "topic": "Hidden Terminal Problem",
-    "question": "In a wireless network where nodes A and B can hear each other, and nodes B and C can hear each other, what causes the Hidden Terminal Problem?",
-    "options": [
-      "Nodes A and C share the same 48-bit MAC address",
-      "Nodes A and C cannot hear each other (due to distance/obstruction/fading), so both sense an idle medium and transmit simultaneously to B, causing a collision at B",
-      "Node B turns off its radio while forwarding packets",
-      "Node A uses IPv6 while Node C uses IPv4"
-    ],
-    "answer": 1,
-    "explanation": "Because radio signals attenuate over distance or obstacles, A and C are hidden from each other. Neither detects the other's ongoing transmission, so both can transmit to B at once and collide at B's receiver."
-  },
-  {
-    "id": 147,
-    "section": 8,
-    "topic": "CDMA Encoding & Decoding",
-    "question": "Two CDMA senders transmit simultaneously using orthogonal 4-chip codes `c1 = (1, 1, 1, 1)` and `c2 = (1, -1, 1, -1)`. Sender 1 transmits data bit `d1 = -1` and Sender 2 transmits `d2 = +1`. What is the summed channel signal `z`, and what does Receiver 1 compute via `(z · c1) / 4`?",
-    "options": [
-      "`z = (0, 2, 0, 2)`; decoded `d1 = +1`",
-      "`z = (2, 0, 2, 0)`; decoded `d1 = +1`",
-      "`z = (-2, 0, -2, 0)`; decoded `d1 = -1`",
-      "`z = (0, -2, 0, -2)`; decoded `d1 = -1`"
-    ],
-    "answer": 3,
-    "explanation": "Sender 1 encodes `d1 * c1 = (-1, -1, -1, -1)`. Sender 2 encodes `d2 * c2 = (1, -1, 1, -1)`. Channel sum `z = (-1+1, -1-1, -1+1, -1-1) = (0, -2, 0, -2)`. Receiver 1 computes `(0*1 + (-2)*1 + 0*1 + (-2)*1) / 4 = -4 / 4 = -1`, cleanly recovering `d1` despite Sender 2's simultaneous transmission."
-  },
-  {
-    "id": 148,
-    "section": 8,
-    "topic": "802.11 Scanning & Association",
-    "question": "How does **passive scanning** differ from **active scanning** when an 802.11 Wi-Fi host searches for an Access Point to associate with?",
-    "options": [
-      "In passive scanning, the host listens across channels for periodic beacon frames broadcast by APs; in active scanning, the host broadcasts Probe Request frames and waits for Probe Responses from nearby APs",
-      "Passive scanning uses Bluetooth; active scanning uses 4G LTE",
-      "Passive scanning skips DHCP; active scanning skips association",
-      "Passive scanning broadcasts Probe Requests; active scanning waits silently for beacons"
-    ],
-    "answer": 0,
-    "explanation": "In passive scanning, a wireless host listens for AP beacon frames (carrying SSID and AP MAC) before sending an Association Request. In active scanning, the host proactively broadcasts Probe Request frames, collects Probe Responses, and then associates with the chosen AP."
-  },
-  {
-    "id": 149,
-    "section": 8,
-    "topic": "Why 802.11 Uses CSMA/CA",
-    "question": "Why does IEEE 802.11 Wi-Fi use CSMA/CA (Collision Avoidance) rather than wired Ethernet's CSMA/CD (Collision Detection)?",
-    "options": [
-      "CSMA/CD only works at speeds below 1 Mbps",
-      "A wireless NIC's own strong outgoing signal overwhelms weak incoming signals at its antenna, and hidden terminals/fading make reliably detecting collisions at the sender impractical",
-      "Wi-Fi frames do not have source or destination MAC addresses",
-      "Wi-Fi channels never experience collisions"
-    ],
-    "answer": 1,
-    "explanation": "On wireless channels, transmitted power is orders of magnitude stronger than received power (preventing simultaneous transmit-and-listen collision detection), and hidden terminals mean collisions occur at the receiver rather than the sender. Thus 802.11 focuses on avoiding collisions (CSMA/CA) and confirming receipt with link-layer ACKs."
-  },
-  {
-    "id": 150,
-    "section": 8,
-    "topic": "802.11 Frame Addresses",
-    "question": "An 802.11 Wi-Fi frame header contains up to four MAC address fields, whereas Ethernet has only two. In infrastructure mode, when a wireless host H1 sends a frame via AP to first-hop router R1, what is the role of **Address 3**?",
-    "options": [
-      "It stores the host's 64-bit cellular IMSI",
-      "It carries the MAC address of the router interface (R1) so the AP can translate the 802.11 frame into a standard 802.3 Ethernet frame addressed to R1 (while Address 1 = AP MAC and Address 2 = H1 MAC)",
-      "It is used exclusively in ad hoc mode and always blank when talking to an AP",
-      "It carries the IP address of the local DNS server"
-    ],
-    "answer": 1,
-    "explanation": "In 802.11 infrastructure mode, Address 1 is the immediate wireless receiver (AP), Address 2 is the wireless transmitter (H1), and Address 3 holds the router's MAC (R1) so the AP (a Layer-2 bridge) knows the Ethernet destination MAC to put on the wired 802.3 frame. Address 4 is used only in ad hoc/WDS mode."
-  },
-  {
-    "id": 151,
-    "section": 8,
-    "topic": "802.11 Intra-Subnet Mobility",
-    "question": "A wireless host H1 moves from BSS 1 (AP 1) to BSS 2 (AP 2), where both APs connect to the same Ethernet switch within the **same IP subnet**. How does the switch learn to forward future frames for H1 through AP 2?",
-    "options": [
-      "The switch permanently drops all traffic to H1 until manually rebooted",
-      "H1 must obtain a brand-new IP address from a different subnet",
-      "Through standard Ethernet switch self-learning: as soon as H1 transmits a frame via AP 2, the switch updates its table to map H1's MAC address to AP 2's port",
-      "BGP floods a new `/32` route for H1 across the global Internet"
-    ],
-    "answer": 2,
-    "explanation": "Because both APs belong to the same IP subnet, H1 keeps its IP address. Once H1 associates with AP 2 and sends a frame, the self-learning Ethernet switch sees H1's source MAC arriving on AP 2's interface and updates its switch table."
-  },
-  {
-    "id": 152,
-    "section": 8,
-    "topic": "802.11 Power Management & Bluetooth",
-    "question": "How does 802.11 power management save battery on mobile devices, and how does Bluetooth coordinate channel access in a short-range Personal Area Network (<10 m)?",
-    "options": [
-      "802.11 nodes turn off their MAC address; Bluetooth uses wired Ethernet switches",
-      "802.11 nodes notify the AP they will sleep until the next beacon frame (so the AP buffers frames); Bluetooth uses an ad hoc master/client polling scheme in the 2.4 GHz band",
-      "802.11 nodes sleep permanently until DHCP expires; Bluetooth uses BGP",
-      "802.11 nodes disable encryption to save power; Bluetooth uses cellular eNode-B base stations"
-    ],
-    "answer": 1,
-    "explanation": "In 802.11 power management, a station tells the AP it is going to sleep until the next beacon frame, letting it power down its radio while the AP holds frames. Bluetooth is a <10 m ad hoc PAN (2.4–2.5 GHz) where a master controller polls active client devices (with inactive ones parked)."
-  },
-  {
-    "id": 153,
-    "section": 8,
-    "topic": "4G LTE Architecture",
-    "question": "In the 4G LTE Enhanced Packet Core (EPC), which component handles **control-plane** authentication, mobility tracking, handover coordination, and tunnel setup, and which database stores subscriber home-network identity/service profiles?",
-    "options": [
-      "S-GW (control plane) and P-GW (subscriber database)",
-      "NAT router for control plane and ARP table for subscriber profiles",
-      "MME (Mobility Management Entity) for control-plane management and HSS (Home Subscriber Service) for home subscriber profiles",
-      "eNode-B for subscriber database and DNS for tunnel setup"
-    ],
-    "answer": 2,
-    "explanation": "In 4G LTE, the MME manages the control plane (authenticating the UE with the HSS, tracking/paging, handover, and configuring data-plane tunnels), while the HSS stores subscriber identity (IMSI) and service data in the home network."
-  },
-  {
-    "id": 154,
-    "section": 8,
-    "topic": "4G LTE Data Plane & Gateways",
-    "question": "What are the roles of the Serving Gateway (S-GW) and Packet Data Network Gateway (P-GW) in 4G LTE?",
-    "options": [
-      "They lie on the data plane carrying user IP packets via GTP-U/UDP tunnels between the eNode-B and the Internet, with the P-GW acting as the cellular network's Internet gateway router (and providing NAT)",
-      "They run exclusively inside the smartphone's operating system",
-      "They transmit 802.11 Wi-Fi beacon frames inside homes",
-      "They replace SIM cards by storing 48-bit Ethernet MAC addresses"
-    ],
-    "answer": 0,
-    "explanation": "S-GW and P-GW form the LTE data plane. User datagrams are encapsulated in GTP-U inside UDP tunnels from the eNode-B -> S-GW -> P-GW, and the P-GW serves as the gateway router connecting the cellular core to the external Internet (including NAT)."
-  },
-  {
-    "id": 155,
-    "section": 8,
-    "topic": "LTE Tunneling (GTP-U)",
-    "question": "Why does 4G LTE extensively encapsulate mobile datagrams in GTP-U (GPRS Tunneling Protocol) over UDP tunnels between the base station, S-GW, and P-GW?",
-    "options": [
-      "To simplify mobility: when a mobile moves to a new base station, only the tunnel endpoint IP at the S-GW needs to change while the mobile's ongoing IP flows remain uninterrupted",
-      "To prevent the mobile device from connecting to HTTPS websites",
-      "Because cellular base stations cannot forward IP packets without TCP",
-      "To convert IPv6 packets into SMTP emails"
-    ],
-    "answer": 0,
-    "explanation": "Tunneling decouples the mobile's permanent/session IP from its physical point of attachment: during handover, the MME simply tells the S-GW to update the tunnel endpoint to the new target base station."
-  },
-  {
-    "id": 156,
-    "section": 8,
-    "topic": "Why Router-Based Mobility Fails",
-    "question": "Why doesn't the Internet handle global user mobility simply by having routers advertise every visiting mobile device's individual permanent IP address in normal BGP/OSPF routing tables?",
-    "options": [
-      "Routers cannot inspect IP addresses of mobile smartphones",
-      "Wireless links cannot carry IP datagrams",
-      "It does not scale to billions of mobile devices constantly moving—routing tables and route update traffic would explode worldwide",
-      "Longest-prefix matching cannot match a `/32` host IP address"
-    ],
-    "answer": 2,
-    "explanation": "While longest-prefix matching could technically route individual `/32` mobile addresses, advertising and updating routes for billions of moving devices globally is completely unscalable—so mobility is handled at the network edge via home/visited networks."
-  },
-  {
-    "id": 157,
-    "section": 8,
-    "topic": "Indirect vs Direct Mobile Routing",
-    "question": "Compare **indirect routing** and **direct routing** for reaching a roaming mobile node in a visited network.",
-    "options": [
-      "Indirect routing sends correspondent traffic through the home network first (transparent to the correspondent, preserves TCP connections, but suffers from triangle routing); direct routing lets the correspondent query the home network and send directly to the visited network (avoids triangle routing, but is non-transparent and more complex when the mobile moves again)",
-      "Indirect routing avoids triangle routing; direct routing always routes packets through the home gateway",
-      "Indirect routing breaks TCP connections on every move; direct routing requires zero changes at the correspondent",
-      "Both approaches require the mobile device to power down while moving"
-    ],
-    "answer": 0,
-    "explanation": "In indirect routing, the correspondent always sends to the mobile's permanent home address and the home gateway tunnels packets to the visited network—keeping mobility transparent to the correspondent at the cost of triangle routing. Direct routing avoids triangle routing by exposing the visited care-of-address to the correspondent, sacrificing transparency."
-  },
-  {
-    "id": 158,
-    "section": 8,
-    "topic": "4G Handover Sequence",
-    "question": "During an intra-network 4G LTE handover from a source base station (BS) to a target BS, what happens after the target BS pre-allocates radio slots and the mobile switches to the target BS?",
-    "options": [
-      "The mobile broadcasts an ARP request to all cell towers worldwide",
-      "The mobile must disconnect from the Internet and re-insert its SIM card",
-      "The correspondent directly reconfigures the source BS's radio channels",
-      "The target BS informs the MME that it is now serving the mobile, the MME instructs the S-GW to switch the data-plane tunnel endpoint to the target BS, and the source BS releases its resources"
-    ],
-    "answer": 3,
-    "explanation": "During handover: source BS requests target BS -> target BS allocates radio slots & ACKs -> source BS tells mobile to switch and briefly forwards in-flight packets to target BS -> target BS notifies MME -> MME switches S-GW's tunnel endpoint to target BS -> source BS releases resources."
-  },
-  {
-    "id": 159,
-    "section": 8,
-    "topic": "Mobile IP Architecture",
-    "question": "In Mobile IP (RFC 5944), what is a 'care-of-address' (COA)?",
-    "options": [
-      "A temporary IP address acquired by a mobile node in a visited (foreign) network and registered with its home network so packets can be tunneled to it",
-      "A special broadcast address used only for DHCP Discover",
-      "The permanent MAC address assigned to a smartphone by its manufacturer",
-      "The IP address of the nearest DNS root server"
-    ],
-    "answer": 0,
-    "explanation": "In Mobile IP, a mobile retains its permanent home IP address while obtaining a temporary care-of-address in the visited network and registering that COA with its home agent."
-  },
-  {
-    "id": 160,
-    "section": 8,
-    "topic": "Wireless Impact on TCP",
-    "question": "Why can standard TCP suffer unnecessary throughput degradation when running over wireless and mobile links?",
-    "options": [
-      "Wireless links disable TCP port numbers",
-      "TCP interprets packet losses caused by wireless bit errors or handover delays as network congestion and unnecessarily cuts its congestion window (`cwnd`)",
-      "TCP automatically switches to UDP whenever SNR drops",
-      "TCP cannot be encapsulated inside 802.11 or LTE frames"
-    ],
-    "answer": 1,
-    "explanation": "Logically TCP runs unchanged over wireless links, but performance suffers because classic TCP assumes packet loss implies router congestion—so bit-error drops or brief handover losses cause TCP to shrink `cwnd` unnecessarily."
-  },
-  {
-    "id": 161,
-    "section": 9,
-    "topic": "Security Properties",
-    "question": "Which pairing accurately defines the four core properties of network security?",
-    "options": [
-      "Confidentiality: MAC filtering; Authentication: ARP caching; Integrity: TTL decrementing; Availability: routing loops",
-      "Confidentiality: only sender and intended receiver understand contents; Authentication: confirming identities; Integrity: detecting unauthorized message alteration; Availability: services remain accessible to legitimate users",
-      "Confidentiality: blocking DoS attacks; Authentication: encrypting bulk files; Integrity: compressing packets; Availability: hiding IP addresses",
-      "Confidentiality: checksum verification; Authentication: DNS resolution; Integrity: NAT translation; Availability: TCP flow control"
-    ],
-    "answer": 1,
-    "explanation": "The four foundational security goals are Confidentiality (encryption keeps data secret), Authentication (verifying who you are talking to), Message Integrity (detecting tampering), and Service Availability (ensuring legitimate access isn't denied)."
-  },
-  {
-    "id": 162,
-    "section": 9,
-    "topic": "One-Way Hash Functions",
-    "question": "What are the two defining security properties of a cryptographic one-way hash function `H`?",
-    "options": [
-      "Fixed 32-bit output and reliance on a shared symmetric secret key",
-      "Reversible decryption with a public key, and output longer than the input",
-      "Random output for the same input each time, and ability to encrypt arbitrary files",
-      "One-way (given `h = H(m)`, infeasible to find `m`) and collision resistance (infeasible to find two distinct inputs `m1 != m2` with `H(m1) = H(m2)`)"
-    ],
-    "answer": 3,
-    "explanation": "Cryptographic hash functions map arbitrary-length inputs to fixed-length digests and must be one-way (preimage resistant) and collision resistant—making them vital for password storage, integrity checks, digital signatures, and blockchains."
-  },
-  {
-    "id": 163,
-    "section": 9,
-    "topic": "MD5 & SHA Status",
-    "question": "Which statement accurately reflects the cryptographic security status of MD5, SHA-1, SHA-2, and SHA-3?",
-    "options": [
-      "MD5 and SHA-1 are both collision-resistant and recommended for new certificates; SHA-2 and SHA-3 are broken",
-      "SHA-2 and SHA-3 are symmetric block ciphers rather than hash functions",
-      "MD5 and SHA-1 have known practical collision attacks (SHA-1 collision demonstrated in 2017), whereas SHA-2 (e.g., SHA-256/SHA-512) and SHA-3 (different construction) remain secure",
-      "MD5's one-way property is completely broken, while SHA-1 has no known weaknesses"
-    ],
-    "answer": 2,
-    "explanation": "MD5's collision resistance is broken (though its one-way property is not broken), and SHA-1 suffered a practical collision attack in 2017. SHA-2 (SHA-256, SHA-512) and SHA-3 (released 2015 with a different sponge construction) have no significant attacks."
-  },
-  {
-    "id": 164,
-    "section": 9,
-    "topic": "One-Time Pad",
-    "question": "In a One-Time Pad encrypting plaintext `M = 0110 1001` with key `K = 1011 0101` via bitwise XOR (`C = K XOR M`), what is the ciphertext `C`, and what is the primary practical drawback of One-Time Pad?",
-    "options": [
-      "`C = 1101 1100`; XOR cannot be reversed during decryption",
-      "`C = 1101 1100`; the key `K` must be as long as the message and can never be reused",
-      "`C = 0010 0001`; the key `K` is fixed at 56 bits",
-      "`C = 1111 1101`; One-Time Pad requires a public-key Certificate Authority"
-    ],
-    "answer": 1,
-    "explanation": "Bitwise XOR of `0110 1001` and `1011 0101` gives `1101 1100`. While theoretically unbreakable when used properly, a One-Time Pad is impractical at scale because the shared key must be at least as long as the plaintext and strictly used only once."
-  },
-  {
-    "id": 165,
-    "section": 9,
-    "topic": "DES vs AES Block Ciphers",
-    "question": "How do DES and AES compare in block size and key size?",
-    "options": [
-      "DES uses a 64-bit block and 56-bit key (replaced by AES in 2001); AES uses a 128-bit block with 128-, 192-, or 256-bit key options",
-      "DES encrypts bit-by-bit without blocks; AES uses variable block sizes up to 64 KB",
-      "DES uses a 128-bit block and 256-bit key; AES uses a 64-bit block and 56-bit key",
-      "Both DES and AES are asymmetric public-key algorithms"
-    ],
-    "answer": 0,
-    "explanation": "DES has a 64-bit block and vulnerable 56-bit key (strengthened somewhat by Triple DES). AES (NIST standard since 2001) uses a 128-bit block with 128-, 192-, or 256-bit keys, making brute force infeasible."
-  },
-  {
-    "id": 166,
-    "section": 9,
-    "topic": "ECB vs CBC Modes",
-    "question": "Why is Electronic Codebook (ECB) mode unsuitable for encrypting files or images, and how does Cipher Block Chaining (CBC) fix this?",
-    "options": [
-      "ECB requires an Initialization Vector (IV), whereas CBC does not",
-      "ECB is slower than RSA; CBC eliminates the need for a secret key",
-      "ECB encrypts each identical plaintext block independently to the exact same ciphertext block (leaking structural patterns); CBC XORs each plaintext block with the previous ciphertext block (and a random IV for block 1) so identical plaintext blocks yield different ciphertexts",
-      "ECB can only encrypt 1 byte at a time; CBC requires no padding"
-    ],
-    "answer": 2,
-    "explanation": "In ECB mode, repeated plaintext blocks produce identical ciphertext blocks—preserving visible patterns (like outlines in an encrypted bitmap). CBC chains each block with the prior ciphertext block and starts with an IV so identical blocks encrypt completely differently."
-  },
-  {
-    "id": 167,
-    "section": 9,
-    "topic": "Block Cipher Padding",
-    "question": "When encrypting a 120-bit message using AES-128 (128-bit block size), why can't we simply pad the last 8 bits with all zeros (`00000000`)?",
-    "options": [
-      "AES cannot mathematically encrypt zero bits",
-      "The receiver would not be able to unambiguously distinguish trailing zero padding bits from genuine trailing zero bits belonging to the original message",
-      "Zero-padding doubles the ciphertext size for every block",
-      "CBC mode forbids messages shorter than 1024 bits"
-    ],
-    "answer": 1,
-    "explanation": "If you pad simply with zeros, a message `M` ending in `0` and `M0` or `M00` become indistinguishable after decryption—so unambiguous padding schemes (e.g., PKCS#7, which encodes the number of pad bytes) are required."
-  },
-  {
-    "id": 168,
-    "section": 9,
-    "topic": "RSA Key Generation Math",
-    "question": "In RSA with small primes `p = 3` and `q = 11`, we choose public exponent `e = 3`. What are the modulus `n`, Euler's totient `(p-1)(q-1)`, and the smallest positive private key `d` satisfying `d * e = 1 mod (p-1)(q-1)`?",
-    "options": [
-      "`n = 33`, `(p-1)(q-1) = 33`, `d = 7`",
-      "`n = 33`, `(p-1)(q-1) = 20`, `d = 7`",
-      "`n = 20`, `(p-1)(q-1) = 33`, `d = 13`",
-      "`n = 33`, `(p-1)(q-1) = 20`, `d = 11`"
-    ],
-    "answer": 1,
-    "explanation": "`n = p * q = 3 * 11 = 33`, and `(p-1)(q-1) = 2 * 10 = 20`. Since `gcd(3, 20) = 1`, `e = 3` is valid. We need `3 * d ≡ 1 (mod 20)`: `3 * 7 = 21 = 20 + 1 ≡ 1 (mod 20)`, so `d = 7`."
-  },
-  {
-    "id": 169,
-    "section": 9,
-    "topic": "RSA Encryption Math",
-    "question": "Using RSA public key `(n = 33, e = 3)` (from `p = 3, q = 11`), what is the ciphertext `C = M^e mod n` when encrypting plaintext message `M = 4`?",
-    "options": [
-      "16",
-      "21",
-      "31",
-      "12"
-    ],
-    "answer": 2,
-    "explanation": "Compute `C = 4^3 mod 33`. First, `4^3 = 64`. Subtracting `33` gives `64 - 33 = 31`, so `C = 31`."
-  },
-  {
-    "id": 170,
-    "section": 9,
-    "topic": "RSA Digital Signatures",
-    "question": "How does Alice create an RSA digital signature `s` for a message `m`, how does Bob verify it, and why is `H(m)` signed instead of raw `m`?",
-    "options": [
-      "Alice computes `s = H(m)^d mod n` using her private key `d`; Bob verifies `s^e mod n == H(m)` using Alice's public key `(n, e)`. Hashing `m` first shrinks long messages and avoids raw `m` vs `m + n` signature ambiguity",
-      "Alice computes `s = m * d`; Bob divides by `e`",
-      "Alice encrypts `m` with AES; Bob decrypts with SHA-256",
-      "Alice computes `s = H(m)^e mod n`; Bob checks `s^d = H(m) mod n`"
-    ],
-    "answer": 0,
-    "explanation": "To sign, Alice applies her **private** key `d` to the message digest: `s = H(m)^d mod n`. Anyone with Alice's **public** key `(n, e)` verifies `s^e ≡ H(m) (mod n)`. Signing the hash `H(m)` is fast for large documents and prevents `m` and `m + n` from sharing the same raw signature."
-  },
-  {
-    "id": 171,
-    "section": 9,
-    "topic": "Hybrid Secure Email",
-    "question": "In a hybrid secure email scheme (combining AES and RSA), how does Alice send a confidential message `m` to Bob?",
-    "options": [
-      "Alice encrypts the entire message `m` directly with Bob's RSA private key `d`",
-      "Alice generates a fresh symmetric AES key `K`, encrypts `m` with AES using `K`, encrypts `K` with Bob's RSA public key `e`, and sends both `AES_K(m)` and `RSA_e(K)` to Bob",
-      "Alice sends `K` in plaintext and hashes `m` with MD5",
-      "Alice encrypts `m` with her own RSA public key so Bob can decrypt it with his public key"
-    ],
-    "answer": 1,
-    "explanation": "Public-key encryption (RSA) is computationally expensive for large payloads, while symmetric encryption (AES) is fast. Hybrid encryption uses AES with a random session key `K` for the message body, and uses Bob's RSA public key `e` only to protect `K`. Bob uses his RSA private key `d` to recover `K`, then AES-decrypts `m`."
-  },
-  {
-    "id": 172,
-    "section": 9,
-    "topic": "Diffie-Hellman Math & Security",
-    "question": "In a Diffie-Hellman key exchange with small public parameters `p = 7` and `g = 3`, an eavesdropper captures Alice's public value `A = g^x mod 7 = 2` and Bob's public value `B = g^y mod 7 = 5`. By solving the discrete logarithm on these small numbers, what is the shared secret key `g^(xy) mod 7`?",
-    "options": [
-      "2",
-      "6",
-      "5",
-      "4"
-    ],
-    "answer": 3,
-    "explanation": "Find `x` such that `3^x ≡ 2 (mod 7)`: `3^2 = 9 = 7 + 2 ≡ 2 (mod 7)`, so `x = 2`. Then compute the shared key directly from Bob's `B = 5`: `B^x mod 7 = 5^2 mod 7 = 25 mod 7 = 25 - 21 = 4`. (Real Diffie-Hellman uses huge primes `p` so finding `x` is infeasible under the Discrete Logarithm Assumption.)"
-  },
-  {
-    "id": 173,
-    "section": 9,
-    "topic": "PKI, MITM & Certificates",
-    "question": "What fundamental vulnerability does a Public Key Infrastructure (PKI) with Certificate Authorities (CAs) and X.509 digital certificates solve?",
-    "options": [
-      "It prevents Man-in-the-Middle (MITM) key substitution by binding an entity's identity (e.g., hostname) to its public key via a trusted CA's digital signature",
-      "It prevents Wi-Fi multipath fading",
-      "It increases the IPv4 address space to 128 bits",
-      "It replaces the need for symmetric encryption inside TLS"
-    ],
-    "answer": 0,
-    "explanation": "Without PKI, an attacker can intercept and substitute their own public key (MITM attack) because Bob cannot verify who actually owns a raw public key. A CA verifies ownership and signs an X.509 certificate binding `(identity, public key)`; browsers verify certificates using pre-installed self-signed Root CA certificates."
-  },
-  {
-    "id": 174,
-    "section": 9,
-    "topic": "TLS Handshake & Keys",
-    "question": "In Transport Layer Security (TLS) running over TCP, which statement accurately describes the handshake and key-derivation flow?",
-    "options": [
-      "TLS operates inside IP routers and hides source/destination IP addresses",
-      "TLS provides confidentiality only, without message integrity or server authentication",
-      "TLS runs before the TCP 3-way handshake and uses RSA to encrypt every data record directly",
-      "After TCP connects, the TLS handshake negotiates cipher/MAC/key-exchange algorithms, verifies the server's X.509 certificate (expiry, CA signature, hostname match), derives pre-master -> master -> session keys via public-key exchange, and switches to symmetric encryption for TLS records"
-    ],
-    "answer": 3,
-    "explanation": "TLS runs over an established TCP connection to provide confidentiality, integrity, and authentication. During the handshake, the client validates the server's certificate and negotiates crypto parameters, then derives pre-master -> master -> symmetric session keys for fast encrypted/authenticated record transfer."
-  },
-  {
-    "id": 175,
-    "section": 9,
-    "topic": "IPsec Modes & Protocols",
-    "question": "How do IPsec's two modes (Transport vs Tunnel) and two protocols (AH vs ESP) differ?",
-    "options": [
-      "Transport mode encapsulates the entire IP header; Tunnel mode leaves payloads unencrypted. AH provides confidentiality, whereas ESP does not",
-      "Tunnel mode works only with UDP; Transport mode works only with ICMP",
-      "Transport mode encrypts/authenticates only the datagram payload; Tunnel mode encapsulates the entire original IP datagram inside a new IP header. AH provides authentication + integrity only (no confidentiality), whereas ESP provides confidentiality, authentication, and integrity",
-      "Both AH and ESP run at the Application layer over TCP port 443"
-    ],
-    "answer": 2,
-    "explanation": "IPsec protects IP datagrams (both user and control traffic). Transport mode protects only the IP payload; Tunnel mode protects the entire original IP datagram and prepends a new outer IP header (used in VPN gateways). ESP adds confidentiality on top of authentication/integrity and is far more widely used than AH."
-  },
-  {
-    "id": 176,
-    "section": 9,
-    "topic": "IPsec SA, SPI & Replay Protection",
-    "question": "In IPsec ESP, what are the roles of the Security Parameter Index (SPI), the Sequence Number field, and the SPD vs SAD databases?",
-    "options": [
-      "SPI stores the TCP port number; Sequence Numbers measure RTT; SPD stores DNS records while SAD stores ARP tables",
-      "SPI identifies the Security Association (SA) in the receiver's SAD; Sequence Numbers thwart packet replay attacks; SPD specifies 'what' policy applies to traffic while SAD stores 'how' (keys/algorithms) for active SAs",
-      "SPI encrypts the payload; Sequence Numbers replace IPv4 TTL; SPD and SAD are identical backups of the routing table",
-      "SPI is a symmetric AES key sent in plaintext; Sequence Numbers prevent SYN floods; SPD is used only by firewalls"
-    ],
-    "answer": 1,
-    "explanation": "IPsec is connection-oriented via directional Security Associations (SAs) established manually or via IKE (using PSK or PKI). The SPD decides *what* policy to apply, the SAD stores *how* (keys, ciphers, SPI), the SPI lets the receiver look up the SA, and incrementing sequence numbers reject replayed packets."
-  },
-  {
-    "id": 177,
-    "section": 9,
-    "topic": "Stateless Packet-Filtering Firewalls",
-    "question": "An administrator configures a stateless packet-filtering firewall to **drop all incoming TCP segments with `ACK = 0`** (`! --tcp-flags ACK ACK -j DROP`). What is the practical effect of this rule?",
-    "options": [
-      "It prevents external hosts from initiating new TCP connections into the internal network (blocking inbound SYNs, which have `ACK = 0`), while still allowing internal hosts to initiate outbound TCP connections and receive replies (which have `ACK = 1`)",
-      "It inspects HTTP payload strings for malware signatures",
-      "It blocks all traffic in both directions, including internal users browsing the web",
-      "It allows incoming Telnet connections on port 23 but blocks outgoing HTTP"
-    ],
-    "answer": 0,
-    "explanation": "The first packet of a TCP handshake is a SYN with `ACK = 0`, whereas the server's SYN-ACK and all subsequent segments carry `ACK = 1`. Dropping inbound `ACK = 0` packets stops outsiders from starting new inbound TCP sessions while letting internal clients connect out and receive replies."
-  },
-  {
-    "id": 178,
-    "section": 9,
-    "topic": "Firewall ACL Evaluation",
-    "question": "How does a stateless firewall evaluate an Access Control List (ACL) table containing multiple `(action, condition)` rules ending in a `deny all` rule?",
-    "options": [
-      "It evaluates rules strictly from top to bottom and applies the action of the first matching rule (falling through to `deny all` if none match)",
-      "It evaluates only the bottom rule unless the packet is UDP",
-      "It merges all matching rules by taking the union of their port numbers",
-      "It evaluates rules in random order until a `deny` rule matches"
-    ],
-    "answer": 0,
-    "explanation": "Firewall ACLs are processed sequentially from top to bottom; the first rule whose header conditions (src/dst IP, protocol, ports, TCP flags) match the packet dictates whether it is allowed or dropped, with a catch-all `deny all` at the bottom."
-  },
-  {
-    "id": 179,
-    "section": 9,
-    "topic": "Stateful Firewall Connection Tracking",
-    "question": "In a stateful firewall using connection tracking, what do the four connection states `NEW`, `ESTABLISHED`, `RELATED`, and `INVALID` represent?",
-    "options": [
-      "`NEW`: expired certificate; `ESTABLISHED`: Root CA; `RELATED`: IPsec AH; `INVALID`: AES padding",
-      "`NEW`: starting flow seen in one direction only; `ESTABLISHED`: active two-way communication; `RELATED`: a secondary flow linked to an existing connection (e.g., FTP data tied to FTP control); `INVALID`: packet not conforming to expected connection behavior",
-      "`NEW`: first hop; `ESTABLISHED`: final hop; `RELATED`: multicast; `INVALID`: TTL > 64",
-      "`NEW`: DNS query; `ESTABLISHED`: ARP reply; `RELATED`: ICMP ping; `INVALID`: any UDP packet"
-    ],
-    "answer": 1,
-    "explanation": "Unlike stateless filters, stateful firewalls track ongoing flows (IPs, ports, sequence numbers) and tag packets as `NEW` (one-way start), `ESTABLISHED` (two-way traffic seen), `RELATED` (associated secondary stream like FTP data), or `INVALID` (anomalous/unexpected packet)."
-  },
-  {
-    "id": 180,
     "section": 9,
     "topic": "Intrusion Detection Systems (IDS)",
-    "question": "What capabilities distinguish an Intrusion Detection System (IDS) from a traditional packet-filtering firewall?",
+    "question": "What capabilities distinguish an Intrusion Detection System (IDS) from a standard packet-filtering firewall?",
     "options": [
-      "An IDS functions solely as a DHCP server inside the DMZ",
-      "An IDS replaces TLS encryption by hashing every packet with MD5",
-      "An IDS performs deep packet inspection (scanning packet payloads against known attack/malware signatures) and correlates patterns across multiple packets and sessions (such as port scans, network mapping, and DoS attacks)",
-      "An IDS operates exclusively on Layer-2 MAC addresses and cannot read IP headers"
+      "Signing X.509 digital certificates for web servers inside the DMZ",
+      "Filtering strictly on IP addresses and TCP/UDP port numbers in an ACL",
+      "Deep packet inspection of payloads and cross-session attack correlation",
+      "Translating private `10.0.0.0/8` LAN addresses into a single WAN IP"
     ],
     "answer": 2,
-    "explanation": "Packet filters inspect only TCP/IP headers without cross-session correlation. An IDS goes deeper—performing deep packet inspection on application payloads to spot attack strings and correlating multi-session behaviors like port scanning, network mapping, and DoS floods (often deployed with multiple sensors around the DMZ and internal network)."
+    "explanation": "Packet filters inspect only TCP/IP headers per packet. An IDS performs deep packet inspection (matching payloads against malware/attack strings) and correlates activity across multiple sessions to detect port scans, network mapping, and DoS attacks."
   }
 ];

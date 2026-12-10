@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'cn_final_practice_state_v1';
-  const EXAM_DURATION_SEC = 3 * 3600 + 45 * 60; // 3h 45m
+  const STORAGE_KEY = 'cn_final_practice_state_v2';
+  const EXAM_DURATION_SEC = 2 * 3600 + 15 * 60; // 2h 15m
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
   const SECTIONS = window.EXAM_SECTIONS || [];
