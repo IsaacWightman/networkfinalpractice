@@ -164,29 +164,29 @@ window.EXAM_QUESTIONS = [
     "id": 9,
     "section": 1,
     "topic": "Multi-Hop Delay Calculation",
-    "question": "A 1,200-byte packet is sent from Host A to Host B across 3 links connected by 2 packet switches. Each link is 2,000 km long with propagation speed 2 x 10^8 m/s and transmission rate 4 Mbps. Each switch incurs 2 ms of nodal processing delay, and queueing delay is zero. What is the total end-to-end delay?",
+    "question": "A 1,000-byte packet is sent from Host A to Host B across 3 links connected by 2 packet switches. Each link is 2,000 km long with propagation speed 2 x 10^8 m/s and transmission rate 8 Mbps. Each switch incurs 2 ms of nodal processing delay, and queueing delay is zero. What is the total end-to-end delay?",
     "options": [
-      "37.2 ms",
-      "43.2 ms",
-      "41.2 ms",
-      "14.4 ms"
+      "33 ms",
+      "39 ms",
+      "37 ms",
+      "15 ms"
     ],
     "answer": 2,
-    "explanation": "Convert L = 1,200 bytes = 9,600 bits. Per-link transmission delay = 9,600 / (4 x 10^6) = 0.0024 s = 2.4 ms. Per-link propagation delay = (2 x 10^6 m) / (2 x 10^8 m/s) = 0.01 s = 10 ms. Across 3 links and 2 switches: total = 3(2.4) + 3(10) + 2(2) = 7.2 + 30 + 4 = 41.2 ms."
+    "explanation": "Convert L = 1,000 bytes = 8,000 bits. Per-link transmission delay = 8,000 / 8,000,000 = 1 ms. Per-link propagation delay = (2 x 10^6 m) / (2 x 10^8 m/s) = 0.01 s = 10 ms. Across 3 links and 2 switches: total = 3(1 ms) + 3(10 ms) + 2(2 ms) = 3 + 30 + 4 = 37 ms."
   },
   {
     "id": 10,
     "section": 1,
     "topic": "Caravan Analogy",
-    "question": "In the highway caravan analogy for packet delay, 12 cars pass through a toll booth that takes 15 seconds per car and then travel 150 km at 100 km/hr to the next toll booth. How long until the entire caravan is lined up before the second toll booth?",
+    "question": "In the highway caravan analogy for packet delay, 6 cars pass through a toll booth that takes 10 seconds per car and then travel 50 km at 100 km/hr to the next toll booth. How long until the entire caravan is lined up before the second toll booth?",
     "options": [
-      "93 minutes",
-      "105 minutes",
-      "120 minutes",
-      "90 minutes"
+      "31 minutes",
+      "36 minutes",
+      "61 minutes",
+      "30 minutes"
     ],
     "answer": 0,
-    "explanation": "Time to push all 12 cars through the first toll booth (transmission delay) = 12 * 15 s = 180 s = 3 minutes. Time for the last car to travel 150 km at 100 km/hr (propagation delay) = 1.5 hours = 90 minutes. Total time = 3 + 90 = 93 minutes."
+    "explanation": "Time to push all 6 cars through the first toll booth (transmission delay) = 6 * 10 s = 60 s = 1 minute. Time for the last car to travel 50 km at 100 km/hr (propagation delay) = 0.5 hours = 30 minutes. Total time = 1 + 30 = 31 minutes."
   },
   {
     "id": 11,
@@ -670,15 +670,15 @@ window.EXAM_QUESTIONS = [
     "id": 45,
     "section": 3,
     "topic": "File Distribution Math",
-    "question": "A server with upload rate u_s = 40 Mbps distributes a file of size F = 12 Gbits (12,000 Mbits) to N = 100 peers. Each peer has download rate d_i = 10 Mbps and upload rate u_i = 2 Mbps. What is the minimum distribution time using Client-Server versus P2P?",
+    "question": "A server with upload rate u_s = 10 Mbps distributes a file of size F = 100 Mbits to N = 10 peers. Each peer has download rate d_i = 5 Mbps and upload rate u_i = 1 Mbps. What is the minimum distribution time using Client-Server versus P2P?",
     "options": [
-      "Client-Server: 30,000 s; P2P: 1,200 s",
-      "Client-Server: 5,000 s; P2P: 5,000 s",
-      "Client-Server: 1,200 s; P2P: 300 s",
-      "Client-Server: 30,000 s; P2P: 5,000 s"
+      "Client-Server: 100 s; P2P: 20 s",
+      "Client-Server: 50 s; P2P: 25 s",
+      "Client-Server: 20 s; P2P: 10 s",
+      "Client-Server: 100 s; P2P: 50 s"
     ],
     "answer": 3,
-    "explanation": "Client-Server: D_cs = max(N*F/u_s, F/d_min) = max(100*12000/40, 12000/10) = max(30,000, 1,200) = 30,000 s. P2P: D_p2p = max(F/u_s, F/d_min, N*F/(u_s + sum(u_i))) = max(300, 1,200, 1,200,000 / (40 + 200)) = max(300, 1,200, 5,000) = 5,000 s."
+    "explanation": "Client-Server: D_cs = max(N*F/u_s, F/d_min) = max(10*100/10, 100/5) = max(100, 20) = 100 s. P2P: D_p2p = max(F/u_s, F/d_min, N*F/(u_s + sum(u_i))) = max(10, 20, 1000 / (10 + 10)) = max(10, 20, 50) = 50 s."
   },
   {
     "id": 46,
@@ -1062,15 +1062,15 @@ window.EXAM_QUESTIONS = [
     "id": 73,
     "section": 4,
     "topic": "TCP RTT Estimation",
-    "question": "A TCP connection currently has `EstimatedRTT = 100 ms` and `DevRTT = 10 ms`. A new measurement gives `SampleRTT = 140 ms`. Using standard parameters `alpha = 0.125` and `beta = 0.25`, what are the updated `EstimatedRTT`, `DevRTT`, and `TimeoutInterval`?",
+    "question": "A TCP connection currently has `EstimatedRTT = 40 ms` and `DevRTT = 4 ms`. A new measurement gives `SampleRTT = 72 ms`. Using standard parameters `alpha = 0.125` (1/8) and `beta = 0.25` (1/4), what are the updated `EstimatedRTT`, `DevRTT`, and `TimeoutInterval`?",
     "options": [
-      "EstimatedRTT = 105 ms, DevRTT = 16.25 ms, TimeoutInterval = 170 ms",
-      "EstimatedRTT = 120 ms, DevRTT = 15 ms, TimeoutInterval = 180 ms",
-      "EstimatedRTT = 105 ms, DevRTT = 17.5 ms, TimeoutInterval = 175 ms",
-      "EstimatedRTT = 110 ms, DevRTT = 15 ms, TimeoutInterval = 170 ms"
+      "EstimatedRTT = 44 ms, DevRTT = 10 ms, TimeoutInterval = 84 ms",
+      "EstimatedRTT = 56 ms, DevRTT = 8 ms, TimeoutInterval = 88 ms",
+      "EstimatedRTT = 44 ms, DevRTT = 11 ms, TimeoutInterval = 88 ms",
+      "EstimatedRTT = 48 ms, DevRTT = 10 ms, TimeoutInterval = 88 ms"
     ],
     "answer": 0,
-    "explanation": "`EstimatedRTT = 0.875(100) + 0.125(140) = 87.5 + 17.5 = 105 ms`. Next, `DevRTT = 0.75(10) + 0.25|140 - 105| = 7.5 + 0.25(35) = 7.5 + 8.75 = 16.25 ms`. Finally, `TimeoutInterval = EstimatedRTT + 4 * DevRTT = 105 + 4(16.25) = 105 + 65 = 170 ms`."
+    "explanation": "`EstimatedRTT = 40 + (1/8)(72 - 40) = 40 + 32/8 = 44 ms`. Next, `|SampleRTT - EstimatedRTT| = |72 - 44| = 28 ms`, so `DevRTT = (3/4)(4) + (1/4)(28) = 3 + 7 = 10 ms`. Finally, `TimeoutInterval = EstimatedRTT + 4 * DevRTT = 44 + 4(10) = 84 ms`."
   },
   {
     "id": 74,
@@ -1385,15 +1385,15 @@ window.EXAM_QUESTIONS = [
     "id": 96,
     "section": 5,
     "topic": "IPv4 Fragmentation Math",
-    "question": "A 3,600-byte IPv4 datagram (20-byte IP header + 3,580-byte payload) must traverse a link with MTU = 1,500 bytes (allowing up to 1,480 bytes of payload per fragment). What are the Total Length, Fragment Offset (in 8-byte units), and More Fragments (MF) flag of the **third and final** fragment?",
+    "question": "A 1,000-byte IPv4 datagram (20-byte IP header + 980-byte payload) must traverse a link with MTU = 500 bytes (allowing up to 480 bytes of payload per fragment). What are the Total Length, Fragment Offset (in 8-byte units), and More Fragments (MF) flag of the **third and final** fragment?",
     "options": [
-      "Total Length = 620 bytes, Offset = 370, MF = 0",
-      "Total Length = 660 bytes, Offset = 185, MF = 0",
-      "Total Length = 640 bytes, Offset = 370, MF = 0",
-      "Total Length = 640 bytes, Offset = 2960, MF = 1"
+      "Total Length = 20 bytes, Offset = 120, MF = 0",
+      "Total Length = 60 bytes, Offset = 60, MF = 0",
+      "Total Length = 40 bytes, Offset = 120, MF = 0",
+      "Total Length = 40 bytes, Offset = 960, MF = 1"
     ],
     "answer": 2,
-    "explanation": "Fragments 1 and 2 each carry `1,480` payload bytes (`2,960` bytes total). Fragment 3 carries the remaining `3,580 - 2,960 = 620` payload bytes plus its own 20-byte IP header -> `Total Length = 640 bytes`. Its offset in 8-byte units is `2,960 / 8 = 370`, and because it is the last fragment, `MF = 0`."
+    "explanation": "Fragments 1 and 2 each carry `480` payload bytes (`480 + 480 = 960` bytes total). Fragment 3 carries the remaining `980 - 960 = 20` payload bytes plus its own 20-byte IP header -> `Total Length = 40 bytes`. Its offset in 8-byte units is `960 / 8 = 120`, and because it is the last fragment, `MF = 0`."
   },
   {
     "id": 97,
@@ -2394,29 +2394,29 @@ window.EXAM_QUESTIONS = [
     "id": 168,
     "section": 9,
     "topic": "RSA Key Generation Math",
-    "question": "In RSA with primes `p = 7` and `q = 11`, we choose public exponent `e = 7`. What are the modulus `n`, Euler's totient `(p-1)(q-1)`, and the private key `d` satisfying `d * e = 1 mod (p-1)(q-1)` (with `0 < d < 60`)?",
+    "question": "In RSA with small primes `p = 3` and `q = 11`, we choose public exponent `e = 3`. What are the modulus `n`, Euler's totient `(p-1)(q-1)`, and the smallest positive private key `d` satisfying `d * e = 1 mod (p-1)(q-1)`?",
     "options": [
-      "`n = 77`, `(p-1)(q-1) = 77`, `d = 11`",
-      "`n = 77`, `(p-1)(q-1) = 60`, `d = 43`",
-      "`n = 60`, `(p-1)(q-1) = 77`, `d = 43`",
-      "`n = 77`, `(p-1)(q-1) = 60`, `d = 17`"
+      "`n = 33`, `(p-1)(q-1) = 33`, `d = 7`",
+      "`n = 33`, `(p-1)(q-1) = 20`, `d = 7`",
+      "`n = 20`, `(p-1)(q-1) = 33`, `d = 13`",
+      "`n = 33`, `(p-1)(q-1) = 20`, `d = 11`"
     ],
     "answer": 1,
-    "explanation": "`n = p * q = 7 * 11 = 77`, and `(p-1)(q-1) = 6 * 10 = 60`. Since `gcd(7, 60) = 1`, `e = 7` is valid. Testing multiples of 60 plus 1: `5 * 60 + 1 = 301`, and `301 / 7 = 43`, so `7 * 43 = 301 ≡ 1 (mod 60)`, giving `d = 43`."
+    "explanation": "`n = p * q = 3 * 11 = 33`, and `(p-1)(q-1) = 2 * 10 = 20`. Since `gcd(3, 20) = 1`, `e = 3` is valid. We need `3 * d ≡ 1 (mod 20)`: `3 * 7 = 21 = 20 + 1 ≡ 1 (mod 20)`, so `d = 7`."
   },
   {
     "id": 169,
     "section": 9,
     "topic": "RSA Encryption Math",
-    "question": "Using RSA public key `(n = 65, e = 5)` (from `p = 5, q = 13`), what is the ciphertext `C = M^e mod n` when encrypting plaintext message `M = 4`?",
+    "question": "Using RSA public key `(n = 33, e = 3)` (from `p = 3, q = 11`), what is the ciphertext `C = M^e mod n` when encrypting plaintext message `M = 4`?",
     "options": [
-      "29",
-      "61",
-      "49",
-      "16"
+      "16",
+      "21",
+      "31",
+      "12"
     ],
     "answer": 2,
-    "explanation": "Compute `C = 4^5 mod 65`. First, `4^3 = 64 ≡ -1 (mod 65)`. Then `4^5 = 4^3 * 4^2 ≡ (-1) * 16 = -16 ≡ 65 - 16 = 49 (mod 65)`. (Equivalently, `4^5 = 1024 = 15 * 65 + 49`.)"
+    "explanation": "Compute `C = 4^3 mod 33`. First, `4^3 = 64`. Subtracting `33` gives `64 - 33 = 31`, so `C = 31`."
   },
   {
     "id": 170,
@@ -2450,15 +2450,15 @@ window.EXAM_QUESTIONS = [
     "id": 172,
     "section": 9,
     "topic": "Diffie-Hellman Math & Security",
-    "question": "In a Diffie-Hellman key exchange with small public parameters `p = 11` and `g = 2`, an eavesdropper captures Alice's public value `A = g^x mod 11 = 9` and Bob's public value `B = g^y mod 11 = 8`. By solving the discrete logarithm on these small numbers, what is the shared secret key `g^(xy) mod 11`?",
+    "question": "In a Diffie-Hellman key exchange with small public parameters `p = 7` and `g = 3`, an eavesdropper captures Alice's public value `A = g^x mod 7 = 2` and Bob's public value `B = g^y mod 7 = 5`. By solving the discrete logarithm on these small numbers, what is the shared secret key `g^(xy) mod 7`?",
     "options": [
       "2",
-      "7",
       "6",
-      "3"
+      "5",
+      "4"
     ],
     "answer": 3,
-    "explanation": "Find `y` such that `2^y ≡ 8 (mod 11)`: `2^3 = 8`, so `y = 3` (and similarly `2^6 = 64 ≡ 9 mod 11`, so `x = 6`). The shared key is `A^y mod 11 = 9^3 mod 11 = 729 mod 11 = 3` (or `(-2)^3 = -8 ≡ 3 mod 11`). Real Diffie-Hellman uses huge primes `p` so finding `x` or `y` is infeasible under the Discrete Logarithm Assumption."
+    "explanation": "Find `x` such that `3^x ≡ 2 (mod 7)`: `3^2 = 9 = 7 + 2 ≡ 2 (mod 7)`, so `x = 2`. Then compute the shared key directly from Bob's `B = 5`: `B^x mod 7 = 5^2 mod 7 = 25 mod 7 = 25 - 21 = 4`. (Real Diffie-Hellman uses huge primes `p` so finding `x` is infeasible under the Discrete Logarithm Assumption.)"
   },
   {
     "id": 173,
