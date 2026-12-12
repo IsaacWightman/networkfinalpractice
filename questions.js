@@ -1,5 +1,14 @@
 // Computer Networks Final Practice Question Bank
-window.EXAM_SECTIONS = [
+window.QUIZ_CATALOG = window.QUIZ_CATALOG || [];
+window.QUIZ_CATALOG.push({
+  id: 'networks',
+  badge: 'COMPUTER NETWORKS',
+  title: 'FINAL PRACTICE',
+  tagline: 'Instant feedback. Master every layer.',
+  description: '108 focused multiple-choice questions spanning protocol design, HTTP & DNS, P2P & sockets, TCP/UDP, IPv4/IPv6, routing algorithms, Ethernet LANs, wireless & 4G mobility, and network security.',
+  ribbon: 'APPLICATION · TRANSPORT · NETWORK · LINK · WIRELESS · SECURITY',
+  examDurationSec: 2 * 3600 + 15 * 60,
+  sections: [
   {
     "id": 1,
     "name": "Network Fundamentals & Delay",
@@ -45,9 +54,8 @@ window.EXAM_SECTIONS = [
     "name": "Network Security & Cryptography",
     "short": "Security & Crypto"
   }
-];
-
-window.EXAM_QUESTIONS = [
+],
+  questions: [
   {
     "id": 1,
     "section": 1,
@@ -1560,4 +1568,5 @@ window.EXAM_QUESTIONS = [
     "answer": 2,
     "explanation": "Packet filters inspect only TCP/IP headers per packet. An IDS performs deep packet inspection (matching payloads against malware/attack strings) and correlates activity across multiple sessions to detect port scans, network mapping, and DoS attacks."
   }
-];
+]
+});

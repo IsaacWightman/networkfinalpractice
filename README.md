@@ -1,3 +1,7 @@
-# Computer Networks Final Practice
+# Exam Practice Hub
 
-Interactive 108-question Computer Networks practice simulator featuring instant per-question feedback with detailed explanations, section-by-section diagnostics, question flagging, keyboard shortcuts, and an optional timed exam mode.
+Interactive multi-exam practice hub with a quick quiz switcher menu, instant per-question feedback, section diagnostics, question flagging, and optional timed exam simulation.
+
+### Included Practice Quizzes
+- **Computer Networks — Final Practice** (108 MCQs across 9 sections)
+- **Astronomy & Planetary Science — Solar System Practice** (108 questions across 4 units: single-choice, multi-select, fill-in-the-blank, and matching/ordering)
