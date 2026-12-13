@@ -516,8 +516,9 @@
     const isChecked = isPractice && Boolean(state.checked[qId]);
     const isFlagged = Boolean(state.flagged[qId]);
 
-    $('q-section-label').textContent = sec ? sec.name : `Section ${q.section}`;
-    $('q-topic-label').textContent = q.topic;
+    const hideHint = Boolean(activeQuiz.hideSectionHint) && !isChecked;
+    $('q-section-label').textContent = hideHint ? activeQuiz.badge : (sec ? sec.name : `Section ${q.section}`);
+    $('q-topic-label').textContent = hideHint ? 'Mixed Practice' : q.topic;
 
     const typeBadge = $('q-type-badge');
     if (qType === 'multi') {

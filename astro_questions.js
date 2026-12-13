@@ -11,12 +11,12 @@ window.QUIZ_CATALOG.push({
   "sections": [
     {
       "id": 1,
-      "name": "Terrestrial Planets (Mercury, Venus & Mars)",
+      "name": "Terrestrial Planets",
       "short": "Terrestrial"
     },
     {
       "id": 2,
-      "name": "Giant Planets (Jupiter, Saturn, Uranus & Neptune)",
+      "name": "Giant Planets",
       "short": "Giant Planets"
     },
     {
@@ -33,6 +33,42 @@ window.QUIZ_CATALOG.push({
   "questions": [
     {
       "id": 1,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Multiple small, twisting channels on Mars found in the highlands near the equator are called the __________; larger channels that indicated flooding, are called the __________.",
+      "options": [
+        "Inflowing channels, running channels",
+        "Runoff channels, outflow channels",
+        "Inflow channels, runoff channels",
+        "Running channels, inflow channels",
+        "Outflow channels, runoff channels"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: Runoff channels, outflow channels"
+    },
+    {
+      "id": 2,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "multi",
+      "question": "Which jovian planets have magnetic fields that are not aligned with their axis of rotation?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Earth",
+        "Jupiter"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "All correct answers: Uranus | Neptune | Jupiter"
+    },
+    {
+      "id": 3,
       "section": 1,
       "topic": "Terrestrial",
       "type": "multi",
@@ -52,81 +88,23 @@ window.QUIZ_CATALOG.push({
       "explanation": "All correct answers: Planets with faster rotation will have more broadening in its frequencies than planets with slow rotations | Both redshift and blueshift occurs for rotating planets | The degree of broadening provides the exact measurement of the rotation rate of a planet"
     },
     {
-      "id": 2,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "Mercury",
-      "options": [
-        "Rotates 3x for each 2 orbits around the Sun",
-        "Rotates 2x for one orbit around the Sun",
-        "Rotates 1x for one orbit around the Sun",
-        "Rotates 1x for two orbits around the Sun",
-        "Rotates 2x for each 3 orbits around the Sun"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: Rotates 3x for each 2 orbits around the Sun"
-    },
-    {
-      "id": 3,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "Our moon is most similar to which terrestrial planet?",
-      "options": [
-        "Mercury",
-        "Pluto",
-        "Venus",
-        "Earth",
-        "Mars"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: Mercury"
-    },
-    {
       "id": 4,
-      "section": 1,
-      "topic": "Terrestrial",
+      "section": 2,
+      "topic": "Giant Planets",
       "type": "single",
-      "question": "Scarps on Mercury are evidences of the presence of plate tectonics.",
+      "question": "Which of the following is a possibility for Uranus's extreme tilt angle?",
       "options": [
-        "True",
-        "False"
+        "All of these answers",
+        "The immense gravitational pull of its moons",
+        "The extremely long orbit around the Sun",
+        "The great distance from the Sun and thus the lack of sunlight",
+        "Collision with another planet during the formation of the solar system"
       ],
-      "answer": 1,
-      "explanation": "Correct answer: False."
+      "answer": 4,
+      "explanation": "Correct answer: Collision with another planet during the formation of the solar system"
     },
     {
       "id": 5,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "Which planet shows the widest range of surface temperatures.",
-      "options": [
-        "The Moon",
-        "Mars",
-        "Earth",
-        "Venus",
-        "Mercury"
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: Mercury"
-    },
-    {
-      "id": 6,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "Astronomers hypothesized that both Venus and Mars once had liquid water.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: True."
-    },
-    {
-      "id": 7,
       "section": 1,
       "topic": "Terrestrial",
       "type": "single",
@@ -143,67 +121,99 @@ window.QUIZ_CATALOG.push({
       "explanation": "Correct answer: Runaway refrigerator effect, Runaway greenhouse effect"
     },
     {
+      "id": 6,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The breakup hypothesis suggests",
+      "options": [
+        "trans-neptunian planets were once part of a larger planet",
+        "that rings are the remains of a shattered moon",
+        "the Kuiper Belt is the shattered remains of a planet",
+        "none of these",
+        "Pluto was once a moon of Saturn in the early solar system"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: that rings are the remains of a shattered moon"
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "The poles of Uranus have alternating _______ years of light and darkness.",
+      "options": [
+        "165",
+        "11",
+        "21",
+        "84",
+        "42"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: 42"
+    },
+    {
       "id": 8,
       "section": 1,
       "topic": "Terrestrial",
       "type": "single",
-      "question": "Martian air.....",
+      "question": "What is the main cause of Venus' temperature being above 700K?",
       "options": [
-        "Has the same chemical proportions as Earth, but is much thinner",
-        "Has the same chemical proportions and amount as Earth",
-        "Has the same chemical proportions and amount as Venus",
-        "Has the same chemical proportions as Venus, but is much thinner"
+        "Greenhouse effect - having a large amount of CO2 acting as a blanket blocking infrared/heat's escape back into space",
+        "Venus is located very close to the Sun",
+        "None of the answers",
+        "The core of Venus produces as much heat as the Sun"
       ],
-      "answer": 3,
-      "explanation": "Correct answer: Has the same chemical proportions as Venus, but is much thinner"
+      "answer": 0,
+      "explanation": "Correct answer: Greenhouse effect - having a large amount of CO2 acting as a blanket blocking infrared/heat's escape back into space"
     },
     {
       "id": 9,
-      "section": 1,
-      "topic": "Terrestrial",
+      "section": 4,
+      "topic": "The Sun",
       "type": "single",
-      "question": "Multiple small, twisting channels on Mars found in the highlands near the equator are called the __________; larger channels that indicated flooding, are called the __________.",
+      "question": "About 1.3 ______ Earths could fit inside the Sun.",
       "options": [
-        "Inflowing channels, running channels",
-        "Runoff channels, outflow channels",
-        "Inflow channels, runoff channels",
-        "Running channels, inflow channels",
-        "Outflow channels, runoff channels"
+        "thousand",
+        "billion",
+        "hundred",
+        "trillion",
+        "million"
       ],
-      "answer": 1,
-      "explanation": "Correct answer: Runoff channels, outflow channels"
+      "answer": 4,
+      "explanation": "Correct answer: million"
     },
     {
       "id": 10,
-      "section": 1,
-      "topic": "Terrestrial",
+      "section": 3,
+      "topic": "Moons & Rings",
       "type": "single",
-      "question": "The northern permanent polar cap on Mars in the summer is composed of:",
+      "question": "The largest moon, which is even larger than Mercury, is",
       "options": [
-        "Nitrogen",
-        "Argon",
-        "Carbon monoxide",
-        "Carbon dioxide",
-        "Water ice"
+        "Io",
+        "Our moon",
+        "Ganymede",
+        "Callisto",
+        "Titan"
       ],
-      "answer": 4,
-      "explanation": "Correct answer: Water ice"
+      "answer": 2,
+      "explanation": "Correct answer: Ganymede"
     },
     {
       "id": 11,
-      "section": 1,
-      "topic": "Terrestrial",
+      "section": 2,
+      "topic": "Giant Planets",
       "type": "single",
-      "question": "The rotational period of ___________ is 243 days, and it takes 225 Earth days to orbit the Sun.",
+      "question": "The highest wind speeds near the equator of Neptune can reach ______ kilometers per hour.",
       "options": [
-        "Saturn",
-        "Jupiter",
-        "Mars",
-        "Venus",
-        "Mercury"
+        "300",
+        "1000",
+        "2100",
+        "1500",
+        "500"
       ],
-      "answer": 3,
-      "explanation": "Correct answer: Venus"
+      "answer": 2,
+      "explanation": "Correct answer: 2100"
     },
     {
       "id": 12,
@@ -225,736 +235,22 @@ window.QUIZ_CATALOG.push({
     },
     {
       "id": 13,
-      "section": 1,
-      "topic": "Terrestrial",
+      "section": 4,
+      "topic": "The Sun",
       "type": "single",
-      "question": "The two large continents of Venus are named ____________, and ____________.",
+      "question": "How was it discovered that the Sun's atmosphere has a temperature of more than a million degrees?",
       "options": [
-        "Persephone and Athena",
-        "Maxwell and Dione",
-        "Ishtar and Aphrodite",
-        "Eris and Freyja",
-        "Lakshmi and Artemis"
+        "Scientists were able to use supercomputers to run simulations of the Sun. It was found that for in order for the results of the simulation to match up with experimental findings, it would mean that the Sun's temperature would have to be in the millions.",
+        "Scientists detected absorption lines that corresponded to an iron ion that had acquired thirteen extra electrons, which would require such temperatures in order to occur.",
+        "Scientists discovered that fusion takes place in the Sun's core and such high temperatures are always associated with fusion.",
+        "Scientists discovered that fission takes place in the Sun's core and such high temperatures are always associated with fission.",
+        "Scientists detected emission lines that corresponded to an iron ion that was missing thirteen electrons, which would require such temperatures in order to occur."
       ],
-      "answer": 2,
-      "explanation": "Correct answer: Ishtar and Aphrodite"
+      "answer": 4,
+      "explanation": "Correct answer: Scientists detected emission lines that corresponded to an iron ion that was missing thirteen electrons, which would require such temperatures in order to occur."
     },
     {
       "id": 14,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "What is the main cause of Venus' temperature being above 700K?",
-      "options": [
-        "Greenhouse effect - having a large amount of CO2 acting as a blanket blocking infrared/heat's escape back into space",
-        "Venus is located very close to the Sun",
-        "None of the answers",
-        "The core of Venus produces as much heat as the Sun"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: Greenhouse effect - having a large amount of CO2 acting as a blanket blocking infrared/heat's escape back into space"
-    },
-    {
-      "id": 15,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "Which of the following points is true about Venus?",
-      "options": [
-        "Unlike other planets in the solar system, Venus spins backwards (east to west)",
-        "Venus cannot be imaged with radar observations",
-        "Venus takes 225 Earth days to spin on its axis",
-        "Venus has a sidereal day of 24 hours 37 minutes 23 seconds",
-        "20 Earth hours is one day on Venus"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: Unlike other planets in the solar system, Venus spins backwards (east to west)"
-    },
-    {
-      "id": 16,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "Why is Mars red?",
-      "options": [
-        "Due to Red-shifting as Mars is moving away from the Earth",
-        "Presence of iron oxides in its soil",
-        "The surface of Mars is dominated by copper",
-        "It was painted that colour by astronauts who visited Mars",
-        "The atmosphere of Mars absorbs most of the Sun's rays in the violet part of the spectrum",
-        "Imaging systems capture images of Mars that have been altered with a red filter"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: Presence of iron oxides in its soil"
-    },
-    {
-      "id": 17,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "Why is liquid water not stable on Mars?",
-      "options": [
-        "All of the answers",
-        "Due to the thick atmosphere of carbon dioxide, the greenhouse effects heats up the liquid water to water vapor",
-        "Two of the answers",
-        "The low temperatures and pressure causes sublimation/deposition of water (lack of liquid form)",
-        "Mars does not have clouds of water ice, unlike Earth"
-      ],
-      "answer": 3,
-      "explanation": "Correct answer: The low temperatures and pressure causes sublimation/deposition of water (lack of liquid form)"
-    },
-    {
-      "id": 18,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "_________ change with the seasons on Mars and have dark streaks on steep slopes that start at high elevations on craters.",
-      "options": [
-        "Runoff channels",
-        "Gullies",
-        "Polar ice caps",
-        "Aquifers",
-        "Canals"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: Gullies"
-    },
-    {
-      "id": 19,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "What is the main reason why planets and larger moons are almost spherical?",
-      "options": [
-        "Frictional force",
-        "Nuclear fusion",
-        "Gravitational force",
-        "Magnetic force",
-        "Molecular force"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: Gravitational force"
-    },
-    {
-      "id": 20,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "multi",
-      "question": "Which of the following statements about Mercury are believed to be true?",
-      "options": [
-        "It doesn't have an atmosphere",
-        "There is water ice in craters near the poles",
-        "It has a strong magnetic field",
-        "It has a weak magnetic field",
-        "A large impact may have caused it to lose some of its outer layers of material"
-      ],
-      "answers": [
-        0,
-        1,
-        3,
-        4
-      ],
-      "explanation": "All correct answers: It doesn't have an atmosphere | There is water ice in craters near the poles | It has a weak magnetic field | A large impact may have caused it to lose some of its outer layers of material"
-    },
-    {
-      "id": 21,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "multi",
-      "question": "Why is Olympus Mons higher than mountains on Earth?",
-      "options": [
-        "Because crustal plates on Mars don't move",
-        "Because of the high surface gravity on Mars",
-        "Because of the low surface gravity on Mars",
-        "Because crustal plates on Earth don't move",
-        "Because crustal plates on Mars keeps moving"
-      ],
-      "answers": [
-        0,
-        2
-      ],
-      "explanation": "All correct answers: Because crustal plates on Mars don't move | Because of the low surface gravity on Mars"
-    },
-    {
-      "id": 22,
-      "section": 1,
-      "topic": "Terrestrial",
-      "type": "single",
-      "question": "It appears that the axial tilt of Mars has changed over time",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: True."
-    },
-    {
-      "id": 23,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "The poles of Uranus have alternating _______ years of light and darkness.",
-      "options": [
-        "165",
-        "11",
-        "21",
-        "84",
-        "42"
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: 42"
-    },
-    {
-      "id": 24,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "Jupiter by itself is more massive than all the other planets in the solar system combined.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: True."
-    },
-    {
-      "id": 25,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "At first astronomers thought that _________ and ___________ might be the main constituents of  the atmosphere of Jupiter and Saturn",
-      "options": [
-        "methane and ammonia",
-        "ammonia and hydrogen",
-        "oxygen and hydrogen",
-        "methane and hydrogen",
-        "carbon and hydrogen"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: methane and ammonia"
-    },
-    {
-      "id": 26,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "Saturn's average density is so small that, if there were a body of water large enough, it would float.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: True."
-    },
-    {
-      "id": 27,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "multi",
-      "question": "The features we see in Jupiter's atmosphere are the belts and zones.  The belts are",
-      "options": [
-        "sinking",
-        "rising",
-        "dark",
-        "part of the ring around Jupiter",
-        "light"
-      ],
-      "answers": [
-        0,
-        2
-      ],
-      "explanation": "All correct answers: sinking | dark"
-    },
-    {
-      "id": 28,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "The temperature and pressure in the tropospheres of the giant planets decrease with depth.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: False."
-    },
-    {
-      "id": 29,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "Which of the following is a possibility for Uranus's extreme tilt angle?",
-      "options": [
-        "All of these answers",
-        "The immense gravitational pull of its moons",
-        "The extremely long orbit around the Sun",
-        "The great distance from the Sun and thus the lack of sunlight",
-        "Collision with another planet during the formation of the solar system"
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: Collision with another planet during the formation of the solar system"
-    },
-    {
-      "id": 30,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "Uranus and Neptune are too small to",
-      "options": [
-        "reach internal pressures required for liquefying hydrogen",
-        "orbit the Sun as quickly as other planets in the solar system",
-        "have a core of heavier elements",
-        "be considered giant planets",
-        "have a ring system around them"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: reach internal pressures required for liquefying hydrogen"
-    },
-    {
-      "id": 31,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "What was surprising about the radio waves that Jupiter was emitting?",
-      "options": [
-        "They were only intense at one specific frequency",
-        "They were very low intensity",
-        "They were more intense in the middle of the spectrum as opposed to the end",
-        "They were more intense at shorter wavelengths as opposed to longer wavelengths",
-        "They were more intense at longer wavelengths as opposed to shorter wavelengths"
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: They were more intense at longer wavelengths as opposed to shorter wavelengths"
-    },
-    {
-      "id": 32,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "What is the reason for tropical storms on Jovian planets lasting for much longer compared to storms here on Earth?",
-      "options": [
-        "The lack of a solid surface below the atmosphere of the giant planets",
-        "The much greater distance from the Sun of the Jovian planets as compared to terrestrial planets",
-        "Number of natural satellites (moons) around the giant planets",
-        "All of these answers",
-        "The abundance of hydrogen and helium"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: The lack of a solid surface below the atmosphere of the giant planets"
-    },
-    {
-      "id": 33,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "Where does most of Jupiter's internal energy originate?",
-      "options": [
-        "From the Sun",
-        "The gravitational pull of the moons surrounding Jupiter",
-        "Interplanetary asteroids colliding with Jupiter due to it being a large target",
-        "The great red spot",
-        "Primordial heat left over from Jupiter's formation"
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: Primordial heat left over from Jupiter's formation"
-    },
-    {
-      "id": 34,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "Uranus having long periods of darkness and light at the poles seems to have little effect because of",
-      "options": [
-        "The mass of the atmosphere and its capacity to store heat",
-        "The strong internal heating",
-        "The rapid circulation of the atmosphere",
-        "The rapid rotation of the inner core",
-        "The low density of the atmosphere causes heat to diffuse quickly"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: The mass of the atmosphere and its capacity to store heat"
-    },
-    {
-      "id": 35,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "What is the main source of Saturn's internal heating?",
-      "options": [
-        "It's magnetic field",
-        "Helium droplets sinking towards the core",
-        "Left over heat from its formation",
-        "Hydrogen droplets sinking towards the core",
-        "Carbon droplets sinking towards the core"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: Helium droplets sinking towards the core"
-    },
-    {
-      "id": 36,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "What happens when you go a few thousand kilometers below the visible clouds of Jupiter and Saturn?",
-      "options": [
-        "Liquid hydrogen turns into metallic hydrogen",
-        "Hydrogen gas turns into liquid hydrogen",
-        "Helium replaces hydrogen as the most abundant element",
-        "Hydrogen gas is replaced by sulfuric acid droplets",
-        "The pressure surpasses one billion bars"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: Hydrogen gas turns into liquid hydrogen"
-    },
-    {
-      "id": 37,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "The highest wind speeds near the equator of Neptune can reach ______ kilometers per hour.",
-      "options": [
-        "300",
-        "1000",
-        "2100",
-        "1500",
-        "500"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: 2100"
-    },
-    {
-      "id": 38,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "High-speed electrons accelerated in a magnetic field emit",
-      "options": [
-        "gamma rays",
-        "gravitational radiation",
-        "synchrotron radiation",
-        "cosmic microwave background radiation",
-        "x rays"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: synchrotron radiation"
-    },
-    {
-      "id": 39,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "When looking at Jupiter's atmosphere, we see alternating zones of East and West motion.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: True."
-    },
-    {
-      "id": 40,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "multi",
-      "question": "Jupiter's great red spot differs from Earth storms in terms of",
-      "options": [
-        "the sheer scale of it",
-        "none of these answers",
-        "that it has shrunk",
-        "how long it has lasted"
-      ],
-      "answers": [
-        0,
-        3
-      ],
-      "explanation": "All correct answers: the sheer scale of it | how long it has lasted"
-    },
-    {
-      "id": 41,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "multi",
-      "question": "Which jovian planets have magnetic fields that are not aligned with their axis of rotation?",
-      "options": [
-        "Uranus",
-        "Neptune",
-        "Saturn",
-        "Earth",
-        "Jupiter"
-      ],
-      "answers": [
-        0,
-        1,
-        4
-      ],
-      "explanation": "All correct answers: Uranus | Neptune | Jupiter"
-    },
-    {
-      "id": 42,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "The materials that make up the gas giants can be divided into three distinct classes. These classes are:",
-      "options": [
-        "molecular hydrogen, liquid hydrogen, and metallic hydrogen",
-        "hydrogen, helium, and carbon compounds",
-        "gases, ices, and rocks",
-        "iron, magnesium, and rocks",
-        "gases, ices, and iron"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: gases, ices, and rocks"
-    },
-    {
-      "id": 43,
-      "section": 2,
-      "topic": "Giant Planets",
-      "type": "single",
-      "question": "The periodic variations in radio waves coming from Jupiter are controlled by",
-      "options": [
-        "its magnetic field",
-        "its massive and complex moon system",
-        "the abundance of molecular hydrogen in its upper atmosphere",
-        "the fast rotation rate",
-        "the tremendously dense core"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: its magnetic field"
-    },
-    {
-      "id": 44,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "Charon is the moon whose size is the smallest fraction of its parent planet.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: False."
-    },
-    {
-      "id": 45,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The planet Uranus has ______ rings.",
-      "options": [
-        "15",
-        "55",
-        "11",
-        "3",
-        "125"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: 11"
-    },
-    {
-      "id": 46,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The evaporation of Triton's polar ice cap generates",
-      "options": [
-        "increased strength in the moon's magnetic field",
-        "flowing rivers of liquid water",
-        "clouds of water vapour",
-        "intensely hot volcanic action coming up from the core",
-        "volcanic plumes of nitrogen gas"
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: volcanic plumes of nitrogen gas"
-    },
-    {
-      "id": 47,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The breakup hypothesis suggests",
-      "options": [
-        "trans-neptunian planets were once part of a larger planet",
-        "that rings are the remains of a shattered moon",
-        "the Kuiper Belt is the shattered remains of a planet",
-        "none of these",
-        "Pluto was once a moon of Saturn in the early solar system"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: that rings are the remains of a shattered moon"
-    },
-    {
-      "id": 48,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The width of Saturn's main rings is _______ km.",
-      "options": [
-        "500,000",
-        "20,000",
-        "70,000",
-        "75,000",
-        "100,000"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: 70,000"
-    },
-    {
-      "id": 49,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "Pluto and Charon are in a state of double tidal lock.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: True."
-    },
-    {
-      "id": 50,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The _________ ring of Saturn is the brightest and has the most mass.",
-      "options": [
-        "D",
-        "B",
-        "F",
-        "C",
-        "E",
-        "A"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: B"
-    },
-    {
-      "id": 51,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "Titan has a low-temperature equivalent of the water cycle on Earth, but the liquid on Titan is a combination of mostly",
-      "options": [
-        "nitrogen",
-        "liquid nitrogen, ethane, and a trace of other hydrocarbons",
-        "ethane, carbon monoxide, and a trace of methane",
-        "water, ethane, and methane",
-        "methane and ethane"
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: methane and ethane"
-    },
-    {
-      "id": 52,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The internal heat necessary on Europa to allow for liquid water oceans is caused by",
-      "options": [
-        "none of these answers",
-        "gravitational heating",
-        "tidal heating",
-        "Jupiter's magnetic field",
-        "Europa's magnetic field"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: tidal heating"
-    },
-    {
-      "id": 53,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The largest moon, which is even larger than Mercury, is",
-      "options": [
-        "Io",
-        "Our moon",
-        "Ganymede",
-        "Callisto",
-        "Titan"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: Ganymede"
-    },
-    {
-      "id": 54,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The Galilean Moons include",
-      "options": [
-        "Titan, Charon, Europa, and Ganymede",
-        "Enceladus, Hyperion, Europa, and Io",
-        "Europa, Io, Ganymede, and Callisto",
-        "Callisto, Titan, Triton, and Io",
-        "Miranda, Titania, Titan, and Triton"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: Europa, Io, Ganymede, and Callisto"
-    },
-    {
-      "id": 55,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The light areas in the close-up images of Pluto are apparently seas of",
-      "options": [
-        "frozen nitrogen",
-        "liquid water",
-        "methane",
-        "liquid nitrogen",
-        "water ice"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: frozen nitrogen"
-    },
-    {
-      "id": 56,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The average thickness of Saturn's main rings is about ________ meters.",
-      "options": [
-        "20",
-        "40",
-        "60",
-        "100",
-        "5"
-      ],
-      "answer": 0,
-      "explanation": "Correct answer: 20"
-    },
-    {
-      "id": 57,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "In a ring system, the inner particles revolve slower than those farther out.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "Correct answer: False."
-    },
-    {
-      "id": 58,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The weird twisted structure of some thin rings such as Saturn's F ring are likely caused by ________",
-      "options": [
-        "twisting moons",
-        "sweeping moons",
-        "other rings",
-        "Sheperd moons",
-        "guiding moons"
-      ],
-      "answer": 3,
-      "explanation": "Correct answer: Sheperd moons"
-    },
-    {
-      "id": 59,
       "section": 3,
       "topic": "Moons & Rings",
       "type": "single",
@@ -970,74 +266,100 @@ window.QUIZ_CATALOG.push({
       "explanation": "Correct answer: 100"
     },
     {
-      "id": 60,
-      "section": 3,
-      "topic": "Moons & Rings",
+      "id": 15,
+      "section": 2,
+      "topic": "Giant Planets",
       "type": "single",
-      "question": "The \"magnetic signature\" of Europa is that of",
+      "question": "Saturn's average density is so small that, if there were a body of water large enough, it would float.",
       "options": [
-        "Jupiter's gravitational pull",
-        "an icy interior",
-        "none of these answers",
-        "a rocky interior",
-        "a liquid water ocean"
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: a liquid water ocean"
-    },
-    {
-      "id": 61,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "Which of Saturn's moons is the E ring associated with?",
-      "options": [
-        "Epimetheus",
-        "Mimas",
-        "Enceladus",
-        "Titan",
-        "Phoebe"
-      ],
-      "answer": 2,
-      "explanation": "Correct answer: Enceladus"
-    },
-    {
-      "id": 62,
-      "section": 3,
-      "topic": "Moons & Rings",
-      "type": "single",
-      "question": "The most massive of Uranus's rings is called the",
-      "options": [
-        "Epsilon Ring",
-        "E Ring",
-        "Alpha Ring",
-        "Gamma Ring",
-        "F Ring"
+        "True",
+        "False"
       ],
       "answer": 0,
-      "explanation": "Correct answer: Epsilon Ring"
+      "explanation": "Correct answer: True."
     },
     {
-      "id": 63,
+      "id": 16,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "The rotational period of ___________ is 243 days, and it takes 225 Earth days to orbit the Sun.",
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: Venus"
+    },
+    {
+      "id": 17,
       "section": 4,
       "topic": "The Sun",
-      "type": "multi",
-      "question": "What does the law of conservation of energy mean?",
+      "type": "single",
+      "question": "What is the Zeeman effect?",
       "options": [
-        "That energy cannot be transformed from one type of energy to another.",
-        "That energy cannot be created or destroyed.",
-        "That different types of energy are unequal so they must be combined with other types of energy to compensate for these differences.",
-        "That energy can only be transformed from one type of energy to another.",
-        "That if energy is created, it must be destroyed within an amount of time which is determined by Einstein's equation."
+        "Spectral lines become split into a series of lines very close together in the presence of a strong magnetic field.",
+        "Spectral lines become very faint in the presence of a strong magnetic field.",
+        "Spectral lines join together to form a long band in the presence of a strong electric field.",
+        "Spectral lines become very bright in the presence of a strong electric field.",
+        "Spectral lines join together to form a long band in the presence of a strong magnetic field."
       ],
-      "answers": [
-        1,
-        3
-      ],
-      "explanation": "All correct answers: That energy cannot be created or destroyed. | That energy can only be transformed from one type of energy to another."
+      "answer": 0,
+      "explanation": "Correct answer: Spectral lines become split into a series of lines very close together in the presence of a strong magnetic field."
     },
     {
-      "id": 64,
+      "id": 18,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The average thickness of Saturn's main rings is about ________ meters.",
+      "options": [
+        "20",
+        "40",
+        "60",
+        "100",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: 20"
+    },
+    {
+      "id": 19,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "What happens when you go a few thousand kilometers below the visible clouds of Jupiter and Saturn?",
+      "options": [
+        "Liquid hydrogen turns into metallic hydrogen",
+        "Hydrogen gas turns into liquid hydrogen",
+        "Helium replaces hydrogen as the most abundant element",
+        "Hydrogen gas is replaced by sulfuric acid droplets",
+        "The pressure surpasses one billion bars"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: Hydrogen gas turns into liquid hydrogen"
+    },
+    {
+      "id": 20,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Why is liquid water not stable on Mars?",
+      "options": [
+        "All of the answers",
+        "Due to the thick atmosphere of carbon dioxide, the greenhouse effects heats up the liquid water to water vapor",
+        "Two of the answers",
+        "The low temperatures and pressure causes sublimation/deposition of water (lack of liquid form)",
+        "Mars does not have clouds of water ice, unlike Earth"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: The low temperatures and pressure causes sublimation/deposition of water (lack of liquid form)"
+    },
+    {
+      "id": 21,
       "section": 4,
       "topic": "The Sun",
       "type": "multi",
@@ -1058,55 +380,239 @@ window.QUIZ_CATALOG.push({
       "explanation": "All correct answers: They help produce the auroras. | It is a stream of charged particles produced by the Sun's atmosphere. | The Earth's magnetic field and atmosphere protects the surface of Earth from the solar winds. | This wind exists because the gases in the corona are moving so fast that they cannot be stopped by the Sun's gravity."
     },
     {
-      "id": 65,
+      "id": 22,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The Galilean Moons include",
+      "options": [
+        "Titan, Charon, Europa, and Ganymede",
+        "Enceladus, Hyperion, Europa, and Io",
+        "Europa, Io, Ganymede, and Callisto",
+        "Callisto, Titan, Triton, and Io",
+        "Miranda, Titania, Titan, and Triton"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: Europa, Io, Ganymede, and Callisto"
+    },
+    {
+      "id": 23,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "Where does most of Jupiter's internal energy originate?",
+      "options": [
+        "From the Sun",
+        "The gravitational pull of the moons surrounding Jupiter",
+        "Interplanetary asteroids colliding with Jupiter due to it being a large target",
+        "The great red spot",
+        "Primordial heat left over from Jupiter's formation"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: Primordial heat left over from Jupiter's formation"
+    },
+    {
+      "id": 24,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Which planet shows the widest range of surface temperatures.",
+      "options": [
+        "The Moon",
+        "Mars",
+        "Earth",
+        "Venus",
+        "Mercury"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: Mercury"
+    },
+    {
+      "id": 25,
       "section": 4,
       "topic": "The Sun",
       "type": "single",
-      "question": "How long is the average waiting time before a proton in the Sun's core will fuse with other protons?",
+      "question": "Neutrino _____ is the process in which neutrinos undergo changes into different types of neutrinos during their journey from the Sun.",
       "options": [
-        "Protons do not fuse with other protons.",
-        "It happens instantly.",
-        "10 Earth years.",
-        "14 million years.",
-        "14 billion years."
+        "evolution",
+        "convection",
+        "conduction",
+        "oscillation",
+        "radiation"
       ],
-      "answer": 4,
-      "explanation": "Correct answer: 14 billion years."
+      "answer": 3,
+      "explanation": "Correct answer: oscillation"
     },
     {
-      "id": 66,
+      "id": 26,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The light areas in the close-up images of Pluto are apparently seas of",
+      "options": [
+        "frozen nitrogen",
+        "liquid water",
+        "methane",
+        "liquid nitrogen",
+        "water ice"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: frozen nitrogen"
+    },
+    {
+      "id": 27,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "When looking at Jupiter's atmosphere, we see alternating zones of East and West motion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: True."
+    },
+    {
+      "id": 28,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Why is Mars red?",
+      "options": [
+        "Due to Red-shifting as Mars is moving away from the Earth",
+        "Presence of iron oxides in its soil",
+        "The surface of Mars is dominated by copper",
+        "It was painted that colour by astronauts who visited Mars",
+        "The atmosphere of Mars absorbs most of the Sun's rays in the violet part of the spectrum",
+        "Imaging systems capture images of Mars that have been altered with a red filter"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: Presence of iron oxides in its soil"
+    },
+    {
+      "id": 29,
       "section": 4,
       "topic": "The Sun",
       "type": "single",
-      "question": "About 1.3 ______ Earths could fit inside the Sun.",
+      "question": "The speed of rotation of the Sun varies depending on latitude.",
       "options": [
-        "thousand",
-        "billion",
-        "hundred",
-        "trillion",
-        "million"
+        "True",
+        "False"
       ],
-      "answer": 4,
-      "explanation": "Correct answer: million"
+      "answer": 0,
+      "explanation": "Correct answer: True."
     },
     {
-      "id": 67,
+      "id": 30,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "Uranus having long periods of darkness and light at the poles seems to have little effect because of",
+      "options": [
+        "The mass of the atmosphere and its capacity to store heat",
+        "The strong internal heating",
+        "The rapid circulation of the atmosphere",
+        "The rapid rotation of the inner core",
+        "The low density of the atmosphere causes heat to diffuse quickly"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: The mass of the atmosphere and its capacity to store heat"
+    },
+    {
+      "id": 31,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The \"magnetic signature\" of Europa is that of",
+      "options": [
+        "Jupiter's gravitational pull",
+        "an icy interior",
+        "none of these answers",
+        "a rocky interior",
+        "a liquid water ocean"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: a liquid water ocean"
+    },
+    {
+      "id": 32,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Our moon is most similar to which terrestrial planet?",
+      "options": [
+        "Mercury",
+        "Pluto",
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: Mercury"
+    },
+    {
+      "id": 33,
       "section": 4,
       "topic": "The Sun",
       "type": "single",
-      "question": "Which of the following describes the strong nuclear force?",
+      "question": "The photosphere is the layer of the Sun in which the atmosphere goes from opaque to _____",
       "options": [
-        "It is the force that gets released when atoms are fused.",
-        "It makes it possible to separate the particles that make up an atom's nucleus.",
-        "None of these answers.",
-        "It causes electrons to be bound to the nucleus.",
-        "It holds the particles of an atom's nucleus together."
+        "dim",
+        "invisible",
+        "transparent",
+        "extremely hot",
+        "very dense"
       ],
-      "answer": 4,
-      "explanation": "Correct answer: It holds the particles of an atom's nucleus together."
+      "answer": 2,
+      "explanation": "Correct answer: transparent"
     },
     {
-      "id": 68,
+      "id": 34,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The evaporation of Triton's polar ice cap generates",
+      "options": [
+        "increased strength in the moon's magnetic field",
+        "flowing rivers of liquid water",
+        "clouds of water vapour",
+        "intensely hot volcanic action coming up from the core",
+        "volcanic plumes of nitrogen gas"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: volcanic plumes of nitrogen gas"
+    },
+    {
+      "id": 35,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "It appears that the axial tilt of Mars has changed over time",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: True."
+    },
+    {
+      "id": 36,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "What is the main source of Saturn's internal heating?",
+      "options": [
+        "It's magnetic field",
+        "Helium droplets sinking towards the core",
+        "Left over heat from its formation",
+        "Hydrogen droplets sinking towards the core",
+        "Carbon droplets sinking towards the core"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: Helium droplets sinking towards the core"
+    },
+    {
+      "id": 37,
       "section": 4,
       "topic": "The Sun",
       "type": "single",
@@ -1122,7 +628,436 @@ window.QUIZ_CATALOG.push({
       "explanation": "Correct answer: helioseismology"
     },
     {
-      "id": 69,
+      "id": 38,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "_________ change with the seasons on Mars and have dark streaks on steep slopes that start at high elevations on craters.",
+      "options": [
+        "Runoff channels",
+        "Gullies",
+        "Polar ice caps",
+        "Aquifers",
+        "Canals"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: Gullies"
+    },
+    {
+      "id": 39,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The internal heat necessary on Europa to allow for liquid water oceans is caused by",
+      "options": [
+        "none of these answers",
+        "gravitational heating",
+        "tidal heating",
+        "Jupiter's magnetic field",
+        "Europa's magnetic field"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: tidal heating"
+    },
+    {
+      "id": 40,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "Jupiter by itself is more massive than all the other planets in the solar system combined.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: True."
+    },
+    {
+      "id": 41,
+      "section": 4,
+      "topic": "The Sun",
+      "type": "single",
+      "question": "Earth lies inside the Sun's atmosphere.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: True."
+    },
+    {
+      "id": 42,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "Which of Saturn's moons is the E ring associated with?",
+      "options": [
+        "Epimetheus",
+        "Mimas",
+        "Enceladus",
+        "Titan",
+        "Phoebe"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: Enceladus"
+    },
+    {
+      "id": 43,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Astronomers hypothesized that both Venus and Mars once had liquid water.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: True."
+    },
+    {
+      "id": 44,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "What is the reason for tropical storms on Jovian planets lasting for much longer compared to storms here on Earth?",
+      "options": [
+        "The lack of a solid surface below the atmosphere of the giant planets",
+        "The much greater distance from the Sun of the Jovian planets as compared to terrestrial planets",
+        "Number of natural satellites (moons) around the giant planets",
+        "All of these answers",
+        "The abundance of hydrogen and helium"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: The lack of a solid surface below the atmosphere of the giant planets"
+    },
+    {
+      "id": 45,
+      "section": 4,
+      "topic": "The Sun",
+      "type": "single",
+      "question": "What is a prominence?",
+      "options": [
+        "A bright cloud-like region in the Sun's atmosphere that appears around sunspots.",
+        "A small bright region of the corona that is relatively hot.",
+        "A large dark feature on the surface of the Sun caused by magnetic activity.",
+        "A bright flash on the surface of the Sun.",
+        "A large gaseous feature that rises out of the surface of the sun and extends into the corona."
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: A large gaseous feature that rises out of the surface of the sun and extends into the corona."
+    },
+    {
+      "id": 46,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The most massive of Uranus's rings is called the",
+      "options": [
+        "Epsilon Ring",
+        "E Ring",
+        "Alpha Ring",
+        "Gamma Ring",
+        "F Ring"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: Epsilon Ring"
+    },
+    {
+      "id": 47,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Martian air.....",
+      "options": [
+        "Has the same chemical proportions as Earth, but is much thinner",
+        "Has the same chemical proportions and amount as Earth",
+        "Has the same chemical proportions and amount as Venus",
+        "Has the same chemical proportions as Venus, but is much thinner"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: Has the same chemical proportions as Venus, but is much thinner"
+    },
+    {
+      "id": 48,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "At first astronomers thought that _________ and ___________ might be the main constituents of  the atmosphere of Jupiter and Saturn",
+      "options": [
+        "methane and ammonia",
+        "ammonia and hydrogen",
+        "oxygen and hydrogen",
+        "methane and hydrogen",
+        "carbon and hydrogen"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: methane and ammonia"
+    },
+    {
+      "id": 49,
+      "section": 4,
+      "topic": "The Sun",
+      "type": "single",
+      "question": "What happens when a particle meets its anti-particle?",
+      "options": [
+        "The particles are annihilated and dark matter is formed.",
+        "The particles form a neutrino and a gamma ray is released.",
+        "The particles are annihilated and a photon is released.",
+        "The particles form a neutron and a photon is released.",
+        "The particles bind together and their binding energy is release."
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: The particles are annihilated and a photon is released."
+    },
+    {
+      "id": 50,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "Titan has a low-temperature equivalent of the water cycle on Earth, but the liquid on Titan is a combination of mostly",
+      "options": [
+        "nitrogen",
+        "liquid nitrogen, ethane, and a trace of other hydrocarbons",
+        "ethane, carbon monoxide, and a trace of methane",
+        "water, ethane, and methane",
+        "methane and ethane"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: methane and ethane"
+    },
+    {
+      "id": 51,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "multi",
+      "question": "Why is Olympus Mons higher than mountains on Earth?",
+      "options": [
+        "Because crustal plates on Mars don't move",
+        "Because of the high surface gravity on Mars",
+        "Because of the low surface gravity on Mars",
+        "Because crustal plates on Earth don't move",
+        "Because crustal plates on Mars keeps moving"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "All correct answers: Because crustal plates on Mars don't move | Because of the low surface gravity on Mars"
+    },
+    {
+      "id": 52,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "multi",
+      "question": "The features we see in Jupiter's atmosphere are the belts and zones.  The belts are",
+      "options": [
+        "sinking",
+        "rising",
+        "dark",
+        "part of the ring around Jupiter",
+        "light"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "All correct answers: sinking | dark"
+    },
+    {
+      "id": 53,
+      "section": 4,
+      "topic": "The Sun",
+      "type": "single",
+      "question": "Where and what is the transition region?",
+      "options": [
+        "It is the region between the convection zone and photosphere where there is a transition from the interior qualities of the Sun to exterior qualities of the surface.",
+        "It is the region between the core and the radiative zone where fusion reactions no longer take place and instead photons begin their long journey to escape the interior of the Sun.",
+        "It is the region between the chromosphere and the corona where there exists a rapid change in temperature.",
+        "It is the region between the centre of a sunspot and the rest of the Sun's surface where there are weak interactions between the sunspot's magnetic field and the magnetic field of the Sun's surface resulting in an area of intermediate temperatures.",
+        "It is the region where the Sun's corona touches the Earth's magnetosphere. At this boundary, radiation from the corona transitions from being a part of the Sun's atmosphere to being a part of Earth's atmosphere."
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: It is the region between the chromosphere and the corona where there exists a rapid change in temperature."
+    },
+    {
+      "id": 54,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The width of Saturn's main rings is _______ km.",
+      "options": [
+        "500,000",
+        "20,000",
+        "70,000",
+        "75,000",
+        "100,000"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: 70,000"
+    },
+    {
+      "id": 55,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "The periodic variations in radio waves coming from Jupiter are controlled by",
+      "options": [
+        "its magnetic field",
+        "its massive and complex moon system",
+        "the abundance of molecular hydrogen in its upper atmosphere",
+        "the fast rotation rate",
+        "the tremendously dense core"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: its magnetic field"
+    },
+    {
+      "id": 56,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "multi",
+      "question": "Which of the following statements about Mercury are believed to be true?",
+      "options": [
+        "It doesn't have an atmosphere",
+        "There is water ice in craters near the poles",
+        "It has a strong magnetic field",
+        "It has a weak magnetic field",
+        "A large impact may have caused it to lose some of its outer layers of material"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "All correct answers: It doesn't have an atmosphere | There is water ice in craters near the poles | It has a weak magnetic field | A large impact may have caused it to lose some of its outer layers of material"
+    },
+    {
+      "id": 57,
+      "section": 4,
+      "topic": "The Sun",
+      "type": "single",
+      "question": "Why wasn't gravitational contraction the answer to where the Sun gets its energy from?",
+      "options": [
+        "Because the Sun would have required billions of years to begin to produce energy at its current rate and geologic evidence shows that water was already present on Earth by that time.",
+        "Because it would cause the Sun to shrink at a rate of 100 million meters per year and the Sun's radius is only about 700 million meters.",
+        "Because gravitational contraction would only keep the Sun shining for 100 million years and it was proven that the Sun is much older than that.",
+        "Because there is no evidence that the Sun was ever formed from anything other than an interstellar dust cloud.",
+        "Because if the Sun were to experience that much gravitational force from its own mass, it would collapse."
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: Because gravitational contraction would only keep the Sun shining for 100 million years and it was proven that the Sun is much older than that."
+    },
+    {
+      "id": 58,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "What is the main reason why planets and larger moons are almost spherical?",
+      "options": [
+        "Frictional force",
+        "Nuclear fusion",
+        "Gravitational force",
+        "Magnetic force",
+        "Molecular force"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: Gravitational force"
+    },
+    {
+      "id": 59,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "Charon is the moon whose size is the smallest fraction of its parent planet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: False."
+    },
+    {
+      "id": 60,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "Uranus and Neptune are too small to",
+      "options": [
+        "reach internal pressures required for liquefying hydrogen",
+        "orbit the Sun as quickly as other planets in the solar system",
+        "have a core of heavier elements",
+        "be considered giant planets",
+        "have a ring system around them"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: reach internal pressures required for liquefying hydrogen"
+    },
+    {
+      "id": 61,
+      "section": 4,
+      "topic": "The Sun",
+      "type": "single",
+      "question": "How long is the average waiting time before a proton in the Sun's core will fuse with other protons?",
+      "options": [
+        "Protons do not fuse with other protons.",
+        "It happens instantly.",
+        "10 Earth years.",
+        "14 million years.",
+        "14 billion years."
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: 14 billion years."
+    },
+    {
+      "id": 62,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "Pluto and Charon are in a state of double tidal lock.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: True."
+    },
+    {
+      "id": 63,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "multi",
+      "question": "Jupiter's great red spot differs from Earth storms in terms of",
+      "options": [
+        "the sheer scale of it",
+        "none of these answers",
+        "that it has shrunk",
+        "how long it has lasted"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "All correct answers: the sheer scale of it | how long it has lasted"
+    },
+    {
+      "id": 64,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "The two large continents of Venus are named ____________, and ____________.",
+      "options": [
+        "Persephone and Athena",
+        "Maxwell and Dione",
+        "Ishtar and Aphrodite",
+        "Eris and Freyja",
+        "Lakshmi and Artemis"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: Ishtar and Aphrodite"
+    },
+    {
+      "id": 65,
       "section": 4,
       "topic": "The Sun",
       "type": "multi",
@@ -1141,65 +1076,120 @@ window.QUIZ_CATALOG.push({
       "explanation": "All correct answers: Sunspots have strong magnetic fields. | In pairs of sunspots, usually one sunspot will have the polarity of a north-seeking magnetic pole and the other sunspot will have the opposite polarity."
     },
     {
-      "id": 70,
+      "id": 66,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "The northern permanent polar cap on Mars in the summer is composed of:",
+      "options": [
+        "Nitrogen",
+        "Argon",
+        "Carbon monoxide",
+        "Carbon dioxide",
+        "Water ice"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: Water ice"
+    },
+    {
+      "id": 67,
+      "section": 3,
+      "topic": "Moons & Rings",
+      "type": "single",
+      "question": "The _________ ring of Saturn is the brightest and has the most mass.",
+      "options": [
+        "D",
+        "B",
+        "F",
+        "C",
+        "E",
+        "A"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: B"
+    },
+    {
+      "id": 68,
+      "section": 2,
+      "topic": "Giant Planets",
+      "type": "single",
+      "question": "High-speed electrons accelerated in a magnetic field emit",
+      "options": [
+        "gamma rays",
+        "gravitational radiation",
+        "synchrotron radiation",
+        "cosmic microwave background radiation",
+        "x rays"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: synchrotron radiation"
+    },
+    {
+      "id": 69,
       "section": 4,
       "topic": "The Sun",
       "type": "single",
-      "question": "What happens when a particle meets its anti-particle?",
+      "question": "Which of the following describes the strong nuclear force?",
       "options": [
-        "The particles are annihilated and dark matter is formed.",
-        "The particles form a neutrino and a gamma ray is released.",
-        "The particles are annihilated and a photon is released.",
-        "The particles form a neutron and a photon is released.",
-        "The particles bind together and their binding energy is release."
+        "It is the force that gets released when atoms are fused.",
+        "It makes it possible to separate the particles that make up an atom's nucleus.",
+        "None of these answers.",
+        "It causes electrons to be bound to the nucleus.",
+        "It holds the particles of an atom's nucleus together."
       ],
-      "answer": 2,
-      "explanation": "Correct answer: The particles are annihilated and a photon is released."
+      "answer": 4,
+      "explanation": "Correct answer: It holds the particles of an atom's nucleus together."
+    },
+    {
+      "id": 70,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Mercury",
+      "options": [
+        "Rotates 3x for each 2 orbits around the Sun",
+        "Rotates 2x for one orbit around the Sun",
+        "Rotates 1x for one orbit around the Sun",
+        "Rotates 1x for two orbits around the Sun",
+        "Rotates 2x for each 3 orbits around the Sun"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: Rotates 3x for each 2 orbits around the Sun"
     },
     {
       "id": 71,
-      "section": 4,
-      "topic": "The Sun",
+      "section": 3,
+      "topic": "Moons & Rings",
       "type": "single",
-      "question": "Earth lies inside the Sun's atmosphere.",
+      "question": "The planet Uranus has ______ rings.",
       "options": [
-        "True",
-        "False"
+        "15",
+        "55",
+        "11",
+        "3",
+        "125"
       ],
-      "answer": 0,
-      "explanation": "Correct answer: True."
+      "answer": 2,
+      "explanation": "Correct answer: 11"
     },
     {
       "id": 72,
-      "section": 4,
-      "topic": "The Sun",
+      "section": 2,
+      "topic": "Giant Planets",
       "type": "single",
-      "question": "The speed of rotation of the Sun varies depending on latitude.",
+      "question": "The materials that make up the gas giants can be divided into three distinct classes. These classes are:",
       "options": [
-        "True",
-        "False"
+        "molecular hydrogen, liquid hydrogen, and metallic hydrogen",
+        "hydrogen, helium, and carbon compounds",
+        "gases, ices, and rocks",
+        "iron, magnesium, and rocks",
+        "gases, ices, and iron"
       ],
-      "answer": 0,
-      "explanation": "Correct answer: True."
+      "answer": 2,
+      "explanation": "Correct answer: gases, ices, and rocks"
     },
     {
       "id": 73,
-      "section": 4,
-      "topic": "The Sun",
-      "type": "single",
-      "question": "How was it discovered that the Sun's atmosphere has a temperature of more than a million degrees?",
-      "options": [
-        "Scientists were able to use supercomputers to run simulations of the Sun. It was found that for in order for the results of the simulation to match up with experimental findings, it would mean that the Sun's temperature would have to be in the millions.",
-        "Scientists detected absorption lines that corresponded to an iron ion that had acquired thirteen extra electrons, which would require such temperatures in order to occur.",
-        "Scientists discovered that fusion takes place in the Sun's core and such high temperatures are always associated with fusion.",
-        "Scientists discovered that fission takes place in the Sun's core and such high temperatures are always associated with fission.",
-        "Scientists detected emission lines that corresponded to an iron ion that was missing thirteen electrons, which would require such temperatures in order to occur."
-      ],
-      "answer": 4,
-      "explanation": "Correct answer: Scientists detected emission lines that corresponded to an iron ion that was missing thirteen electrons, which would require such temperatures in order to occur."
-    },
-    {
-      "id": 74,
       "section": 4,
       "topic": "The Sun",
       "type": "single",
@@ -1212,101 +1202,112 @@ window.QUIZ_CATALOG.push({
       "explanation": "Correct answer: False."
     },
     {
-      "id": 75,
-      "section": 4,
-      "topic": "The Sun",
+      "id": 74,
+      "section": 3,
+      "topic": "Moons & Rings",
       "type": "single",
-      "question": "What is the Zeeman effect?",
+      "question": "The weird twisted structure of some thin rings such as Saturn's F ring are likely caused by ________",
       "options": [
-        "Spectral lines become split into a series of lines very close together in the presence of a strong magnetic field.",
-        "Spectral lines become very faint in the presence of a strong magnetic field.",
-        "Spectral lines join together to form a long band in the presence of a strong electric field.",
-        "Spectral lines become very bright in the presence of a strong electric field.",
-        "Spectral lines join together to form a long band in the presence of a strong magnetic field."
+        "twisting moons",
+        "sweeping moons",
+        "other rings",
+        "Sheperd moons",
+        "guiding moons"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: Sheperd moons"
+    },
+    {
+      "id": 75,
+      "section": 1,
+      "topic": "Terrestrial",
+      "type": "single",
+      "question": "Which of the following points is true about Venus?",
+      "options": [
+        "Unlike other planets in the solar system, Venus spins backwards (east to west)",
+        "Venus cannot be imaged with radar observations",
+        "Venus takes 225 Earth days to spin on its axis",
+        "Venus has a sidereal day of 24 hours 37 minutes 23 seconds",
+        "20 Earth hours is one day on Venus"
       ],
       "answer": 0,
-      "explanation": "Correct answer: Spectral lines become split into a series of lines very close together in the presence of a strong magnetic field."
+      "explanation": "Correct answer: Unlike other planets in the solar system, Venus spins backwards (east to west)"
     },
     {
       "id": 76,
-      "section": 4,
-      "topic": "The Sun",
+      "section": 2,
+      "topic": "Giant Planets",
       "type": "single",
-      "question": "Why wasn't gravitational contraction the answer to where the Sun gets its energy from?",
+      "question": "What was surprising about the radio waves that Jupiter was emitting?",
       "options": [
-        "Because the Sun would have required billions of years to begin to produce energy at its current rate and geologic evidence shows that water was already present on Earth by that time.",
-        "Because it would cause the Sun to shrink at a rate of 100 million meters per year and the Sun's radius is only about 700 million meters.",
-        "Because gravitational contraction would only keep the Sun shining for 100 million years and it was proven that the Sun is much older than that.",
-        "Because there is no evidence that the Sun was ever formed from anything other than an interstellar dust cloud.",
-        "Because if the Sun were to experience that much gravitational force from its own mass, it would collapse."
+        "They were only intense at one specific frequency",
+        "They were very low intensity",
+        "They were more intense in the middle of the spectrum as opposed to the end",
+        "They were more intense at shorter wavelengths as opposed to longer wavelengths",
+        "They were more intense at longer wavelengths as opposed to shorter wavelengths"
       ],
-      "answer": 2,
-      "explanation": "Correct answer: Because gravitational contraction would only keep the Sun shining for 100 million years and it was proven that the Sun is much older than that."
+      "answer": 4,
+      "explanation": "Correct answer: They were more intense at longer wavelengths as opposed to shorter wavelengths"
     },
     {
       "id": 77,
       "section": 4,
       "topic": "The Sun",
-      "type": "single",
-      "question": "The photosphere is the layer of the Sun in which the atmosphere goes from opaque to _____",
+      "type": "multi",
+      "question": "What does the law of conservation of energy mean?",
       "options": [
-        "dim",
-        "invisible",
-        "transparent",
-        "extremely hot",
-        "very dense"
+        "That energy cannot be transformed from one type of energy to another.",
+        "That energy cannot be created or destroyed.",
+        "That different types of energy are unequal so they must be combined with other types of energy to compensate for these differences.",
+        "That energy can only be transformed from one type of energy to another.",
+        "That if energy is created, it must be destroyed within an amount of time which is determined by Einstein's equation."
       ],
-      "answer": 2,
-      "explanation": "Correct answer: transparent"
+      "answers": [
+        1,
+        3
+      ],
+      "explanation": "All correct answers: That energy cannot be created or destroyed. | That energy can only be transformed from one type of energy to another."
     },
     {
       "id": 78,
-      "section": 4,
-      "topic": "The Sun",
+      "section": 2,
+      "topic": "Giant Planets",
       "type": "single",
-      "question": "Where and what is the transition region?",
+      "question": "The temperature and pressure in the tropospheres of the giant planets decrease with depth.",
       "options": [
-        "It is the region between the convection zone and photosphere where there is a transition from the interior qualities of the Sun to exterior qualities of the surface.",
-        "It is the region between the core and the radiative zone where fusion reactions no longer take place and instead photons begin their long journey to escape the interior of the Sun.",
-        "It is the region between the chromosphere and the corona where there exists a rapid change in temperature.",
-        "It is the region between the centre of a sunspot and the rest of the Sun's surface where there are weak interactions between the sunspot's magnetic field and the magnetic field of the Sun's surface resulting in an area of intermediate temperatures.",
-        "It is the region where the Sun's corona touches the Earth's magnetosphere. At this boundary, radiation from the corona transitions from being a part of the Sun's atmosphere to being a part of Earth's atmosphere."
+        "True",
+        "False"
       ],
-      "answer": 2,
-      "explanation": "Correct answer: It is the region between the chromosphere and the corona where there exists a rapid change in temperature."
+      "answer": 1,
+      "explanation": "Correct answer: False."
     },
     {
       "id": 79,
-      "section": 4,
-      "topic": "The Sun",
+      "section": 1,
+      "topic": "Terrestrial",
       "type": "single",
-      "question": "What is a prominence?",
+      "question": "Scarps on Mercury are evidences of the presence of plate tectonics.",
       "options": [
-        "A bright cloud-like region in the Sun's atmosphere that appears around sunspots.",
-        "A small bright region of the corona that is relatively hot.",
-        "A large dark feature on the surface of the Sun caused by magnetic activity.",
-        "A bright flash on the surface of the Sun.",
-        "A large gaseous feature that rises out of the surface of the sun and extends into the corona."
+        "True",
+        "False"
       ],
-      "answer": 4,
-      "explanation": "Correct answer: A large gaseous feature that rises out of the surface of the sun and extends into the corona."
+      "answer": 1,
+      "explanation": "Correct answer: False."
     },
     {
       "id": 80,
-      "section": 4,
-      "topic": "The Sun",
+      "section": 3,
+      "topic": "Moons & Rings",
       "type": "single",
-      "question": "Neutrino _____ is the process in which neutrinos undergo changes into different types of neutrinos during their journey from the Sun.",
+      "question": "In a ring system, the inner particles revolve slower than those farther out.",
       "options": [
-        "evolution",
-        "convection",
-        "conduction",
-        "oscillation",
-        "radiation"
+        "True",
+        "False"
       ],
-      "answer": 3,
-      "explanation": "Correct answer: oscillation"
+      "answer": 1,
+      "explanation": "Correct answer: False."
     }
   ],
-  "version": 2
+  "version": 3,
+  "hideSectionHint": true
 });
