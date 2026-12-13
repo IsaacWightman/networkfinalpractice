@@ -4,4 +4,4 @@ Interactive multi-exam practice hub with a quick quiz switcher menu, instant per
 
 ### Included Practice Quizzes
 - **Computer Networks — Final Practice** (108 MCQs across 9 sections)
-- **Astronomy & Planetary Science — Solar System Practice** (108 questions across 4 units: single-choice, multi-select, fill-in-the-blank, and matching/ordering)
+- **Astronomy & Planetary Science — Solar System Practice** (80 multiple-choice questions across 4 units)

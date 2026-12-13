@@ -18,7 +18,9 @@
   const $ = (id) => document.getElementById(id);
 
   function storageKeyFor(quizId) {
-    return `exam_practice_hub_${quizId}_v1`;
+    const q = CATALOG_MAP.get(quizId);
+    const ver = (q && q.version) ? q.version : 1;
+    return `exam_practice_hub_${quizId}_v${ver}`;
   }
 
   function escapeHtml(str) {
